@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T22:53:20+08:00",
- "bar_date": "2026-11-27",
+ "generated_at": "2026-12-01T06:00:20+08:00",
+ "bar_date": "2026-11-30",
  "equity_usd": 1190.79,
- "fx_usdhkd": 7.8327,
+ "fx_usdhkd": 7.8,
  "max_position_usd": 297.7,
  "risk_per_trade_usd": 23.82,
  "universe_size": 54,
@@ -14,12 +14,12 @@
    "ticker": "LYFT",
    "pass": false,
    "fail": [
-    "R:R 0.4 < 2.0"
+    "R:R 0.6 < 2.0"
    ],
-   "score": 93.9,
-   "confidence": 93.9,
+   "score": 93.3,
+   "confidence": 93.3,
    "components": {
-    "rs": 28.9,
+    "rs": 28.3,
     "trend": 25,
     "momentum": 15,
     "setup": 15,
@@ -27,44 +27,44 @@
     "rr": 0
    },
    "setup": "上升趨勢回踩MA20",
-   "close": 17.85,
-   "rsi": 58.4,
-   "ex_qqq_20d_pp": 17.77,
-   "ex_qqq_60d_pp": 11.09,
-   "dollar_vol20_musd": 206.4,
+   "close": 17.42,
+   "rsi": 54.5,
+   "ex_qqq_20d_pp": 12.48,
+   "ex_qqq_60d_pp": 9.1,
+   "dollar_vol20_musd": 208.0,
    "entry_zone": [
-    17.41,
-    17.85
+    17.04,
+    17.42
    ],
-   "entry": 17.85,
-   "stop": 15.2,
-   "stop_pct": 14.83,
+   "entry": 17.42,
+   "stop": 14.84,
+   "stop_pct": 14.8,
    "target": 18.84,
-   "target_pct": 5.55,
-   "rr": 0.37,
+   "target_pct": 8.15,
+   "rr": 0.55,
    "target_mode": "前高阻力",
-   "atr_pct": 4.94,
-   "shares": 8,
-   "cost_usd": 142.8,
-   "cost_hkd": 1119.0,
-   "risk_usd": 21.18,
-   "fee_drag_pct": 2.82,
+   "atr_pct": 4.93,
+   "shares": 9,
+   "cost_usd": 156.78,
+   "cost_hkd": 1223.0,
+   "risk_usd": 23.21,
+   "fee_drag_pct": 2.58,
    "earnings_days": null,
    "why": [
-    "相對 QQQ：20日 +17.8pp / 60日 +11.1pp",
+    "相對 QQQ：20日 +12.5pp / 60日 +9.1pp",
     "結構：價 > MA20，MA20 > MA50，MA50 向上",
-    "RSI 58，setup：上升趨勢回踩MA20，ATR 4.9%"
+    "RSI 55，setup：上升趨勢回踩MA20，ATR 4.9%"
    ],
    "earnings_date": null,
    "earnings_known": true,
-   "bar_date": "2026-11-27",
+   "bar_date": "2026-11-30",
    "theme": "INTERNET"
   },
   {
    "ticker": "RIOT",
    "pass": false,
    "fail": [
-    "注碼太細：來回手續費佔 3.8%（> 3.0%）"
+    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
    ],
    "score": 74.4,
    "confidence": 74.4,
@@ -77,99 +77,49 @@
     "rr": 5
    },
    "setup": "趨勢延續",
-   "close": 17.65,
-   "rsi": 54.8,
-   "ex_qqq_20d_pp": 37.45,
-   "ex_qqq_60d_pp": 2.93,
-   "dollar_vol20_musd": 487.5,
+   "close": 18.83,
+   "rsi": 59.6,
+   "ex_qqq_20d_pp": 51.68,
+   "ex_qqq_60d_pp": -2.63,
+   "dollar_vol20_musd": 489.0,
    "entry_zone": [
-    16.83,
-    17.65
+    18.02,
+    18.83
    ],
-   "entry": 17.65,
-   "stop": 14.12,
+   "entry": 18.83,
+   "stop": 15.06,
    "stop_pct": 20.0,
    "target": 30.32,
-   "target_pct": 71.78,
-   "rr": 3.59,
+   "target_pct": 61.02,
+   "rr": 3.05,
    "target_mode": "前高阻力",
-   "atr_pct": 9.28,
+   "atr_pct": 8.61,
    "shares": 6,
-   "cost_usd": 105.9,
-   "cost_hkd": 829.0,
-   "risk_usd": 21.18,
-   "fee_drag_pct": 3.81,
+   "cost_usd": 112.98,
+   "cost_hkd": 881.0,
+   "risk_usd": 22.6,
+   "fee_drag_pct": 3.57,
    "earnings_days": null,
    "why": [
-    "相對 QQQ：20日 +37.5pp / 60日 +2.9pp",
+    "相對 QQQ：20日 +51.7pp / 60日 -2.6pp",
     "結構：價 > MA20，MA20 < MA50，MA50 向下",
-    "RSI 55，setup：趨勢延續，ATR 9.3%"
+    "RSI 60，setup：趨勢延續，ATR 8.6%"
    ],
    "earnings_date": null,
    "earnings_known": true,
-   "bar_date": "2026-11-27",
+   "bar_date": "2026-11-30",
    "theme": "BTC_MINING_HPC"
-  },
-  {
-   "ticker": "CELH",
-   "pass": false,
-   "fail": [
-    "R:R 1.3 < 2.0"
-   ],
-   "score": 73.3,
-   "confidence": 73.3,
-   "components": {
-    "rs": 28.3,
-    "trend": 13,
-    "momentum": 15,
-    "setup": 7,
-    "liquidity": 10,
-    "rr": 0
-   },
-   "setup": "趨勢延續",
-   "close": 30.21,
-   "rsi": 50.6,
-   "ex_qqq_20d_pp": 16.28,
-   "ex_qqq_60d_pp": 4.76,
-   "dollar_vol20_musd": 185.2,
-   "entry_zone": [
-    30.21,
-    30.21
-   ],
-   "entry": 30.21,
-   "stop": 25.49,
-   "stop_pct": 15.61,
-   "target": 36.15,
-   "target_pct": 19.66,
-   "rr": 1.26,
-   "target_mode": "前高阻力",
-   "atr_pct": 5.2,
-   "shares": 5,
-   "cost_usd": 151.05,
-   "cost_hkd": 1183.0,
-   "risk_usd": 23.58,
-   "fee_drag_pct": 2.66,
-   "earnings_days": null,
-   "why": [
-    "相對 QQQ：20日 +16.3pp / 60日 +4.8pp",
-    "結構：價 < MA20，MA20 > MA50，MA50 向上",
-    "RSI 51，setup：趨勢延續，ATR 5.2%"
-   ],
-   "earnings_date": null,
-   "earnings_known": true,
-   "bar_date": "2026-11-27",
-   "theme": "HEALTH_CONSUMER"
   },
   {
    "ticker": "CAVA",
    "pass": false,
    "fail": [
-    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
+    "注碼太細：來回手續費佔 3.5%（> 3.0%）"
    ],
-   "score": 71.0,
-   "confidence": 71.0,
+   "score": 71.6,
+   "confidence": 71.6,
    "components": {
-    "rs": 26.0,
+    "rs": 26.6,
     "trend": 8,
     "momentum": 15,
     "setup": 7,
@@ -177,279 +127,480 @@
     "rr": 5
    },
    "setup": "趨勢延續",
-   "close": 55.73,
-   "rsi": 50.4,
-   "ex_qqq_20d_pp": 3.12,
-   "ex_qqq_60d_pp": -1.59,
-   "dollar_vol20_musd": 197.4,
+   "close": 56.77,
+   "rsi": 52.6,
+   "ex_qqq_20d_pp": 1.33,
+   "ex_qqq_60d_pp": 0.35,
+   "dollar_vol20_musd": 197.5,
    "entry_zone": [
-    55.73,
-    55.73
+    56.77,
+    56.77
    ],
-   "entry": 55.73,
-   "stop": 46.35,
-   "stop_pct": 16.83,
+   "entry": 56.77,
+   "stop": 47.51,
+   "stop_pct": 16.3,
    "target": 92.32,
-   "target_pct": 65.65,
-   "rr": 3.9,
+   "target_pct": 62.61,
+   "rr": 3.84,
    "target_mode": "前高阻力",
-   "atr_pct": 5.61,
+   "atr_pct": 5.43,
    "shares": 2,
-   "cost_usd": 111.46,
-   "cost_hkd": 873.0,
-   "risk_usd": 18.76,
-   "fee_drag_pct": 3.6,
+   "cost_usd": 113.54,
+   "cost_hkd": 886.0,
+   "risk_usd": 18.51,
+   "fee_drag_pct": 3.53,
    "earnings_days": null,
    "why": [
-    "相對 QQQ：20日 +3.1pp / 60日 -1.6pp",
+    "相對 QQQ：20日 +1.3pp / 60日 +0.3pp",
     "結構：價 < MA20，MA20 > MA50，MA50 向下",
-    "RSI 50，setup：趨勢延續，ATR 5.6%"
+    "RSI 53，setup：趨勢延續，ATR 5.4%"
    ],
    "earnings_date": null,
    "earnings_known": true,
-   "bar_date": "2026-11-27",
+   "bar_date": "2026-11-30",
    "theme": "HEALTH_CONSUMER"
   }
  ],
  "all": [
   {
-   "ticker": "U",
-   "score": 95.0,
+   "ticker": "LYFT",
+   "score": 93.3,
    "pass": false,
    "fail": [
-    "注碼太細：來回手續費佔 4.0%（> 3.0%）",
-    "R:R 0.4 < 2.0"
+    "R:R 0.6 < 2.0"
    ],
-   "close": 50.3,
-   "rsi": 59.3,
-   "rr": 0.44,
+   "close": 17.42,
+   "rsi": 54.5,
+   "rr": 0.55,
    "setup": "上升趨勢回踩MA20",
    "theme": "INTERNET",
    "earnings_date": null,
-   "ex_qqq_20d_pp": 37.08,
-   "ex_qqq_60d_pp": 31.62,
-   "dollar_vol20_musd": 684.5
+   "ex_qqq_20d_pp": 12.48,
+   "ex_qqq_60d_pp": 9.1,
+   "dollar_vol20_musd": 208.0
   },
   {
-   "ticker": "LYFT",
-   "score": 93.9,
+   "ticker": "CELH",
+   "score": 89.9,
    "pass": false,
    "fail": [
-    "R:R 0.4 < 2.0"
+    "注碼太細：來回手續費佔 3.1%（> 3.0%）",
+    "R:R 0.8 < 2.0"
    ],
-   "close": 17.85,
-   "rsi": 58.4,
-   "rr": 0.37,
+   "close": 32.16,
+   "rsi": 58.1,
+   "rr": 0.81,
    "setup": "上升趨勢回踩MA20",
+   "theme": "HEALTH_CONSUMER",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": 15.12,
+   "ex_qqq_60d_pp": 10.03,
+   "dollar_vol20_musd": 186.8
+  },
+  {
+   "ticker": "U",
+   "score": 87.0,
+   "pass": false,
+   "fail": [
+    "注碼太細：來回手續費佔 3.9%（> 3.0%）",
+    "R:R 0.3 < 2.0"
+   ],
+   "close": 51.32,
+   "rsi": 61.3,
+   "rr": 0.34,
+   "setup": "趨勢延續",
    "theme": "INTERNET",
    "earnings_date": null,
-   "ex_qqq_20d_pp": 17.77,
-   "ex_qqq_60d_pp": 11.09,
-   "dollar_vol20_musd": 206.4
+   "ex_qqq_20d_pp": 40.81,
+   "ex_qqq_60d_pp": 30.25,
+   "dollar_vol20_musd": 684.0
   },
   {
    "ticker": "RIOT",
    "score": 74.4,
    "pass": false,
    "fail": [
-    "注碼太細：來回手續費佔 3.8%（> 3.0%）"
+    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
    ],
-   "close": 17.65,
-   "rsi": 54.8,
-   "rr": 3.59,
+   "close": 18.83,
+   "rsi": 59.6,
+   "rr": 3.05,
    "setup": "趨勢延續",
    "theme": "BTC_MINING_HPC",
    "earnings_date": null,
-   "ex_qqq_20d_pp": 37.45,
-   "ex_qqq_60d_pp": 2.93,
-   "dollar_vol20_musd": 487.5
+   "ex_qqq_20d_pp": 51.68,
+   "ex_qqq_60d_pp": -2.63,
+   "dollar_vol20_musd": 489.0
   },
   {
-   "ticker": "CELH",
-   "score": 73.3,
-   "pass": false,
-   "fail": [
-    "R:R 1.3 < 2.0"
-   ],
-   "close": 30.21,
-   "rsi": 50.6,
-   "rr": 1.26,
-   "setup": "趨勢延續",
-   "theme": "HEALTH_CONSUMER",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": 16.28,
-   "ex_qqq_60d_pp": 4.76,
-   "dollar_vol20_musd": 185.2
-  },
-  {
-   "ticker": "PLTR",
+   "ticker": "SNAP",
    "score": 71.7,
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
-    "每股太貴：25% 上限只買到 0 股",
+    "注碼太細：來回手續費佔 3.5%（> 3.0%）",
     "R:R 1.4 < 2.0"
    ],
-   "close": 172.17,
-   "rsi": 51.5,
+   "close": 5.35,
+   "rsi": 50.3,
    "rr": 1.4,
    "setup": "趨勢延續",
-   "theme": "DATA_AI",
-   "earnings_date": "2027-02-01",
-   "ex_qqq_20d_pp": -3.35,
-   "ex_qqq_60d_pp": 9.81,
-   "dollar_vol20_musd": 4222.3
+   "theme": "INTERNET",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": 4.87,
+   "ex_qqq_60d_pp": 2.15,
+   "dollar_vol20_musd": 239.0
   },
   {
    "ticker": "CAVA",
-   "score": 71.0,
+   "score": 71.6,
    "pass": false,
    "fail": [
-    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
+    "注碼太細：來回手續費佔 3.5%（> 3.0%）"
    ],
-   "close": 55.73,
-   "rsi": 50.4,
-   "rr": 3.9,
+   "close": 56.77,
+   "rsi": 52.6,
+   "rr": 3.84,
    "setup": "趨勢延續",
    "theme": "HEALTH_CONSUMER",
    "earnings_date": null,
-   "ex_qqq_20d_pp": 3.12,
-   "ex_qqq_60d_pp": -1.59,
-   "dollar_vol20_musd": 197.4
-  },
-  {
-   "ticker": "SHOP",
-   "score": 61.2,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "每股太貴：25% 上限只買到 0 股",
-    "R:R 1.5 < 2.0"
-   ],
-   "close": 141.78,
-   "rsi": 46.8,
-   "rr": 1.48,
-   "setup": "趨勢延續",
-   "theme": "INTERNET",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -6.05,
-   "ex_qqq_60d_pp": 8.15,
-   "dollar_vol20_musd": 1252.7
-  },
-  {
-   "ticker": "PATH",
-   "score": 57.2,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "4 日內有業績（跳空風險，唔喺業績前開新倉）"
-   ],
-   "close": 12.65,
-   "rsi": 49.0,
-   "rr": 3.21,
-   "setup": "趨勢延續",
-   "theme": "AI_SOFTWARE",
-   "earnings_date": "2026-12-04",
-   "ex_qqq_20d_pp": 0.8,
-   "ex_qqq_60d_pp": -21.47,
-   "dollar_vol20_musd": 291.4
-  },
-  {
-   "ticker": "RIVN",
-   "score": 56.6,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.0%（> 3.0%）"
-   ],
-   "close": 12.18,
-   "rsi": 48.0,
-   "rr": 3.9,
-   "setup": "趨勢延續",
-   "theme": "EV",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": 15.37,
-   "ex_qqq_60d_pp": -13.76,
-   "dollar_vol20_musd": 405.8
-  },
-  {
-   "ticker": "RKLB",
-   "score": 54.3,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.9%（> 3.0%）"
-   ],
-   "close": 50.88,
-   "rsi": 45.2,
-   "rr": 6.77,
-   "setup": "趨勢延續",
-   "theme": "SPACE",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -4.91,
-   "ex_qqq_60d_pp": -11.15,
-   "dollar_vol20_musd": 1037.9
+   "ex_qqq_20d_pp": 1.33,
+   "ex_qqq_60d_pp": 0.35,
+   "dollar_vol20_musd": 197.5
   },
   {
    "ticker": "LAES",
-   "score": 53.1,
+   "score": 70.2,
    "pass": false,
    "fail": [
     "股價 < $2.0",
-    "成交額 $7M < $20M",
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.8%（> 3.0%）"
+    "成交額 $17M < $20M",
+    "注碼太細：來回手續費佔 3.7%（> 3.0%）"
    ],
-   "close": 1.37,
-   "rsi": 50.3,
-   "rr": 7.81,
-   "setup": "趨勢延續",
+   "close": 1.74,
+   "rsi": 61.8,
+   "rr": 5.09,
+   "setup": "放量突破20日高",
    "theme": "QUANTUM",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -3.74,
-   "ex_qqq_60d_pp": -33.74,
-   "dollar_vol20_musd": 6.8
-  },
-  {
-   "ticker": "SNAP",
-   "score": 50.5,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.6%（> 3.0%）",
-    "R:R 1.6 < 2.0"
-   ],
-   "close": 5.19,
-   "rsi": 47.4,
-   "rr": 1.6,
-   "setup": "趨勢延續",
-   "theme": "INTERNET",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": 0.37,
-   "ex_qqq_60d_pp": 1.06,
-   "dollar_vol20_musd": 243.0
+   "ex_qqq_20d_pp": 23.05,
+   "ex_qqq_60d_pp": -19.21,
+   "dollar_vol20_musd": 16.7
   },
   {
    "ticker": "LUNR",
-   "score": 50.4,
+   "score": 68.2,
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
     "注碼太細：來回手續費佔 3.7%（> 3.0%）"
    ],
-   "close": 10.0,
-   "rsi": 45.3,
-   "rr": 10.48,
+   "close": 10.96,
+   "rsi": 50.5,
+   "rr": 9.1,
    "setup": "趨勢延續",
    "theme": "SPACE",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -5.39,
-   "ex_qqq_60d_pp": -24.49,
-   "dollar_vol20_musd": 114.9
+   "ex_qqq_20d_pp": 7.4,
+   "ex_qqq_60d_pp": -17.15,
+   "dollar_vol20_musd": 118.8
+  },
+  {
+   "ticker": "WULF",
+   "score": 67.1,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.8%（> 3.0%）"
+   ],
+   "close": 11.91,
+   "rsi": 50.4,
+   "rr": 7.53,
+   "setup": "趨勢延續",
+   "theme": "BTC_MINING_HPC",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": 6.22,
+   "ex_qqq_60d_pp": -18.32,
+   "dollar_vol20_musd": 608.2
+  },
+  {
+   "ticker": "RKLB",
+   "score": 63.5,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.7%（> 3.0%）"
+   ],
+   "close": 54.27,
+   "rsi": 49.4,
+   "rr": 5.91,
+   "setup": "趨勢延續",
+   "theme": "SPACE",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": 3.84,
+   "ex_qqq_60d_pp": -6.66,
+   "dollar_vol20_musd": 1038.8
+  },
+  {
+   "ticker": "PLTR",
+   "score": 61.9,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "每股太貴：25% 上限只買到 0 股",
+    "R:R 1.6 < 2.0"
+   ],
+   "close": 168.39,
+   "rsi": 48.8,
+   "rr": 1.58,
+   "setup": "趨勢延續",
+   "theme": "DATA_AI",
+   "earnings_date": "2027-02-01",
+   "ex_qqq_20d_pp": -3.85,
+   "ex_qqq_60d_pp": 0.55,
+   "dollar_vol20_musd": 4224.4
+  },
+  {
+   "ticker": "MP",
+   "score": 57.2,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
+   ],
+   "close": 37.14,
+   "rsi": 48.3,
+   "rr": 3.5,
+   "setup": "趨勢延續",
+   "theme": "MATERIALS_URANIUM",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -1.46,
+   "ex_qqq_60d_pp": -22.65,
+   "dollar_vol20_musd": 256.2
+  },
+  {
+   "ticker": "HUT",
+   "score": 55.5,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
+   ],
+   "close": 56.35,
+   "rsi": 47.8,
+   "rr": 6.52,
+   "setup": "趨勢延續",
+   "theme": "BTC_MINING_HPC",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -0.45,
+   "ex_qqq_60d_pp": -27.74,
+   "dollar_vol20_musd": 375.4
+  },
+  {
+   "ticker": "RIVN",
+   "score": 53.8,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.0%（> 3.0%）"
+   ],
+   "close": 12.24,
+   "rsi": 48.6,
+   "rr": 3.99,
+   "setup": "趨勢延續",
+   "theme": "EV",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": 5.34,
+   "ex_qqq_60d_pp": -14.77,
+   "dollar_vol20_musd": 392.1
+  },
+  {
+   "ticker": "AI",
+   "score": 51.0,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.5%（> 3.0%）",
+    "R:R 1.3 < 2.0",
+    "2 日內有業績（跳空風險，唔喺業績前開新倉）"
+   ],
+   "close": 10.46,
+   "rsi": 45.6,
+   "rr": 1.3,
+   "setup": "趨勢延續",
+   "theme": "AI_SOFTWARE",
+   "earnings_date": "2026-12-02",
+   "ex_qqq_20d_pp": -7.05,
+   "ex_qqq_60d_pp": 4.26,
+   "dollar_vol20_musd": 42.5
+  },
+  {
+   "ticker": "RDDT",
+   "score": 50.9,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "每股太貴：25% 上限只買到 1 股"
+   ],
+   "close": 95.6,
+   "rsi": 40.1,
+   "rr": 5.88,
+   "setup": "趨勢延續",
+   "theme": "INTERNET",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": 8.9,
+   "ex_qqq_60d_pp": -30.42,
+   "dollar_vol20_musd": 535.1
+  },
+  {
+   "ticker": "NIO",
+   "score": 50.4,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.0%（> 3.0%）",
+    "1 日內有業績（跳空風險，唔喺業績前開新倉）"
+   ],
+   "close": 2.89,
+   "rsi": 45.5,
+   "rr": 5.11,
+   "setup": "趨勢延續",
+   "theme": "EV",
+   "earnings_date": "2026-12-01",
+   "ex_qqq_20d_pp": -5.29,
+   "ex_qqq_60d_pp": -16.84,
+   "dollar_vol20_musd": 144.6
+  },
+  {
+   "ticker": "SHOP",
+   "score": 50.3,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "每股太貴：25% 上限只買到 0 股",
+    "R:R 1.7 < 2.0"
+   ],
+   "close": 136.86,
+   "rsi": 43.4,
+   "rr": 1.66,
+   "setup": "趨勢延續",
+   "theme": "INTERNET",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -8.42,
+   "ex_qqq_60d_pp": 2.11,
+   "dollar_vol20_musd": 1255.0
+  },
+  {
+   "ticker": "RXRX",
+   "score": 49.8,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
+   ],
+   "close": 3.04,
+   "rsi": 46.4,
+   "rr": 3.54,
+   "setup": "趨勢延續",
+   "theme": "BIOTECH_AI",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -19.88,
+   "ex_qqq_60d_pp": -3.33,
+   "dollar_vol20_musd": 75.7
+  },
+  {
+   "ticker": "AFRM",
+   "score": 49.5,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.2%（> 3.0%）"
+   ],
+   "close": 63.02,
+   "rsi": 46.0,
+   "rr": 2.49,
+   "setup": "趨勢延續",
+   "theme": "FINTECH",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -9.54,
+   "ex_qqq_60d_pp": -6.89,
+   "dollar_vol20_musd": 331.0
+  },
+  {
+   "ticker": "CORZ",
+   "score": 48.7,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.7%（> 3.0%）"
+   ],
+   "close": 12.31,
+   "rsi": 46.0,
+   "rr": 7.36,
+   "setup": "趨勢延續",
+   "theme": "BTC_MINING_HPC",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -2.41,
+   "ex_qqq_60d_pp": -22.94,
+   "dollar_vol20_musd": 243.9
+  },
+  {
+   "ticker": "IONQ",
+   "score": 47.0,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.8%（> 3.0%）"
+   ],
+   "close": 26.26,
+   "rsi": 45.3,
+   "rr": 7.1,
+   "setup": "趨勢延續",
+   "theme": "QUANTUM",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -7.9,
+   "ex_qqq_60d_pp": -24.41,
+   "dollar_vol20_musd": 664.6
+  },
+  {
+   "ticker": "TEM",
+   "score": 46.6,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "每股太貴：25% 上限只買到 1 股"
+   ],
+   "close": 59.87,
+   "rsi": 42.7,
+   "rr": 2.44,
+   "setup": "趨勢延續",
+   "theme": "AI_SOFTWARE",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -12.42,
+   "ex_qqq_60d_pp": 0.89,
+   "dollar_vol20_musd": 455.1
+  },
+  {
+   "ticker": "CRWV",
+   "score": 44.7,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 4.2%（> 3.0%）"
+   ],
+   "close": 47.96,
+   "rsi": 45.2,
+   "rr": 7.72,
+   "setup": "趨勢延續",
+   "theme": "AI_CLOUD_INFRA",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -7.91,
+   "ex_qqq_60d_pp": -34.99,
+   "dollar_vol20_musd": 3595.3
   },
   {
    "ticker": "DKNG",
-   "score": 44.1,
+   "score": 40.1,
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
@@ -457,521 +608,358 @@
    ],
    "close": 17.83,
    "rsi": 44.1,
-   "rr": 3.45,
+   "rr": 3.49,
    "setup": "趨勢延續",
    "theme": "HEALTH_CONSUMER",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -4.95,
-   "ex_qqq_60d_pp": -18.14,
-   "dollar_vol20_musd": 358.6
+   "ex_qqq_20d_pp": -10.05,
+   "ex_qqq_60d_pp": -18.0,
+   "dollar_vol20_musd": 357.7
   },
   {
-   "ticker": "AFRM",
-   "score": 43.8,
+   "ticker": "BBAI",
+   "score": 38.5,
    "pass": false,
    "fail": [
+    "股價 < $2.0",
     "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.2%（> 3.0%）"
+    "注碼太細：來回手續費佔 3.7%（> 3.0%）"
    ],
-   "close": 61.875,
-   "rsi": 43.6,
-   "rr": 2.52,
+   "close": 1.91,
+   "rsi": 45.9,
+   "rr": 6.05,
    "setup": "趨勢延續",
-   "theme": "FINTECH",
+   "theme": "AI_SOFTWARE",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -8.33,
-   "ex_qqq_60d_pp": -8.27,
-   "dollar_vol20_musd": 322.4
+   "ex_qqq_20d_pp": -21.85,
+   "ex_qqq_60d_pp": -27.61,
+   "dollar_vol20_musd": 42.4
   },
   {
-   "ticker": "NIO",
-   "score": 43.5,
+   "ticker": "PATH",
+   "score": 38.4,
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.1%（> 3.0%）",
-    "1 日內有業績（跳空風險，唔喺業績前開新倉）"
+    "4 日內有業績（跳空風險，唔喺業績前開新倉）"
    ],
-   "close": 2.85,
-   "rsi": 43.8,
-   "rr": 5.6,
+   "close": 12.09,
+   "rsi": 43.4,
+   "rr": 3.52,
    "setup": "趨勢延續",
-   "theme": "EV",
-   "earnings_date": "2026-12-01",
-   "ex_qqq_20d_pp": -5.16,
-   "ex_qqq_60d_pp": -17.95,
-   "dollar_vol20_musd": 141.5
+   "theme": "AI_SOFTWARE",
+   "earnings_date": "2026-12-04",
+   "ex_qqq_20d_pp": -7.26,
+   "ex_qqq_60d_pp": -25.35,
+   "dollar_vol20_musd": 294.5
   },
   {
-   "ticker": "WULF",
-   "score": 42.9,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.4%（> 3.0%）"
-   ],
-   "close": 10.77,
-   "rsi": 44.4,
-   "rr": 8.85,
-   "setup": "趨勢延續",
-   "theme": "BTC_MINING_HPC",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -6.53,
-   "ex_qqq_60d_pp": -19.11,
-   "dollar_vol20_musd": 608.5
-  },
-  {
-   "ticker": "TEM",
-   "score": 42.6,
+   "ticker": "JOBY",
+   "score": 36.2,
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
     "注碼太細：來回手續費佔 3.6%（> 3.0%）"
    ],
-   "close": 55.91,
-   "rsi": 37.0,
-   "rr": 2.97,
+   "close": 4.02,
+   "rsi": 39.3,
+   "rr": 7.8,
    "setup": "趨勢延續",
-   "theme": "AI_SOFTWARE",
+   "theme": "EVTOL",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -19.18,
-   "ex_qqq_60d_pp": -1.52,
-   "dollar_vol20_musd": 469.2
+   "ex_qqq_20d_pp": -13.28,
+   "ex_qqq_60d_pp": -33.19,
+   "dollar_vol20_musd": 112.8
   },
   {
-   "ticker": "AI",
-   "score": 41.9,
+   "ticker": "SOFI",
+   "score": 35.8,
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.6%（> 3.0%）",
-    "R:R 1.4 < 2.0",
-    "2 日內有業績（跳空風險，唔喺業績前開新倉）"
+    "注碼太細：來回手續費佔 3.3%（> 3.0%）"
    ],
-   "close": 10.22,
-   "rsi": 42.8,
-   "rr": 1.41,
+   "close": 13.48,
+   "rsi": 39.1,
+   "rr": 2.62,
    "setup": "趨勢延續",
-   "theme": "AI_SOFTWARE",
-   "earnings_date": "2026-12-02",
-   "ex_qqq_20d_pp": -7.03,
-   "ex_qqq_60d_pp": 5.36,
-   "dollar_vol20_musd": 42.4
+   "theme": "FINTECH",
+   "earnings_date": "2027-01-28",
+   "ex_qqq_20d_pp": -14.89,
+   "ex_qqq_60d_pp": -18.88,
+   "dollar_vol20_musd": 740.3
   },
   {
-   "ticker": "MP",
-   "score": 41.8,
+   "ticker": "OKLO",
+   "score": 35.6,
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
     "注碼太細：來回手續費佔 3.7%（> 3.0%）"
    ],
-   "close": 35.81,
-   "rsi": 44.0,
-   "rr": 3.82,
+   "close": 21.64,
+   "rsi": 42.3,
+   "rr": 9.56,
    "setup": "趨勢延續",
-   "theme": "MATERIALS_URANIUM",
+   "theme": "NUCLEAR",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -5.01,
-   "ex_qqq_60d_pp": -26.32,
-   "dollar_vol20_musd": 253.6
+   "ex_qqq_20d_pp": -9.61,
+   "ex_qqq_60d_pp": -37.39,
+   "dollar_vol20_musd": 243.5
   },
   {
-   "ticker": "CORZ",
-   "score": 40.7,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
-   ],
-   "close": 11.36,
-   "rsi": 40.9,
-   "rr": 8.39,
-   "setup": "趨勢延續",
-   "theme": "BTC_MINING_HPC",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -12.28,
-   "ex_qqq_60d_pp": -24.21,
-   "dollar_vol20_musd": 244.5
-  },
-  {
-   "ticker": "IONQ",
-   "score": 39.5,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 4.0%（> 3.0%）"
-   ],
-   "close": 24.97,
-   "rsi": 42.0,
-   "rr": 7.8,
-   "setup": "趨勢延續",
-   "theme": "QUANTUM",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -12.28,
-   "ex_qqq_60d_pp": -25.45,
-   "dollar_vol20_musd": 669.8
-  },
-  {
-   "ticker": "SOFI",
-   "score": 39.2,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.4%（> 3.0%）"
-   ],
-   "close": 13.37,
-   "rsi": 38.0,
-   "rr": 2.57,
-   "setup": "趨勢延續",
-   "theme": "FINTECH",
-   "earnings_date": "2027-01-28",
-   "ex_qqq_20d_pp": -15.08,
-   "ex_qqq_60d_pp": -16.84,
-   "dollar_vol20_musd": 765.4
-  },
-  {
-   "ticker": "RXRX",
-   "score": 39.0,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
-   ],
-   "close": 2.71,
-   "rsi": 38.2,
-   "rr": 4.58,
-   "setup": "趨勢延續",
-   "theme": "BIOTECH_AI",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -27.09,
-   "ex_qqq_60d_pp": -11.61,
-   "dollar_vol20_musd": 75.2
-  },
-  {
-   "ticker": "HUT",
-   "score": 38.4,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.8%（> 3.0%）"
-   ],
-   "close": 52.46,
-   "rsi": 43.9,
-   "rr": 7.38,
-   "setup": "趨勢延續",
-   "theme": "BTC_MINING_HPC",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -12.05,
-   "ex_qqq_60d_pp": -26.76,
-   "dollar_vol20_musd": 377.7
-  },
-  {
-   "ticker": "JOBY",
-   "score": 37.8,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
-   ],
-   "close": 4.05,
-   "rsi": 39.7,
-   "rr": 7.71,
-   "setup": "趨勢延續",
-   "theme": "EVTOL",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -11.28,
-   "ex_qqq_60d_pp": -32.4,
-   "dollar_vol20_musd": 111.7
-  },
-  {
-   "ticker": "HOOD",
-   "score": 37.3,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "每股太貴：25% 上限只買到 1 股"
-   ],
-   "close": 67.92,
-   "rsi": 34.3,
-   "rr": 4.33,
-   "setup": "趨勢延續",
-   "theme": "FINTECH",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -16.85,
-   "ex_qqq_60d_pp": -28.3,
-   "dollar_vol20_musd": 1476.7
-  },
-  {
-   "ticker": "PLUG",
-   "score": 36.7,
-   "pass": false,
-   "fail": [
-    "股價 < $2.0",
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.9%（> 3.0%）"
-   ],
-   "close": 1.16,
-   "rsi": 44.2,
-   "rr": 9.05,
-   "setup": "趨勢延續",
-   "theme": "CLEAN_ENERGY",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -9.31,
-   "ex_qqq_60d_pp": -36.28,
-   "dollar_vol20_musd": 83.2
-  },
-  {
-   "ticker": "SMCI",
-   "score": 35.6,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.4%（> 3.0%）"
-   ],
-   "close": 23.76,
-   "rsi": 38.1,
-   "rr": 4.63,
-   "setup": "趨勢延續",
-   "theme": "AI_CLOUD_INFRA",
-   "earnings_date": "2027-02-01",
-   "ex_qqq_20d_pp": -21.99,
-   "ex_qqq_60d_pp": -27.57,
-   "dollar_vol20_musd": 1332.1
-  },
-  {
-   "ticker": "UPST",
+   "ticker": "RGTI",
    "score": 35.0,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.8%（> 3.0%）"
-   ],
-   "close": 17.58,
-   "rsi": 37.4,
-   "rr": 5.49,
-   "setup": "趨勢延續",
-   "theme": "FINTECH",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -20.23,
-   "ex_qqq_60d_pp": -29.38,
-   "dollar_vol20_musd": 111.7
-  },
-  {
-   "ticker": "RDDT",
-   "score": 34.5,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "每股太貴：25% 上限只買到 1 股"
-   ],
-   "close": 93.83,
-   "rsi": 38.1,
-   "rr": 6.09,
-   "setup": "趨勢延續",
-   "theme": "INTERNET",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -18.6,
-   "ex_qqq_60d_pp": -32.44,
-   "dollar_vol20_musd": 664.6
-  },
-  {
-   "ticker": "MARA",
-   "score": 33.9,
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
     "注碼太細：來回手續費佔 3.5%（> 3.0%）"
    ],
-   "close": 5.59,
-   "rsi": 37.1,
-   "rr": 9.7,
-   "setup": "趨勢延續",
-   "theme": "BTC_MINING_HPC",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -13.04,
-   "ex_qqq_60d_pp": -38.4,
-   "dollar_vol20_musd": 261.5
-  },
-  {
-   "ticker": "OKLO",
-   "score": 33.3,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.9%（> 3.0%）"
-   ],
-   "close": 20.85,
-   "rsi": 39.4,
-   "rr": 10.11,
-   "setup": "趨勢延續",
-   "theme": "NUCLEAR",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -13.23,
-   "ex_qqq_60d_pp": -39.03,
-   "dollar_vol20_musd": 247.5
-  },
-  {
-   "ticker": "ACHR",
-   "score": 32.8,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
-   ],
-   "close": 3.22,
-   "rsi": 38.5,
-   "rr": 6.32,
-   "setup": "趨勢延續",
-   "theme": "EVTOL",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -17.49,
-   "ex_qqq_60d_pp": -34.8,
-   "dollar_vol20_musd": 106.8
-  },
-  {
-   "ticker": "RGTI",
-   "score": 32.2,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.7%（> 3.0%）"
-   ],
-   "close": 8.53,
-   "rsi": 40.2,
-   "rr": 8.81,
+   "close": 8.91,
+   "rsi": 42.9,
+   "rr": 8.22,
    "setup": "趨勢延續",
    "theme": "QUANTUM",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -20.27,
-   "ex_qqq_60d_pp": -34.42,
-   "dollar_vol20_musd": 184.8
+   "ex_qqq_20d_pp": -16.12,
+   "ex_qqq_60d_pp": -33.01,
+   "dollar_vol20_musd": 185.4
   },
   {
-   "ticker": "COIN",
-   "score": 31.6,
+   "ticker": "HOOD",
+   "score": 33.9,
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
     "每股太貴：25% 上限只買到 1 股"
    ],
-   "close": 107.04,
-   "rsi": 32.0,
-   "rr": 4.73,
+   "close": 69.31,
+   "rsi": 36.7,
+   "rr": 4.14,
    "setup": "趨勢延續",
-   "theme": "CRYPTO",
+   "theme": "FINTECH",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -24.35,
-   "ex_qqq_60d_pp": -30.61,
-   "dollar_vol20_musd": 1196.9
+   "ex_qqq_20d_pp": -13.77,
+   "ex_qqq_60d_pp": -36.13,
+   "dollar_vol20_musd": 1419.4
   },
   {
-   "ticker": "CRWV",
+   "ticker": "ACHR",
+   "score": 33.3,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
+   ],
+   "close": 3.33,
+   "rsi": 41.0,
+   "rr": 5.95,
+   "setup": "趨勢延續",
+   "theme": "EVTOL",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -16.03,
+   "ex_qqq_60d_pp": -33.89,
+   "dollar_vol20_musd": 106.9
+  },
+  {
+   "ticker": "UPST",
+   "score": 32.8,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.9%（> 3.0%）"
+   ],
+   "close": 17.44,
+   "rsi": 36.8,
+   "rr": 5.58,
+   "setup": "趨勢延續",
+   "theme": "FINTECH",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -19.56,
+   "ex_qqq_60d_pp": -30.56,
+   "dollar_vol20_musd": 109.8
+  },
+  {
+   "ticker": "MARA",
+   "score": 32.2,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
+   ],
+   "close": 5.77,
+   "rsi": 39.4,
+   "rr": 9.24,
+   "setup": "趨勢延續",
+   "theme": "BTC_MINING_HPC",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -10.09,
+   "ex_qqq_60d_pp": -41.97,
+   "dollar_vol20_musd": 257.4
+  },
+  {
+   "ticker": "SMCI",
+   "score": 31.6,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.4%（> 3.0%）"
+   ],
+   "close": 23.78,
+   "rsi": 38.2,
+   "rr": 4.62,
+   "setup": "趨勢延續",
+   "theme": "AI_CLOUD_INFRA",
+   "earnings_date": "2027-02-01",
+   "ex_qqq_20d_pp": -23.15,
+   "ex_qqq_60d_pp": -28.91,
+   "dollar_vol20_musd": 1310.6
+  },
+  {
+   "ticker": "QS",
    "score": 31.1,
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 4.5%（> 3.0%）"
+    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
    ],
-   "close": 44.15,
-   "rsi": 40.8,
-   "rr": 8.82,
+   "close": 3.06,
+   "rsi": 36.4,
+   "rr": 8.87,
    "setup": "趨勢延續",
-   "theme": "AI_CLOUD_INFRA",
+   "theme": "EV",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -18.32,
-   "ex_qqq_60d_pp": -37.23,
-   "dollar_vol20_musd": 3585.2
+   "ex_qqq_20d_pp": -19.95,
+   "ex_qqq_60d_pp": -35.56,
+   "dollar_vol20_musd": 60.6
   },
   {
-   "ticker": "QS",
+   "ticker": "APLD",
    "score": 30.5,
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
     "注碼太細：來回手續費佔 3.6%（> 3.0%）"
    ],
-   "close": 3.0,
-   "rsi": 34.6,
-   "rr": 9.15,
+   "close": 13.88,
+   "rsi": 42.6,
+   "rr": 12.77,
    "setup": "趨勢延續",
-   "theme": "EV",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -19.58,
-   "ex_qqq_60d_pp": -36.74,
-   "dollar_vol20_musd": 59.9
+   "theme": "AI_CLOUD_INFRA",
+   "earnings_date": "2027-01-05",
+   "ex_qqq_20d_pp": -17.4,
+   "ex_qqq_60d_pp": -38.14,
+   "dollar_vol20_musd": 435.3
   },
   {
-   "ticker": "MSTR",
+   "ticker": "PLUG",
    "score": 29.9,
+   "pass": false,
+   "fail": [
+    "股價 < $2.0",
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.9%（> 3.0%）"
+   ],
+   "close": 1.09,
+   "rsi": 40.8,
+   "rr": 8.67,
+   "setup": "趨勢延續",
+   "theme": "CLEAN_ENERGY",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -15.75,
+   "ex_qqq_60d_pp": -40.05,
+   "dollar_vol20_musd": 85.3
+  },
+  {
+   "ticker": "COIN",
+   "score": 29.4,
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
     "每股太貴：25% 上限只買到 1 股"
    ],
-   "close": 81.62,
-   "rsi": 28.7,
-   "rr": 5.49,
+   "close": 103.91,
+   "rsi": 30.6,
+   "rr": 5.02,
    "setup": "趨勢延續",
    "theme": "CRYPTO",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -33.37,
-   "ex_qqq_60d_pp": -25.53,
-   "dollar_vol20_musd": 2247.9
-  },
-  {
-   "ticker": "APLD",
-   "score": 28.8,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.5%（> 3.0%）"
-   ],
-   "close": 12.99,
-   "rsi": 39.1,
-   "rr": 13.99,
-   "setup": "趨勢延續",
-   "theme": "AI_CLOUD_INFRA",
-   "earnings_date": "2027-01-05",
-   "ex_qqq_20d_pp": -24.08,
-   "ex_qqq_60d_pp": -39.64,
-   "dollar_vol20_musd": 436.5
-  },
-  {
-   "ticker": "ONDS",
-   "score": 28.2,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.5%（> 3.0%）"
-   ],
-   "close": 4.1,
-   "rsi": 35.7,
-   "rr": 7.7,
-   "setup": "趨勢延續",
-   "theme": "DRONES_DEFENSE",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -31.41,
-   "ex_qqq_60d_pp": -37.91,
-   "dollar_vol20_musd": 223.8
+   "ex_qqq_20d_pp": -22.93,
+   "ex_qqq_60d_pp": -37.78,
+   "dollar_vol20_musd": 1099.6
   },
   {
    "ticker": "QBTS",
-   "score": 27.7,
+   "score": 28.8,
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
     "注碼太細：來回手續費佔 3.6%（> 3.0%）"
    ],
-   "close": 7.58,
-   "rsi": 36.3,
-   "rr": 12.91,
+   "close": 8.12,
+   "rsi": 40.6,
+   "rr": 11.72,
    "setup": "趨勢延續",
    "theme": "QUANTUM",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -25.43,
-   "ex_qqq_60d_pp": -45.82,
-   "dollar_vol20_musd": 156.0
+   "ex_qqq_20d_pp": -19.07,
+   "ex_qqq_60d_pp": -43.43,
+   "dollar_vol20_musd": 155.3
+  },
+  {
+   "ticker": "CIFR",
+   "score": 28.2,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
+   ],
+   "close": 6.32,
+   "rsi": 41.8,
+   "rr": 18.84,
+   "setup": "趨勢延續",
+   "theme": "BTC_MINING_HPC",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -8.62,
+   "ex_qqq_60d_pp": -55.32,
+   "dollar_vol20_musd": 348.6
+  },
+  {
+   "ticker": "ONDS",
+   "score": 27.7,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.5%（> 3.0%）"
+   ],
+   "close": 4.08,
+   "rsi": 35.5,
+   "rr": 7.24,
+   "setup": "趨勢延續",
+   "theme": "DRONES_DEFENSE",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -30.76,
+   "ex_qqq_60d_pp": -38.23,
+   "dollar_vol20_musd": 221.7
+  },
+  {
+   "ticker": "SERV",
+   "score": 27.3,
+   "pass": false,
+   "fail": [
+    "成交額 $12M < $20M",
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.7%（> 3.0%）"
+   ],
+   "close": 2.54,
+   "rsi": 44.7,
+   "rr": 10.19,
+   "setup": "趨勢延續",
+   "theme": "ROBOTICS",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": 2.38,
+   "ex_qqq_60d_pp": -39.12,
+   "dollar_vol20_musd": 11.6
   },
   {
    "ticker": "UUUU",
@@ -979,182 +967,144 @@
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
+    "注碼太細：來回手續費佔 3.5%（> 3.0%）"
    ],
-   "close": 5.71,
-   "rsi": 35.7,
-   "rr": 10.81,
+   "close": 5.91,
+   "rsi": 39.0,
+   "rr": 10.28,
    "setup": "趨勢延續",
    "theme": "MATERIALS_URANIUM",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -21.62,
-   "ex_qqq_60d_pp": -51.83,
-   "dollar_vol20_musd": 60.0
+   "ex_qqq_20d_pp": -18.66,
+   "ex_qqq_60d_pp": -50.52,
+   "dollar_vol20_musd": 59.6
   },
   {
-   "ticker": "OPEN",
+   "ticker": "MSTR",
    "score": 26.5,
    "pass": false,
    "fail": [
-    "股價 < $2.0",
     "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.8%（> 3.0%）"
+    "每股太貴：25% 上限只買到 1 股"
    ],
-   "close": 1.28,
-   "rsi": 38.6,
-   "rr": 16.46,
+   "close": 79.55,
+   "rsi": 27.8,
+   "rr": 5.76,
    "setup": "趨勢延續",
-   "theme": "INTERNET",
+   "theme": "CRYPTO",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -23.64,
-   "ex_qqq_60d_pp": -50.36,
-   "dollar_vol20_musd": 62.1
+   "ex_qqq_20d_pp": -34.36,
+   "ex_qqq_60d_pp": -36.78,
+   "dollar_vol20_musd": 2227.0
   },
   {
-   "ticker": "SERV",
-   "score": 26.2,
-   "pass": false,
-   "fail": [
-    "成交額 $11M < $20M",
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
-   ],
-   "close": 2.45,
-   "rsi": 42.3,
-   "rr": 11.04,
-   "setup": "趨勢延續",
-   "theme": "ROBOTICS",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -4.74,
-   "ex_qqq_60d_pp": -41.48,
-   "dollar_vol20_musd": 11.0
-  },
-  {
-   "ticker": "CLSK",
+   "ticker": "ASTS",
    "score": 26.0,
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
     "注碼太細：來回手續費佔 3.5%（> 3.0%）"
    ],
-   "close": 5.15,
-   "rsi": 33.4,
-   "rr": 13.5,
+   "close": 28.59,
+   "rsi": 41.7,
+   "rr": 12.16,
    "setup": "趨勢延續",
-   "theme": "BTC_MINING_HPC",
+   "theme": "SPACE",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -28.2,
-   "ex_qqq_60d_pp": -46.33,
-   "dollar_vol20_musd": 131.6
+   "ex_qqq_20d_pp": -25.53,
+   "ex_qqq_60d_pp": -45.69,
+   "dollar_vol20_musd": 634.1
   },
   {
-   "ticker": "BBAI",
+   "ticker": "HIMS",
    "score": 25.4,
    "pass": false,
    "fail": [
-    "股價 < $2.0",
     "價低於 MA50（唔接跌緊嘅刀）",
     "注碼太細：來回手續費佔 3.7%（> 3.0%）"
    ],
-   "close": 1.7,
-   "rsi": 36.6,
-   "rr": 7.88,
+   "close": 15.42,
+   "rsi": 30.2,
+   "rr": 7.66,
    "setup": "趨勢延續",
-   "theme": "AI_SOFTWARE",
+   "theme": "HEALTH_CONSUMER",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -27.33,
-   "ex_qqq_60d_pp": -34.16,
-   "dollar_vol20_musd": 42.9
+   "ex_qqq_20d_pp": -39.61,
+   "ex_qqq_60d_pp": -36.28,
+   "dollar_vol20_musd": 331.8
   },
   {
-   "ticker": "CIFR",
-   "score": 25.4,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
-   ],
-   "close": 5.68,
-   "rsi": 36.0,
-   "rr": 21.53,
-   "setup": "趨勢延續",
-   "theme": "BTC_MINING_HPC",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -20.88,
-   "ex_qqq_60d_pp": -54.37,
-   "dollar_vol20_musd": 354.4
-  },
-  {
-   "ticker": "ASTS",
+   "ticker": "SOUN",
    "score": 24.8,
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.7%（> 3.0%）"
-   ],
-   "close": 26.85,
-   "rsi": 38.0,
-   "rr": 13.8,
-   "setup": "趨勢延續",
-   "theme": "SPACE",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -28.66,
-   "ex_qqq_60d_pp": -48.76,
-   "dollar_vol20_musd": 610.9
-  },
-  {
-   "ticker": "SOUN",
-   "score": 24.3,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
     "注碼太細：來回手續費佔 3.6%（> 3.0%）"
    ],
-   "close": 2.78,
-   "rsi": 27.9,
-   "rr": 9.73,
+   "close": 2.83,
+   "rsi": 29.6,
+   "rr": 9.47,
    "setup": "趨勢延續",
    "theme": "AI_SOFTWARE",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -27.24,
-   "ex_qqq_60d_pp": -50.78,
-   "dollar_vol20_musd": 71.2
+   "ex_qqq_20d_pp": -28.25,
+   "ex_qqq_60d_pp": -49.72,
+   "dollar_vol20_musd": 70.3
   },
   {
-   "ticker": "HIMS",
-   "score": 23.7,
-   "pass": false,
-   "fail": [
-    "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.8%（> 3.0%）"
-   ],
-   "close": 15.0,
-   "rsi": 28.0,
-   "rr": 8.02,
-   "setup": "趨勢延續",
-   "theme": "HEALTH_CONSUMER",
-   "earnings_date": null,
-   "ex_qqq_20d_pp": -40.45,
-   "ex_qqq_60d_pp": -39.49,
-   "dollar_vol20_musd": 338.1
-  },
-  {
-   "ticker": "SMR",
-   "score": 23.1,
+   "ticker": "CLSK",
+   "score": 24.3,
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
     "注碼太細：來回手續費佔 3.5%（> 3.0%）"
    ],
-   "close": 3.48,
-   "rsi": 30.7,
-   "rr": 12.03,
+   "close": 5.1,
+   "rsi": 33.1,
+   "rr": 13.68,
+   "setup": "趨勢延續",
+   "theme": "BTC_MINING_HPC",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -28.82,
+   "ex_qqq_60d_pp": -51.17,
+   "dollar_vol20_musd": 131.5
+  },
+  {
+   "ticker": "SMR",
+   "score": 23.7,
+   "pass": false,
+   "fail": [
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.5%（> 3.0%）"
+   ],
+   "close": 3.72,
+   "rsi": 35.5,
+   "rr": 10.93,
    "setup": "趨勢延續",
    "theme": "NUCLEAR",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -32.22,
-   "ex_qqq_60d_pp": -55.39,
-   "dollar_vol20_musd": 141.1
+   "ex_qqq_20d_pp": -29.12,
+   "ex_qqq_60d_pp": -53.55,
+   "dollar_vol20_musd": 135.6
+  },
+  {
+   "ticker": "OPEN",
+   "score": 23.1,
+   "pass": false,
+   "fail": [
+    "股價 < $2.0",
+    "價低於 MA50（唔接跌緊嘅刀）",
+    "注碼太細：來回手續費佔 3.9%（> 3.0%）"
+   ],
+   "close": 1.165,
+   "rsi": 35.1,
+   "rr": 18.58,
+   "setup": "趨勢延續",
+   "theme": "INTERNET",
+   "earnings_date": null,
+   "ex_qqq_20d_pp": -30.59,
+   "ex_qqq_60d_pp": -54.49,
+   "dollar_vol20_musd": 61.3
   },
   {
    "ticker": "IREN",
@@ -1162,36 +1112,35 @@
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.7%（> 3.0%）"
+    "注碼太細：來回手續費佔 3.9%（> 3.0%）"
    ],
-   "close": 13.61,
-   "rsi": 33.4,
-   "rr": 18.21,
+   "close": 14.89,
+   "rsi": 37.5,
+   "rr": 16.21,
    "setup": "趨勢延續",
    "theme": "BTC_MINING_HPC",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -39.16,
-   "ex_qqq_60d_pp": -57.42,
-   "dollar_vol20_musd": 1492.8
+   "ex_qqq_20d_pp": -33.15,
+   "ex_qqq_60d_pp": -55.96,
+   "dollar_vol20_musd": 1513.4
   },
   {
    "ticker": "RCAT",
    "score": 18.0,
    "pass": false,
    "fail": [
-    "股價 < $2.0",
     "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.7%（> 3.0%）"
+    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
    ],
-   "close": 1.88,
-   "rsi": 25.7,
-   "rr": 28.52,
+   "close": 2.32,
+   "rsi": 34.7,
+   "rr": 21.43,
    "setup": "趨勢延續",
    "theme": "DRONES_DEFENSE",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -53.78,
-   "ex_qqq_60d_pp": -69.19,
-   "dollar_vol20_musd": 26.5
+   "ex_qqq_20d_pp": -45.21,
+   "ex_qqq_60d_pp": -64.54,
+   "dollar_vol20_musd": 27.1
   }
  ],
  "errors": [],

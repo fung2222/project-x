@@ -2908,6 +2908,27 @@
       "runs": 1,
       "status": "ok",
       "finished": "2026-11-30T09:44:04+08:00"
+    },
+    "real": {
+      "alerts": {
+        "REAL:VOO:QUOTE": 1
+      },
+      "updated": "2026-11-30T22:30:08+08:00",
+      "last_by": "realwatch"
+    },
+    "open": {
+      "sent": {
+        "main": {
+          "at": "2026-11-30T22:35:04+08:00",
+          "ids": [
+            1216
+          ]
+        }
+      },
+      "runs": 1,
+      "status": "ok",
+      "finished": "2026-11-30T22:35:04+08:00",
+      "executed": []
     }
   }
 }

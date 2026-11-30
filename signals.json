@@ -46647,6 +46647,308 @@
       "is_owned": false,
       "timestamp": "2026-11-27T22:53:04+08:00",
       "date": "2026-11-27"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "signal": "HOLD",
+      "raw_signal": "BUY",
+      "action": "信心度不足，觀望",
+      "confidence": 26.9,
+      "price": 148.41,
+      "change_pct": -1.38,
+      "rsi": 38.1,
+      "macd": -16.3594,
+      "macd_histogram": -0.0917,
+      "macd_bullish": false,
+      "vol_ratio": 0.53,
+      "ma20": 169.32,
+      "ma50": 202.28,
+      "atr": 12.8978,
+      "regime": "CAUTION",
+      "above_ma50": false,
+      "trend_score": -3,
+      "reasons": [
+        "RSI 38 偏低",
+        "⚠️ MACD 柱仍為負",
+        "⚠️ 價格低於 MA50",
+        "⚠️ 趨勢分 -3（下降趨勢）",
+        "VIX CAUTION 調整 -10",
+        "信心度 27% < 門檻 80%"
+      ],
+      "signal_reasons": [
+        "RSI 38 偏低",
+        "⚠️ MACD 柱仍為負",
+        "⚠️ 價格低於 MA50",
+        "⚠️ 趨勢分 -3（下降趨勢）",
+        "VIX CAUTION 調整 -10"
+      ],
+      "is_owned": false,
+      "timestamp": "2026-11-30T22:53:03+08:00",
+      "date": "2026-11-30"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "signal": "HOLD",
+      "raw_signal": "HOLD",
+      "action": "觀望",
+      "confidence": 40.0,
+      "price": 405.1,
+      "change_pct": 1.28,
+      "rsi": 56.4,
+      "macd": 1.4508,
+      "macd_histogram": 0.6581,
+      "macd_bullish": true,
+      "vol_ratio": 0.75,
+      "ma20": 381.98,
+      "ma50": 377.84,
+      "atr": 19.6839,
+      "regime": "CAUTION",
+      "above_ma50": true,
+      "trend_score": 6,
+      "reasons": [
+        "RSI 56 中性",
+        "VIX CAUTION 調整 -10"
+      ],
+      "signal_reasons": [
+        "RSI 56 中性",
+        "VIX CAUTION 調整 -10"
+      ],
+      "is_owned": false,
+      "timestamp": "2026-11-30T22:53:03+08:00",
+      "date": "2026-11-30"
+    },
+    {
+      "ticker": "RKLB",
+      "name": "Rocket Lab",
+      "signal": "HOLD",
+      "raw_signal": "HOLD",
+      "action": "觀望",
+      "confidence": 40.0,
+      "price": 53.94,
+      "change_pct": 6.02,
+      "rsi": 45.2,
+      "macd": -2.9417,
+      "macd_histogram": -0.6379,
+      "macd_bullish": false,
+      "vol_ratio": 0.54,
+      "ma20": 54.07,
+      "ma50": 60.06,
+      "atr": 5.0778,
+      "regime": "CAUTION",
+      "above_ma50": false,
+      "trend_score": -4,
+      "reasons": [
+        "RSI 45 中性",
+        "VIX CAUTION 調整 -10"
+      ],
+      "signal_reasons": [
+        "RSI 45 中性",
+        "VIX CAUTION 調整 -10"
+      ],
+      "is_owned": false,
+      "timestamp": "2026-11-30T22:53:03+08:00",
+      "date": "2026-11-30"
+    },
+    {
+      "ticker": "AMD",
+      "name": "Adv. Micro Devices",
+      "signal": "HOLD",
+      "raw_signal": "HOLD",
+      "action": "中性偏低，觀望",
+      "confidence": 45.0,
+      "price": 431.04,
+      "change_pct": 1.53,
+      "rsi": 40.8,
+      "macd": -29.5778,
+      "macd_histogram": -8.9363,
+      "macd_bullish": false,
+      "vol_ratio": 0.47,
+      "ma20": 482.13,
+      "ma50": 545.94,
+      "atr": 45.2129,
+      "regime": "CAUTION",
+      "above_ma50": false,
+      "trend_score": -5,
+      "reasons": [
+        "RSI 41 中性偏低",
+        "VIX CAUTION 調整 -10"
+      ],
+      "signal_reasons": [
+        "RSI 41 中性偏低",
+        "VIX CAUTION 調整 -10"
+      ],
+      "is_owned": false,
+      "timestamp": "2026-11-30T22:53:03+08:00",
+      "date": "2026-11-30"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "signal": "HOLD",
+      "raw_signal": "HOLD",
+      "action": "中性偏低，觀望",
+      "confidence": 45.0,
+      "price": 492.59,
+      "change_pct": -0.05,
+      "rsi": 40.4,
+      "macd": -8.9241,
+      "macd_histogram": -3.7127,
+      "macd_bullish": false,
+      "vol_ratio": 0.41,
+      "ma20": 515.27,
+      "ma50": 519.45,
+      "atr": 16.5057,
+      "regime": "CAUTION",
+      "above_ma50": false,
+      "trend_score": -2,
+      "reasons": [
+        "RSI 40 中性偏低",
+        "VIX CAUTION 調整 -10"
+      ],
+      "signal_reasons": [
+        "RSI 40 中性偏低",
+        "VIX CAUTION 調整 -10"
+      ],
+      "is_owned": false,
+      "timestamp": "2026-11-30T22:53:04+08:00",
+      "date": "2026-11-30"
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "signal": "HOLD",
+      "raw_signal": "BUY",
+      "action": "信心度不足，觀望",
+      "confidence": 44.7,
+      "price": 282.15,
+      "change_pct": 2.61,
+      "rsi": 38.3,
+      "macd": -11.6999,
+      "macd_histogram": 0.7845,
+      "macd_bullish": true,
+      "vol_ratio": 0.5,
+      "ma20": 282.61,
+      "ma50": 316.79,
+      "atr": 11.6859,
+      "regime": "CAUTION",
+      "above_ma50": false,
+      "trend_score": -4,
+      "reasons": [
+        "RSI 38 偏低",
+        "MACD 柱為正（看漲確認）",
+        "⚠️ 價格低於 MA50",
+        "⚠️ 趨勢分 -4（下降趨勢）",
+        "VIX CAUTION 調整 -10",
+        "信心度 45% < 門檻 80%"
+      ],
+      "signal_reasons": [
+        "RSI 38 偏低",
+        "MACD 柱為正（看漲確認）",
+        "⚠️ 價格低於 MA50",
+        "⚠️ 趨勢分 -4（下降趨勢）",
+        "VIX CAUTION 調整 -10"
+      ],
+      "is_owned": false,
+      "timestamp": "2026-11-30T22:53:04+08:00",
+      "date": "2026-11-30"
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "signal": "HOLD",
+      "raw_signal": "HOLD",
+      "action": "觀望",
+      "confidence": 40.0,
+      "price": 629.79,
+      "change_pct": 0.13,
+      "rsi": 50.3,
+      "macd": -15.267,
+      "macd_histogram": 2.198,
+      "macd_bullish": true,
+      "vol_ratio": 0.61,
+      "ma20": 615.49,
+      "ma50": 671.35,
+      "atr": 25.4532,
+      "regime": "CAUTION",
+      "above_ma50": false,
+      "trend_score": 1,
+      "reasons": [
+        "RSI 50 中性",
+        "VIX CAUTION 調整 -10"
+      ],
+      "signal_reasons": [
+        "RSI 50 中性",
+        "VIX CAUTION 調整 -10"
+      ],
+      "is_owned": false,
+      "timestamp": "2026-11-30T22:53:04+08:00",
+      "date": "2026-11-30"
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir",
+      "signal": "HOLD",
+      "raw_signal": "HOLD",
+      "action": "觀望",
+      "confidence": 40.0,
+      "price": 172.56,
+      "change_pct": 0.23,
+      "rsi": 51.5,
+      "macd": -6.2955,
+      "macd_histogram": 1.1451,
+      "macd_bullish": true,
+      "vol_ratio": 0.58,
+      "ma20": 165.1,
+      "ma50": 182.46,
+      "atr": 9.6995,
+      "regime": "CAUTION",
+      "above_ma50": false,
+      "trend_score": 1,
+      "reasons": [
+        "RSI 52 中性",
+        "VIX CAUTION 調整 -10"
+      ],
+      "signal_reasons": [
+        "RSI 52 中性",
+        "VIX CAUTION 調整 -10"
+      ],
+      "is_owned": false,
+      "timestamp": "2026-11-30T22:53:04+08:00",
+      "date": "2026-11-30"
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings",
+      "signal": "HOLD",
+      "raw_signal": "HOLD",
+      "action": "中性偏低，觀望",
+      "confidence": 45.0,
+      "price": 174.47,
+      "change_pct": 1.7,
+      "rsi": 42.2,
+      "macd": -17.072,
+      "macd_histogram": 0.6744,
+      "macd_bullish": true,
+      "vol_ratio": 0.44,
+      "ma20": 182.09,
+      "ma50": 233.25,
+      "atr": 17.1238,
+      "regime": "CAUTION",
+      "above_ma50": false,
+      "trend_score": -5,
+      "reasons": [
+        "RSI 42 中性偏低",
+        "VIX CAUTION 調整 -10"
+      ],
+      "signal_reasons": [
+        "RSI 42 中性偏低",
+        "VIX CAUTION 調整 -10"
+      ],
+      "is_owned": false,
+      "timestamp": "2026-11-30T22:53:04+08:00",
+      "date": "2026-11-30"
     }
   ],
   "performance": {
@@ -46661,7 +46963,7 @@
     "miss_rate_pct": 23.7,
     "label": "信號命中率樣本（唔係實際交易筆數）"
   },
-  "last_updated": "2026-11-27T22:53:14+08:00",
+  "last_updated": "2026-11-30T22:53:13+08:00",
   "vix_regime": "謹慎市場",
-  "vix_value": 26.81
+  "vix_value": 23.21
 }

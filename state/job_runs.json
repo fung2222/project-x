@@ -2851,16 +2851,16 @@
       "entry": null
     },
     "hourly": {
-      "runs": 3,
+      "runs": 4,
       "last_prices": {},
       "last_real_prices": {
-        "VOO": 672.962
+        "VOO": 674.6505
       },
       "last_regime": "CAUTION",
       "alerts": {
         "REAL:VOO:QUOTE": 1
       },
-      "last_run": "2026-12-01T01:06:03+08:00",
+      "last_run": "2026-12-01T02:06:03+08:00",
       "status": "ok"
     }
   }

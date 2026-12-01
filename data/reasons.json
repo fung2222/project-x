@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:53:19+08:00",
+ "generated_at": "2026-12-02T06:00:23+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -45,16 +45,16 @@
   },
   "VOO": {
    "ticker": "VOO",
-   "text": "窄幅上落｜新聞：Where Will VOO Be in 5 Years? Here’s What History Says Past Corrections Suggest.",
-   "kind": "flat",
-   "chg_pct": 0.73,
-   "mkt_chg_pct": 0.88,
+   "text": "跟大市升（納指 +1.8%）｜新聞：VOO Is Cheap. This BNY Mellon Large-Cap ETF Charges Exactly 0.00% and Has Since…",
+   "kind": "market",
+   "chg_pct": 0.96,
+   "mkt_chg_pct": 1.8,
    "sector_etf": null,
    "sector_chg_pct": null,
-   "headline": "Where Will VOO Be in 5 Years? Here’s What History Says Past Corrections Suggest.",
-   "url": "https://finnhub.io/api/news?id=36e52f14dbf434956e115f1c911f7d2003cb080824dd302cc8f1b25e55342e92",
+   "headline": "VOO Is Cheap. This BNY Mellon Large-Cap ETF Charges Exactly 0.00% and Has Since 2020",
+   "url": "https://finnhub.io/api/news?id=ae7fc3ed59d728a66210fb8e8a2d03bb65840522fa377c306a36f4d8555ee417",
    "news_source": "finnhub:Yahoo",
-   "at": "2026-12-01T22:53:13+08:00"
+   "at": "2026-12-02T06:00:04+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",

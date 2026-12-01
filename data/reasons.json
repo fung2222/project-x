@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:35:04+08:00",
+ "generated_at": "2026-12-01T22:53:19+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -47,14 +47,14 @@
    "ticker": "VOO",
    "text": "窄幅上落｜新聞：Where Will VOO Be in 5 Years? Here’s What History Says Past Corrections Suggest.",
    "kind": "flat",
-   "chg_pct": 0.44,
-   "mkt_chg_pct": 0.35,
+   "chg_pct": 0.73,
+   "mkt_chg_pct": 0.88,
    "sector_etf": null,
    "sector_chg_pct": null,
    "headline": "Where Will VOO Be in 5 Years? Here’s What History Says Past Corrections Suggest.",
    "url": "https://finnhub.io/api/news?id=36e52f14dbf434956e115f1c911f7d2003cb080824dd302cc8f1b25e55342e92",
    "news_source": "finnhub:Yahoo",
-   "at": "2026-12-01T22:35:04+08:00"
+   "at": "2026-12-01T22:53:13+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",

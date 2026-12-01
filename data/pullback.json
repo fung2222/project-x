@@ -1,9 +1,9 @@
 {
   "schema": "pullback_scan_v2",
   "status": "ok",
-  "started_at": "2026-11-30T22:00:02+08:00",
-  "generated_at": "2026-11-30T22:00:02+08:00",
-  "last_success_at": "2026-11-30T22:00:02+08:00",
+  "started_at": "2026-12-01T22:00:02+08:00",
+  "generated_at": "2026-12-01T22:00:02+08:00",
+  "last_success_at": "2026-12-01T22:00:02+08:00",
   "strategy": "large_cap_pullback_research",
   "research_only": true,
   "criteria": {
@@ -18,15 +18,25 @@
     ],
     "ma50_slope_lookback": 10
   },
-  "hits": [],
+  "hits": [
+    {
+      "ticker": "AMZN",
+      "close": 258.739990234375,
+      "return_3m_pct": 1.498506234453223,
+      "from_52w_high_pct": -9.909477981547067,
+      "price_ma50_ratio": 1.013573560057558,
+      "ma50": 255.27499969482423,
+      "bar_date": "2026-11-30"
+    }
+  ],
   "failures": [],
   "scanned": 45,
   "universe_size": 45,
-  "bar_date": "2026-11-27",
+  "bar_date": "2026-11-30",
   "bar_dates": [
-    "2026-11-27"
+    "2026-11-30"
   ],
-  "hit_count": 0,
+  "hit_count": 1,
   "failure_count": 0,
   "message": "完整掃描完成"
 }

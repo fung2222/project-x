@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:53:15+08:00",
+ "generated_at": "2026-12-03T06:00:26+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -45,16 +45,16 @@
   },
   "VOO": {
    "ticker": "VOO",
-   "text": "窄幅上落｜新聞：Here's How Many Shares of VOO You'd Need to Match the Average Social Security C…",
+   "text": "窄幅上落｜新聞：Why Selling SPY For VOO Rarely Pays Off",
    "kind": "flat",
-   "chg_pct": 0.16,
-   "mkt_chg_pct": -0.22,
+   "chg_pct": -0.02,
+   "mkt_chg_pct": -0.56,
    "sector_etf": null,
    "sector_chg_pct": null,
-   "headline": "Here's How Many Shares of VOO You'd Need to Match the Average Social Security Check",
-   "url": "https://finnhub.io/api/news?id=27809f745abea278f26dfbcc383e258705011f6c9f837f0fd7208036854068c9",
+   "headline": "Why Selling SPY For VOO Rarely Pays Off",
+   "url": "https://finnhub.io/api/news?id=a9c974ec241a27ec0b480ad2ed747b626a84b84fbd8e0f6a6b6ea04d87d4e5b1",
    "news_source": "finnhub:Yahoo",
-   "at": "2026-12-02T22:53:14+08:00"
+   "at": "2026-12-03T06:00:05+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",

@@ -1862,5 +1862,29 @@
    "n_closed": 0,
    "real_start_date": "2026-10-26"
   }
+ },
+ {
+  "date": "2026-12-02",
+  "equity_usd": 1190.79,
+  "cash_usd": 1190.79,
+  "total_pnl_usd": -89.21,
+  "total_return_pct": -6.97,
+  "realized_pnl_usd": -89.21,
+  "unrealized_pnl_usd": 0.0,
+  "fx_usdhkd": 7.8,
+  "equity_hkd": 9288.16,
+  "spy_close": 738.86,
+  "qqq_close": 666.26,
+  "positions": [],
+  "real": {
+   "equity_usd": 2548.62,
+   "cash_usd": 1190.28,
+   "unrealized_usd": -11.38,
+   "realized_usd": 0.0,
+   "return_pct": -0.44,
+   "n_open": 1,
+   "n_closed": 0,
+   "real_start_date": "2026-10-26"
+  }
  }
 ]

@@ -3037,16 +3037,16 @@
       "entry": null
     },
     "hourly": {
-      "runs": 4,
+      "runs": 5,
       "last_prices": {},
       "last_real_prices": {
-        "VOO": 680.75
+        "VOO": 680.205
       },
       "last_regime": "NORMAL",
       "alerts": {
         "REAL:VOO:QUOTE": 1
       },
-      "last_run": "2026-12-03T02:06:03+08:00",
+      "last_run": "2026-12-03T03:06:03+08:00",
       "status": "ok"
     }
   }

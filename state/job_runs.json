@@ -1,108 +1,4 @@
 {
-  "2026-10-19": {
-    "weekly": {
-      "sent": {
-        "main": {
-          "at": "2026-10-19T09:44:04+08:00",
-          "ids": [
-            323
-          ]
-        }
-      },
-      "runs": 1,
-      "status": "ok",
-      "finished": "2026-10-19T09:44:04+08:00"
-    },
-    "open": {
-      "sent": {
-        "main": {
-          "at": "2026-10-19T21:35:04+08:00",
-          "ids": [
-            324
-          ]
-        }
-      },
-      "runs": 1,
-      "status": "ok",
-      "finished": "2026-10-19T21:35:04+08:00",
-      "executed": []
-    },
-    "daily": {
-      "sent": {
-        "report": {
-          "at": "2026-10-19T21:53:17+08:00",
-          "ids": [
-            325
-          ]
-        }
-      },
-      "runs": 1,
-      "status": "ok",
-      "finished": "2026-10-19T21:53:17+08:00",
-      "telegram": {
-        "report": "ok"
-      },
-      "entry": null
-    },
-    "hourly": {
-      "sent": {
-        "slot@10:06": {
-          "at": "2026-10-19T22:06:04+08:00",
-          "ids": [
-            326
-          ]
-        },
-        "status": {
-          "at": "2026-10-19T22:06:04+08:00",
-          "ids": [
-            326
-          ]
-        }
-      },
-      "runs": 7,
-      "last_prices": {
-        "RXRX": 3.61,
-        "AI": 11.28,
-        "SNAP": 6.275
-      },
-      "last_real_prices": {},
-      "last_regime": "NORMAL",
-      "alerts": {},
-      "last_run": "2026-10-20T04:06:03+08:00",
-      "status": "ok"
-    },
-    "real": {
-      "alerts": {},
-      "updated": "2026-10-19T22:06:04+08:00",
-      "last_by": "hourly"
-    },
-    "close": {
-      "sent": {
-        "report": {
-          "at": "2026-10-20T05:00:17+08:00",
-          "ids": [
-            327
-          ]
-        },
-        "chart": {
-          "at": "2026-10-20T05:00:18+08:00",
-          "ids": [
-            328
-          ]
-        }
-      }
-    },
-    "morning": {
-      "sent": {
-        "main": {
-          "at": "2026-10-20T08:30:04+08:00",
-          "ids": [
-            329
-          ]
-        }
-      }
-    }
-  },
   "2026-10-20": {
     "open": {
       "sent": {
@@ -3119,14 +3015,14 @@
       "entry": null
     },
     "hourly": {
-      "runs": 1,
+      "runs": 2,
       "last_prices": {},
       "last_real_prices": {
-        "VOO": 676.36
+        "VOO": 679.535
       },
       "last_regime": "NORMAL",
       "alerts": {},
-      "last_run": "2026-12-03T23:06:03+08:00",
+      "last_run": "2026-12-04T00:06:03+08:00",
       "status": "ok"
     }
   }

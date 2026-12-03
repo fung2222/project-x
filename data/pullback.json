@@ -1,9 +1,9 @@
 {
   "schema": "pullback_scan_v2",
   "status": "ok",
-  "started_at": "2026-12-02T22:00:02+08:00",
-  "generated_at": "2026-12-02T22:00:02+08:00",
-  "last_success_at": "2026-12-02T22:00:02+08:00",
+  "started_at": "2026-12-03T22:00:02+08:00",
+  "generated_at": "2026-12-03T22:00:02+08:00",
+  "last_success_at": "2026-12-03T22:00:02+08:00",
   "strategy": "large_cap_pullback_research",
   "research_only": true,
   "criteria": {
@@ -21,40 +21,31 @@
   "hits": [
     {
       "ticker": "AMZN",
-      "close": 262.4800109863281,
-      "return_3m_pct": 2.9414132027844486,
-      "from_52w_high_pct": -8.607242399030069,
-      "price_ma50_ratio": 1.027899961172238,
-      "ma50": 255.35559967041016,
-      "bar_date": "2026-12-01"
+      "close": 262.4700012207031,
+      "return_3m_pct": 1.3789136378451028,
+      "from_52w_high_pct": -8.610727693319609,
+      "price_ma50_ratio": 1.0272581379744576,
+      "ma50": 255.50539978027345,
+      "bar_date": "2026-12-02"
     },
     {
       "ticker": "PEP",
-      "close": 141.27999877929688,
-      "return_3m_pct": 1.6149096680242225,
-      "from_52w_high_pct": -15.103405297645367,
-      "price_ma50_ratio": 1.044704589036248,
-      "ma50": 135.23440048217773,
-      "bar_date": "2026-12-01"
-    },
-    {
-      "ticker": "RTX",
-      "close": 200.2100067138672,
-      "return_3m_pct": 0.09384635089730864,
-      "from_52w_high_pct": -11.236950951775837,
-      "price_ma50_ratio": 1.0422997126762183,
-      "ma50": 192.08487182617188,
-      "bar_date": "2026-12-01"
+      "close": 141.3699951171875,
+      "return_3m_pct": 2.0427215228213225,
+      "from_52w_high_pct": -15.049317590072098,
+      "price_ma50_ratio": 1.0437985998522663,
+      "ma50": 135.43800033569335,
+      "bar_date": "2026-12-02"
     }
   ],
   "failures": [],
   "scanned": 45,
   "universe_size": 45,
-  "bar_date": "2026-12-01",
+  "bar_date": "2026-12-02",
   "bar_dates": [
-    "2026-12-01"
+    "2026-12-02"
   ],
-  "hit_count": 3,
+  "hit_count": 2,
   "failure_count": 0,
   "message": "完整掃描完成"
 }

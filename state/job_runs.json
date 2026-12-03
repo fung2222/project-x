@@ -3117,6 +3117,17 @@
         "report": "ok"
       },
       "entry": null
+    },
+    "hourly": {
+      "runs": 1,
+      "last_prices": {},
+      "last_real_prices": {
+        "VOO": 676.36
+      },
+      "last_regime": "NORMAL",
+      "alerts": {},
+      "last_run": "2026-12-03T23:06:03+08:00",
+      "status": "ok"
     }
   }
 }

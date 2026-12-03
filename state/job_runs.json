@@ -3015,14 +3015,14 @@
       "entry": null
     },
     "hourly": {
-      "runs": 6,
+      "runs": 7,
       "last_prices": {},
       "last_real_prices": {
-        "VOO": 678.365
+        "VOO": 679.48
       },
       "last_regime": "NORMAL",
       "alerts": {},
-      "last_run": "2026-12-04T04:06:03+08:00",
+      "last_run": "2026-12-04T05:06:03+08:00",
       "status": "ok"
     }
   }

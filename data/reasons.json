@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T22:35:05+08:00",
+ "generated_at": "2026-12-03T22:53:14+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -47,14 +47,14 @@
    "ticker": "VOO",
    "text": "窄幅上落｜新聞：RSP Has Nearly Doubled VOO's 2026 Gain. Should You Switch?",
    "kind": "flat",
-   "chg_pct": -0.71,
-   "mkt_chg_pct": -0.17,
+   "chg_pct": -0.5,
+   "mkt_chg_pct": 0.11,
    "sector_etf": null,
    "sector_chg_pct": null,
    "headline": "RSP Has Nearly Doubled VOO's 2026 Gain. Should You Switch?",
    "url": "https://finnhub.io/api/news?id=03e99e9157ce089cc8c3c9c4441422bd67d46c74a969a1cf19534e9cba696a0f",
    "news_source": "finnhub:Yahoo",
-   "at": "2026-12-03T22:35:05+08:00"
+   "at": "2026-12-03T22:53:13+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",

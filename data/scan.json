@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T06:00:26+08:00",
+ "generated_at": "2026-12-03T22:53:13+08:00",
  "bar_date": "2026-12-02",
  "equity_usd": 1190.79,
- "fx_usdhkd": 7.8,
+ "fx_usdhkd": 7.833,
  "max_position_usd": 297.7,
  "risk_per_trade_usd": 23.82,
  "universe_size": 54,
@@ -37,17 +37,17 @@
     17.42
    ],
    "entry": 17.42,
-   "stop": 14.98,
-   "stop_pct": 14.02,
+   "stop": 14.97,
+   "stop_pct": 14.05,
    "target": 18.84,
    "target_pct": 8.15,
    "rr": 0.58,
    "target_mode": "前高阻力",
-   "atr_pct": 4.67,
+   "atr_pct": 4.68,
    "shares": 9,
    "cost_usd": 156.78,
-   "cost_hkd": 1223.0,
-   "risk_usd": 21.98,
+   "cost_hkd": 1228.0,
+   "risk_usd": 22.02,
    "fee_drag_pct": 2.58,
    "earnings_days": null,
    "why": [
@@ -90,13 +90,13 @@
    "stop": 44.63,
    "stop_pct": 15.89,
    "target": 74.14,
-   "target_pct": 39.72,
+   "target_pct": 39.73,
    "rr": 2.5,
    "target_mode": "突破投射",
    "atr_pct": 5.3,
    "shares": 2,
    "cost_usd": 106.12,
-   "cost_hkd": 828.0,
+   "cost_hkd": 831.0,
    "risk_usd": 16.86,
    "fee_drag_pct": 3.78,
    "earnings_days": null,
@@ -131,7 +131,7 @@
    "rsi": 65.9,
    "ex_qqq_20d_pp": 50.49,
    "ex_qqq_60d_pp": 0.29,
-   "dollar_vol20_musd": 490.0,
+   "dollar_vol20_musd": 490.1,
    "entry_zone": [
     19.91,
     20.71
@@ -146,7 +146,7 @@
    "atr_pct": 7.68,
    "shares": 5,
    "cost_usd": 103.55,
-   "cost_hkd": 808.0,
+   "cost_hkd": 811.0,
    "risk_usd": 20.71,
    "fee_drag_pct": 3.88,
    "earnings_days": null,
@@ -187,8 +187,8 @@
     60.05
    ],
    "entry": 60.05,
-   "stop": 51.05,
-   "stop_pct": 14.99,
+   "stop": 51.03,
+   "stop_pct": 15.01,
    "target": 92.32,
    "target_pct": 53.73,
    "rr": 3.58,
@@ -196,8 +196,8 @@
    "atr_pct": 5.0,
    "shares": 2,
    "cost_usd": 120.1,
-   "cost_hkd": 937.0,
-   "risk_usd": 18.01,
+   "cost_hkd": 941.0,
+   "risk_usd": 18.03,
    "fee_drag_pct": 3.34,
    "earnings_days": null,
    "why": [
@@ -243,10 +243,10 @@
    "target_pct": 128.48,
    "rr": 6.42,
    "target_mode": "前高阻力",
-   "atr_pct": 10.01,
+   "atr_pct": 10.02,
    "shares": 9,
    "cost_usd": 117.54,
-   "cost_hkd": 917.0,
+   "cost_hkd": 921.0,
    "risk_usd": 23.51,
    "fee_drag_pct": 3.45,
    "earnings_days": null,
@@ -311,7 +311,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 50.49,
    "ex_qqq_60d_pp": 0.29,
-   "dollar_vol20_musd": 490.0
+   "dollar_vol20_musd": 490.1
   },
   {
    "ticker": "CAVA",
@@ -346,7 +346,7 @@
    "earnings_date": "2027-02-01",
    "ex_qqq_20d_pp": 7.59,
    "ex_qqq_60d_pp": 15.2,
-   "dollar_vol20_musd": 3839.9
+   "dollar_vol20_musd": 3841.3
   },
   {
    "ticker": "CELH",
@@ -436,7 +436,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 10.36,
    "ex_qqq_60d_pp": -3.84,
-   "dollar_vol20_musd": 1032.3
+   "dollar_vol20_musd": 1032.4
   },
   {
    "ticker": "SHOP",
@@ -455,7 +455,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 2.77,
    "ex_qqq_60d_pp": 13.56,
-   "dollar_vol20_musd": 1074.7
+   "dollar_vol20_musd": 1074.8
   },
   {
    "ticker": "LUNR",
@@ -501,7 +501,7 @@
    ],
    "close": 40.7,
    "rsi": 57.9,
-   "rr": 2.9,
+   "rr": 2.89,
    "setup": "趨勢延續",
    "theme": "MATERIALS_URANIUM",
    "earnings_date": null,
@@ -516,8 +516,7 @@
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
     "注碼太細：來回手續費佔 3.1%（> 3.0%）",
-    "R:R 1.1 < 2.0",
-    "0 日內有業績（跳空風險，唔喺業績前開新倉）"
+    "R:R 1.1 < 2.0"
    ],
    "close": 10.97,
    "rsi": 51.4,
@@ -527,7 +526,7 @@
    "earnings_date": "2026-12-02",
    "ex_qqq_20d_pp": -2.16,
    "ex_qqq_60d_pp": 11.63,
-   "dollar_vol20_musd": 44.3
+   "dollar_vol20_musd": 44.5
   },
   {
    "ticker": "HUT",
@@ -545,7 +544,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 9.43,
    "ex_qqq_60d_pp": -24.41,
-   "dollar_vol20_musd": 375.6
+   "dollar_vol20_musd": 375.7
   },
   {
    "ticker": "IONQ",
@@ -563,7 +562,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -1.23,
    "ex_qqq_60d_pp": -21.61,
-   "dollar_vol20_musd": 671.3
+   "dollar_vol20_musd": 671.4
   },
   {
    "ticker": "LAES",
@@ -654,7 +653,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -9.2,
    "ex_qqq_60d_pp": -28.47,
-   "dollar_vol20_musd": 1437.3
+   "dollar_vol20_musd": 1437.4
   },
   {
    "ticker": "TEM",
@@ -690,7 +689,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -0.26,
    "ex_qqq_60d_pp": -40.55,
-   "dollar_vol20_musd": 3620.7
+   "dollar_vol20_musd": 3621.0
   },
   {
    "ticker": "OKLO",
@@ -761,7 +760,7 @@
    "earnings_date": "2027-01-05",
    "ex_qqq_20d_pp": -9.13,
    "ex_qqq_60d_pp": -37.33,
-   "dollar_vol20_musd": 438.1
+   "dollar_vol20_musd": 438.2
   },
   {
    "ticker": "RDDT",
@@ -773,7 +772,7 @@
    ],
    "close": 97.18,
    "rsi": 42.3,
-   "rr": 5.91,
+   "rr": 5.9,
    "setup": "趨勢延續",
    "theme": "INTERNET",
    "earnings_date": "2027-02-03",
@@ -806,16 +805,16 @@
    "fail": [
     "股價 < $2.0",
     "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.8%（> 3.0%）"
+    "注碼太細：來回手續費佔 3.9%（> 3.0%）"
    ],
-   "close": 1.215,
-   "rsi": 48.7,
-   "rr": 7.26,
+   "close": 1.22,
+   "rsi": 49.0,
+   "rr": 7.21,
    "setup": "趨勢延續",
    "theme": "CLEAN_ENERGY",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -11.05,
-   "ex_qqq_60d_pp": -38.99,
+   "ex_qqq_20d_pp": -10.7,
+   "ex_qqq_60d_pp": -38.77,
    "dollar_vol20_musd": 88.4
   },
   {
@@ -834,7 +833,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -8.27,
    "ex_qqq_60d_pp": -48.7,
-   "dollar_vol20_musd": 60.5
+   "dollar_vol20_musd": 60.6
   },
   {
    "ticker": "PATH",
@@ -842,11 +841,11 @@
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
-    "1 日內有業績（跳空風險，唔喺業績前開新倉）"
+    "0 日內有業績（跳空風險，唔喺業績前開新倉）"
    ],
    "close": 11.9,
    "rsi": 42.0,
-   "rr": 3.75,
+   "rr": 3.74,
    "setup": "趨勢延續",
    "theme": "AI_SOFTWARE",
    "earnings_date": "2026-12-03",
@@ -899,7 +898,7 @@
    ],
    "close": 17.13,
    "rsi": 40.2,
-   "rr": 3.96,
+   "rr": 3.95,
    "setup": "趨勢延續",
    "theme": "HEALTH_CONSUMER",
    "earnings_date": null,
@@ -942,7 +941,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -16.12,
    "ex_qqq_60d_pp": -47.18,
-   "dollar_vol20_musd": 625.1
+   "dollar_vol20_musd": 625.2
   },
   {
    "ticker": "NIO",
@@ -996,7 +995,7 @@
    "earnings_date": "2027-02-01",
    "ex_qqq_20d_pp": -15.73,
    "ex_qqq_60d_pp": -29.21,
-   "dollar_vol20_musd": 1222.1
+   "dollar_vol20_musd": 1222.2
   },
   {
    "ticker": "UPST",
@@ -1050,7 +1049,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -22.9,
    "ex_qqq_60d_pp": -32.34,
-   "dollar_vol20_musd": 1032.5
+   "dollar_vol20_musd": 1032.6
   },
   {
    "ticker": "QS",
@@ -1122,7 +1121,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -35.31,
    "ex_qqq_60d_pp": -31.24,
-   "dollar_vol20_musd": 2231.4
+   "dollar_vol20_musd": 2231.7
   },
   {
    "ticker": "CLSK",
@@ -1213,7 +1212,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -30.75,
    "ex_qqq_60d_pp": -58.1,
-   "dollar_vol20_musd": 1526.5
+   "dollar_vol20_musd": 1526.6
   },
   {
    "ticker": "RCAT",

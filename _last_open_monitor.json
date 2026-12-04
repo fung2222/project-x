@@ -1,11 +1,11 @@
 {
-  "hkt": "2026-12-03T22:35:03.333856+08:00",
-  "session_date": "2026-12-03",
-  "vix": 20.19,
-  "regime": "CAUTION",
-  "title": "謹慎市場",
-  "emoji": "🟡",
-  "teach": "VIX 已入謹慎區：開市波動會放大，優先守住止損線，新倉等確認訊號先動手。",
+  "hkt": "2026-12-04T22:35:03.453077+08:00",
+  "session_date": "2026-12-04",
+  "vix": 19.75,
+  "regime": "NORMAL",
+  "title": "正常市場",
+  "emoji": "🟢",
+  "teach": "開市唔使急：先睇 VIX 同大盤方向，持倉只跟預設止損／止盈，唔好喺頭半小時用感覺加倉攤平。",
   "price_watch": [],
   "alerts": [],
   "real_alerts": [],
@@ -14,7 +14,7 @@
   "equity_usd": 1190.79,
   "cash_usd": 1190.79,
   "telegram_ok": true,
-  "telegram_result": "[1270]",
+  "telegram_result": "[1283]",
   "dry_run": false,
   "engine": "px v3-core"
 }

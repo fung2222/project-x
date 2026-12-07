@@ -1,7 +1,7 @@
 {
-  "hkt": "2026-12-08T02:06:02.310395+08:00",
+  "hkt": "2026-12-08T03:06:02.355779+08:00",
   "session_date": "2026-12-07",
-  "vix": 24.56,
+  "vix": 23.72,
   "regime": "CAUTION",
   "positions": [],
   "executed": [],
@@ -15,13 +15,13 @@
       "ticker": "VOO",
       "shares": 2,
       "entry": 682.87,
-      "px": 661.305,
-      "pnl_usd": -47.11,
-      "pnl_pct": -3.44,
+      "px": 662.105,
+      "pnl_usd": -45.51,
+      "pnl_pct": -3.32,
       "sl": 526.0,
       "tp": 1402.0,
-      "dist_sl_pct": 20.46,
-      "dist_tp_pct": 112.01,
+      "dist_sl_pct": 20.56,
+      "dist_tp_pct": 111.75,
       "days_held": 43,
       "status": "OK"
     }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T22:35:04+08:00",
+ "generated_at": "2026-12-07T22:53:20+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -45,16 +45,16 @@
   },
   "VOO": {
    "ticker": "VOO",
-   "text": "跟大市跌（納指 -1.4%）｜新聞：Is VOO Enough For Retirement On Its Own?",
+   "text": "跟大市跌（納指 -1.5%）｜新聞：Is VOO Enough For Retirement On Its Own?",
    "kind": "market",
-   "chg_pct": -0.49,
-   "mkt_chg_pct": -1.4,
+   "chg_pct": -0.76,
+   "mkt_chg_pct": -1.52,
    "sector_etf": null,
    "sector_chg_pct": null,
    "headline": "Is VOO Enough For Retirement On Its Own?",
    "url": "https://finnhub.io/api/news?id=728f074986cca879c4ccd8f2dbc26876032388ea700a45ec5402db0a633e4ad5",
    "news_source": "finnhub:Yahoo",
-   "at": "2026-12-07T22:35:04+08:00"
+   "at": "2026-12-07T22:53:19+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",

@@ -2830,16 +2830,16 @@
       "entry": null
     },
     "hourly": {
-      "runs": 3,
+      "runs": 4,
       "last_prices": {},
       "last_real_prices": {
-        "VOO": 662.782
+        "VOO": 661.305
       },
       "last_regime": "CAUTION",
       "alerts": {
         "REAL:VOO:QUOTE": 1
       },
-      "last_run": "2026-12-08T01:06:03+08:00",
+      "last_run": "2026-12-08T02:06:03+08:00",
       "status": "ok"
     }
   }

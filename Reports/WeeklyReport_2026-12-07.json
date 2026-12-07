@@ -1,0 +1,69 @@
+{
+  "type": "weekly_report",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-07",
+  "generated": "2026-12-07T09:44:02.480173+08:00",
+  "market": {
+    "vix": 21.67,
+    "regime": "謹慎市場",
+    "spy_price": 728.08,
+    "qqq_price": 654.41
+  },
+  "real": {
+    "summary": {
+      "n_open": 1,
+      "equity_usd": 2529.02,
+      "cash_usd": 1190.28,
+      "unrealized_usd": -30.98,
+      "realized_usd": 0.0,
+      "return_pct": -1.21,
+      "n_closed": 0,
+      "n_wins": 0,
+      "win_rate_pct": null,
+      "real_start_date": "2026-10-26"
+    },
+    "three_way": {
+      "since": "2026-10-26",
+      "real_pct": -1.21,
+      "real_usd": -30.98,
+      "paper_pct": -6.63,
+      "paper_base_date": "2026-10-23",
+      "qqq_pct": -7.1,
+      "spy_pct": -4.2,
+      "n_closed": 0,
+      "n_wins": 0,
+      "win_rate_pct": null
+    }
+  },
+  "account": {
+    "equity_usd": 1190.79,
+    "cash_usd": 1190.79,
+    "cash_pct": 100.0,
+    "realized_pnl_usd": -89.21,
+    "unrealized_pnl_usd": 0.0,
+    "total_pnl_usd": -89.21,
+    "total_return_pct": -6.97
+  },
+  "spy_return_since_rebase_pct": -4.74,
+  "trades": [],
+  "week_summary": {
+    "days_analyzed": 5,
+    "buy_signals": 0,
+    "hold_signals": 45,
+    "sell_signals": 0
+  },
+  "signal_hit_rate_sample": {
+    "total_signals": 38,
+    "hits": 16,
+    "partials": 13,
+    "misses": 9,
+    "neutrals": 9,
+    "hit_rate_pct": 42.1,
+    "partial_rate_pct": 34.2,
+    "note": "從 2026-07-07 開始實時收集",
+    "miss_rate_pct": 23.7,
+    "label": "信號命中率樣本（唔係實際交易筆數）"
+  },
+  "telegram_ok": true,
+  "engine": "px v3-core"
+}

@@ -2910,6 +2910,19 @@
         "report": "ok"
       },
       "entry": "T013"
+    },
+    "hourly": {
+      "runs": 1,
+      "last_prices": {
+        "CELH": 34.83
+      },
+      "last_real_prices": {
+        "VOO": 664.2
+      },
+      "last_regime": "CAUTION",
+      "alerts": {},
+      "last_run": "2026-12-08T23:06:03+08:00",
+      "status": "ok"
     }
   }
 }

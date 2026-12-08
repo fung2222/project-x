@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T06:00:19+08:00",
+ "generated_at": "2026-12-08T22:53:13+08:00",
  "bar_date": "2026-12-07",
  "equity_usd": 1190.79,
- "fx_usdhkd": 7.8,
+ "fx_usdhkd": 7.8312,
  "max_position_usd": 297.7,
  "risk_per_trade_usd": 23.82,
  "universe_size": 54,
@@ -34,16 +34,16 @@
     35.69
    ],
    "entry": 35.69,
-   "stop": 30.01,
+   "stop": 30.0,
    "stop_pct": 15.93,
    "target": 49.9,
-   "target_pct": 39.82,
+   "target_pct": 39.83,
    "rr": 2.5,
    "target_mode": "突破投射",
    "atr_pct": 5.31,
    "shares": 4,
    "cost_usd": 142.76,
-   "cost_hkd": 1114.0,
+   "cost_hkd": 1118.0,
    "risk_usd": 22.74,
    "fee_drag_pct": 2.81,
    "earnings_days": null,
@@ -56,10 +56,18 @@
    "earnings_known": true,
    "bar_date": "2026-12-07",
    "theme": "HEALTH_CONSUMER",
-   "live_price": 35.69,
-   "live_change_pct": 5.47,
+   "live_price": 35.18,
+   "live_change_pct": -1.43,
    "trend_word": "上升",
-   "reason_plain": "近1個月比納指強 13%、近3個月比納指強 41%，趨勢上升，企喺 50 日平均價之上｜新聞：Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend…"
+   "reason_plain": "近1個月比納指強 13%、近3個月比納指強 41%，趨勢上升，企喺 50 日平均價之上｜新聞：Celsius Holdings Appoints Tanya Berman as President, Alani Nu®",
+   "fundamental": {
+    "revenue_usd": 3169395968.0,
+    "revenue_growth": 0.168,
+    "net_income_usd": 230151008.0,
+    "gross_margin": 0.48323002,
+    "market_cap_usd": 8814570496.0,
+    "ps_ratio": 2.7811515459087
+   }
   }
  ],
  "near_misses": [
@@ -99,7 +107,7 @@
    "atr_pct": 5.03,
    "shares": 2,
    "cost_usd": 122.04,
-   "cost_hkd": 952.0,
+   "cost_hkd": 956.0,
    "risk_usd": 18.42,
    "fee_drag_pct": 3.29,
    "earnings_days": null,
@@ -134,7 +142,7 @@
    "rsi": 49.7,
    "ex_qqq_20d_pp": 6.79,
    "ex_qqq_60d_pp": -8.41,
-   "dollar_vol20_musd": 411.4,
+   "dollar_vol20_musd": 411.5,
    "entry_zone": [
     17.54,
     17.54
@@ -149,7 +157,7 @@
    "atr_pct": 8.95,
    "shares": 6,
    "cost_usd": 105.24,
-   "cost_hkd": 821.0,
+   "cost_hkd": 824.0,
    "risk_usd": 21.05,
    "fee_drag_pct": 3.83,
    "earnings_days": null,
@@ -199,7 +207,7 @@
    "atr_pct": 5.23,
    "shares": 12,
    "cost_usd": 142.08,
-   "cost_hkd": 1108.0,
+   "cost_hkd": 1113.0,
    "risk_usd": 22.3,
    "fee_drag_pct": 2.86,
    "earnings_days": null,
@@ -234,7 +242,7 @@
    "rsi": 34.6,
    "ex_qqq_20d_pp": -19.9,
    "ex_qqq_60d_pp": -16.84,
-   "dollar_vol20_musd": 672.8,
+   "dollar_vol20_musd": 673.2,
    "entry_zone": [
     12.69,
     12.69
@@ -249,10 +257,10 @@
    "atr_pct": 5.52,
    "shares": 11,
    "cost_usd": 139.59,
-   "cost_hkd": 1089.0,
+   "cost_hkd": 1093.0,
    "risk_usd": 23.11,
    "fee_drag_pct": 2.9,
-   "earnings_days": 35,
+   "earnings_days": 34,
    "why": [
     "相對 QQQ：20日 -19.9pp / 60日 -16.8pp",
     "結構：價 < MA20，MA20 < MA50，MA50 向下",
@@ -281,7 +289,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -0.2,
    "ex_qqq_60d_pp": 24.66,
-   "dollar_vol20_musd": 500.2
+   "dollar_vol20_musd": 500.3
   },
   {
    "ticker": "CELH",
@@ -332,7 +340,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 0.55,
    "ex_qqq_60d_pp": 24.05,
-   "dollar_vol20_musd": 1015.9
+   "dollar_vol20_musd": 1016.6
   },
   {
    "ticker": "PLTR",
@@ -341,7 +349,7 @@
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
     "每股太貴：25% 上限只買到 0 股",
-    "R:R 1.4 < 2.0"
+    "R:R 1.3 < 2.0"
    ],
    "close": 177.56,
    "rsi": 53.6,
@@ -351,7 +359,7 @@
    "earnings_date": "2027-02-01",
    "ex_qqq_20d_pp": 12.53,
    "ex_qqq_60d_pp": 16.07,
-   "dollar_vol20_musd": 3355.4
+   "dollar_vol20_musd": 3356.8
   },
   {
    "ticker": "LYFT",
@@ -387,7 +395,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -2.5,
    "ex_qqq_60d_pp": -5.18,
-   "dollar_vol20_musd": 859.6
+   "dollar_vol20_musd": 861.7
   },
   {
    "ticker": "RGTI",
@@ -405,7 +413,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -5.58,
    "ex_qqq_60d_pp": -18.86,
-   "dollar_vol20_musd": 232.9
+   "dollar_vol20_musd": 233.2
   },
   {
    "ticker": "SNAP",
@@ -424,7 +432,7 @@
    "earnings_date": "2027-02-02",
    "ex_qqq_20d_pp": 9.08,
    "ex_qqq_60d_pp": 3.55,
-   "dollar_vol20_musd": 216.5
+   "dollar_vol20_musd": 216.6
   },
   {
    "ticker": "RIOT",
@@ -441,7 +449,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 6.79,
    "ex_qqq_60d_pp": -8.41,
-   "dollar_vol20_musd": 411.4
+   "dollar_vol20_musd": 411.5
   },
   {
    "ticker": "RXRX",
@@ -477,7 +485,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -5.86,
    "ex_qqq_60d_pp": -31.42,
-   "dollar_vol20_musd": 193.8
+   "dollar_vol20_musd": 194.1
   },
   {
    "ticker": "MP",
@@ -495,7 +503,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 7.78,
    "ex_qqq_60d_pp": -15.83,
-   "dollar_vol20_musd": 250.4
+   "dollar_vol20_musd": 250.5
   },
   {
    "ticker": "AFRM",
@@ -531,7 +539,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 9.32,
    "ex_qqq_60d_pp": -32.7,
-   "dollar_vol20_musd": 324.9
+   "dollar_vol20_musd": 325.0
   },
   {
    "ticker": "RKLB",
@@ -549,7 +557,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 4.5,
    "ex_qqq_60d_pp": -3.55,
-   "dollar_vol20_musd": 940.7
+   "dollar_vol20_musd": 941.3
   },
   {
    "ticker": "CIFR",
@@ -587,7 +595,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 183.64,
    "ex_qqq_60d_pp": 66.2,
-   "dollar_vol20_musd": 90.5
+   "dollar_vol20_musd": 90.9
   },
   {
    "ticker": "PLUG",
@@ -731,7 +739,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -4.95,
    "ex_qqq_60d_pp": -26.79,
-   "dollar_vol20_musd": 546.6
+   "dollar_vol20_musd": 546.7
   },
   {
    "ticker": "PATH",
@@ -749,7 +757,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -18.8,
    "ex_qqq_60d_pp": -15.05,
-   "dollar_vol20_musd": 383.6
+   "dollar_vol20_musd": 383.7
   },
   {
    "ticker": "SOFI",
@@ -766,7 +774,7 @@
    "earnings_date": "2027-01-28",
    "ex_qqq_20d_pp": -19.9,
    "ex_qqq_60d_pp": -16.84,
-   "dollar_vol20_musd": 672.8
+   "dollar_vol20_musd": 673.2
   },
   {
    "ticker": "CRWV",
@@ -784,7 +792,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -0.7,
    "ex_qqq_60d_pp": -39.28,
-   "dollar_vol20_musd": 3539.9
+   "dollar_vol20_musd": 3541.2
   },
   {
    "ticker": "HOOD",
@@ -802,7 +810,7 @@
    "earnings_date": "2027-02-08",
    "ex_qqq_20d_pp": -12.79,
    "ex_qqq_60d_pp": -28.73,
-   "dollar_vol20_musd": 1403.3
+   "dollar_vol20_musd": 1404.7
   },
   {
    "ticker": "UPST",
@@ -838,7 +846,7 @@
    "earnings_date": "2027-02-01",
    "ex_qqq_20d_pp": -17.93,
    "ex_qqq_60d_pp": -32.55,
-   "dollar_vol20_musd": 1065.2
+   "dollar_vol20_musd": 1066.5
   },
   {
    "ticker": "APLD",
@@ -856,7 +864,7 @@
    "earnings_date": "2027-01-05",
    "ex_qqq_20d_pp": -13.42,
    "ex_qqq_60d_pp": -40.22,
-   "dollar_vol20_musd": 408.5
+   "dollar_vol20_musd": 408.7
   },
   {
    "ticker": "NIO",
@@ -874,7 +882,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -28.27,
    "ex_qqq_60d_pp": -25.88,
-   "dollar_vol20_musd": 150.4
+   "dollar_vol20_musd": 150.5
   },
   {
    "ticker": "ONDS",
@@ -928,7 +936,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -25.05,
    "ex_qqq_60d_pp": -33.88,
-   "dollar_vol20_musd": 1095.8
+   "dollar_vol20_musd": 1098.5
   },
   {
    "ticker": "BBAI",
@@ -983,7 +991,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -15.01,
    "ex_qqq_60d_pp": -45.19,
-   "dollar_vol20_musd": 543.8
+   "dollar_vol20_musd": 544.0
   },
   {
    "ticker": "UUUU",
@@ -1001,7 +1009,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -13.8,
    "ex_qqq_60d_pp": -46.71,
-   "dollar_vol20_musd": 57.8
+   "dollar_vol20_musd": 57.9
   },
   {
    "ticker": "QS",
@@ -1037,7 +1045,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -36.97,
    "ex_qqq_60d_pp": -33.3,
-   "dollar_vol20_musd": 98.7
+   "dollar_vol20_musd": 98.8
   },
   {
    "ticker": "SOUN",
@@ -1092,7 +1100,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -23.38,
    "ex_qqq_60d_pp": -50.46,
-   "dollar_vol20_musd": 252.7
+   "dollar_vol20_musd": 252.9
   },
   {
    "ticker": "CLSK",
@@ -1110,7 +1118,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -21.39,
    "ex_qqq_60d_pp": -55.51,
-   "dollar_vol20_musd": 120.6
+   "dollar_vol20_musd": 120.7
   },
   {
    "ticker": "AI",
@@ -1128,7 +1136,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -46.0,
    "ex_qqq_60d_pp": -32.23,
-   "dollar_vol20_musd": 58.7
+   "dollar_vol20_musd": 58.8
   },
   {
    "ticker": "HIMS",
@@ -1146,7 +1154,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -42.45,
    "ex_qqq_60d_pp": -37.44,
-   "dollar_vol20_musd": 287.9
+   "dollar_vol20_musd": 288.0
   },
   {
    "ticker": "SMR",
@@ -1182,7 +1190,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -47.71,
    "ex_qqq_60d_pp": -40.42,
-   "dollar_vol20_musd": 2529.9
+   "dollar_vol20_musd": 2543.2
   },
   {
    "ticker": "IREN",
@@ -1200,7 +1208,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -36.86,
    "ex_qqq_60d_pp": -59.83,
-   "dollar_vol20_musd": 1362.2
+   "dollar_vol20_musd": 1362.9
   },
   {
    "ticker": "SERV",

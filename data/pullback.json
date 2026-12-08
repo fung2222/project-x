@@ -1,9 +1,9 @@
 {
   "schema": "pullback_scan_v2",
   "status": "ok",
-  "started_at": "2026-12-07T22:00:02+08:00",
-  "generated_at": "2026-12-07T22:00:02+08:00",
-  "last_success_at": "2026-12-07T22:00:02+08:00",
+  "started_at": "2026-12-08T22:00:02+08:00",
+  "generated_at": "2026-12-08T22:00:02+08:00",
+  "last_success_at": "2026-12-08T22:00:02+08:00",
   "strategy": "large_cap_pullback_research",
   "research_only": true,
   "criteria": {
@@ -21,20 +21,20 @@
   "hits": [
     {
       "ticker": "PEP",
-      "close": 138.1699981689453,
-      "return_3m_pct": 0.8678204113241161,
-      "from_52w_high_pct": -16.081975317592157,
-      "price_ma50_ratio": 1.0279480171707778,
-      "ma50": 134.4134098815918,
-      "bar_date": "2026-12-04"
+      "close": 137.64999389648438,
+      "return_3m_pct": 1.7820774103097126,
+      "from_52w_high_pct": -16.39780965115466,
+      "price_ma50_ratio": 1.0224993900813122,
+      "ma50": 134.62110122680664,
+      "bar_date": "2026-12-07"
     }
   ],
   "failures": [],
   "scanned": 45,
   "universe_size": 45,
-  "bar_date": "2026-12-04",
+  "bar_date": "2026-12-07",
   "bar_dates": [
-    "2026-12-04"
+    "2026-12-07"
   ],
   "hit_count": 1,
   "failure_count": 0,

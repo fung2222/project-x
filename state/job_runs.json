@@ -2912,16 +2912,16 @@
       "entry": "T013"
     },
     "hourly": {
-      "runs": 6,
+      "runs": 7,
       "last_prices": {
-        "CELH": 34.525
+        "CELH": 35.1
       },
       "last_real_prices": {
-        "VOO": 666.345
+        "VOO": 665.83
       },
       "last_regime": "CAUTION",
       "alerts": {},
-      "last_run": "2026-12-09T04:06:03+08:00",
+      "last_run": "2026-12-09T05:06:03+08:00",
       "status": "ok"
     }
   }

@@ -1,7 +1,7 @@
 {
-  "hkt": "2026-12-07T22:35:03.979191+08:00",
-  "session_date": "2026-12-07",
-  "vix": 22.6,
+  "hkt": "2026-12-08T22:35:03.297405+08:00",
+  "session_date": "2026-12-08",
+  "vix": 22.49,
   "regime": "CAUTION",
   "title": "謹慎市場",
   "emoji": "🟡",
@@ -14,7 +14,7 @@
   "equity_usd": 1190.79,
   "cash_usd": 1190.79,
   "telegram_ok": true,
-  "telegram_result": "[1302]",
+  "telegram_result": "[1312]",
   "dry_run": false,
   "engine": "px v3-core"
 }

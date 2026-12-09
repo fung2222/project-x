@@ -2999,6 +2999,21 @@
         "report": "ok"
       },
       "entry": null
+    },
+    "hourly": {
+      "runs": 1,
+      "last_prices": {
+        "CELH": 34.96
+      },
+      "last_real_prices": {
+        "VOO": 667.87
+      },
+      "last_regime": "CAUTION",
+      "alerts": {
+        "REAL:VOO:QUOTE": 1
+      },
+      "last_run": "2026-12-09T23:06:03+08:00",
+      "status": "ok"
     }
   }
 }

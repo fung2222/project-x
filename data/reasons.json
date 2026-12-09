@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:53:15+08:00",
+ "generated_at": "2026-12-10T06:00:27+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -47,14 +47,14 @@
    "ticker": "VOO",
    "text": "窄幅上落，冇特別新聞",
    "kind": "flat",
-   "chg_pct": 0.29,
-   "mkt_chg_pct": 0.35,
+   "chg_pct": 0.03,
+   "mkt_chg_pct": 0.61,
    "sector_etf": null,
    "sector_chg_pct": null,
    "headline": null,
    "url": null,
    "news_source": null,
-   "at": "2026-12-09T22:53:13+08:00"
+   "at": "2026-12-10T06:00:04+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",
@@ -70,9 +70,9 @@
   },
   "CELH": {
    "ticker": "CELH",
-   "text": "近1個月比納指強 10%、近3個月比納指強 32%，趨勢上升，企喺 50 日平均價之上｜新聞：Celsius Holdings Inc. (CELH) is Attracting Investor Attention: Here i…",
+   "text": "近1個月比納指強 13%、近3個月比納指強 38%，趨勢上升，企喺 50 日平均價之上｜新聞：Celsius Holdings Inc. (CELH) is Attracting Investor Attention: Here i…",
    "kind": "pick",
-   "at": "2026-12-09T22:53:15+08:00"
+   "at": "2026-12-10T06:00:27+08:00"
   }
  }
 }

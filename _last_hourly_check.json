@@ -1,23 +1,23 @@
 {
-  "hkt": "2026-12-10T00:06:02.437706+08:00",
+  "hkt": "2026-12-10T01:06:02.428598+08:00",
   "session_date": "2026-12-09",
-  "vix": 21.1,
+  "vix": 21.45,
   "regime": "CAUTION",
   "positions": [
     {
       "ticker": "CELH",
       "shares": 4,
-      "px": 34.58,
-      "pnl_pct": -1.71,
+      "px": 34.65,
+      "pnl_pct": -1.51,
       "sl": 30.0,
       "tp": 49.9,
-      "dist_sl_pct": 13.24,
+      "dist_sl_pct": 13.42,
       "action": "HOLD",
       "near_stop": false
     }
   ],
   "executed": [],
-  "equity_usd": 1186.39,
+  "equity_usd": 1186.67,
   "cash_usd": 1048.07,
   "alerts": [],
   "real_alerts": [],
@@ -27,13 +27,13 @@
       "ticker": "VOO",
       "shares": 2,
       "entry": 682.87,
-      "px": 666.94,
-      "pnl_usd": -35.84,
-      "pnl_pct": -2.62,
+      "px": 664.6,
+      "pnl_usd": -40.52,
+      "pnl_pct": -2.96,
       "sl": 526.0,
       "tp": 1402.0,
-      "dist_sl_pct": 21.13,
-      "dist_tp_pct": 110.21,
+      "dist_sl_pct": 20.85,
+      "dist_tp_pct": 110.95,
       "days_held": 45,
       "status": "OK"
     }

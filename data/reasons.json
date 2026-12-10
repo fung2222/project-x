@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T06:00:27+08:00",
+ "generated_at": "2026-12-10T22:35:05+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -47,14 +47,14 @@
    "ticker": "VOO",
    "text": "窄幅上落，冇特別新聞",
    "kind": "flat",
-   "chg_pct": 0.03,
-   "mkt_chg_pct": 0.61,
+   "chg_pct": -0.48,
+   "mkt_chg_pct": -0.42,
    "sector_etf": null,
    "sector_chg_pct": null,
    "headline": null,
    "url": null,
    "news_source": null,
-   "at": "2026-12-10T06:00:04+08:00"
+   "at": "2026-12-10T22:35:05+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",

@@ -3073,6 +3073,23 @@
       "status": "ok",
       "finished": "2026-12-10T22:35:06+08:00",
       "executed": []
+    },
+    "daily": {
+      "sent": {
+        "report": {
+          "at": "2026-12-10T22:53:34+08:00",
+          "ids": [
+            1341
+          ]
+        }
+      },
+      "runs": 1,
+      "status": "ok",
+      "finished": "2026-12-10T22:53:34+08:00",
+      "telegram": {
+        "report": "ok"
+      },
+      "entry": null
     }
   }
 }

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#005d71">
+<link rel="icon" type="image/svg+xml" href="img/icon-32.svg">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="manifest" href="manifest.json">
+<title>安裝 · Project X 買股攻略</title>
+<link rel="stylesheet" href="css/style.css?v=20261210">
+<style>
+  .install-wrap { max-width: 560px; margin: 0 auto; }
+  .install-steps { list-style: none; padding: 0; margin: 0; }
+  .install-steps li { display: flex; gap: 14px; padding: 16px 0; border-bottom: 1px solid var(--line, #e5e5e5); align-items: flex-start; }
+  .install-steps li:last-child { border-bottom: 0; }
+  .step-num { flex: 0 0 30px; height: 30px; border-radius: 50%; background: #005d71; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; }
+  .step-body strong { display: block; margin-bottom: 4px; }
+  .step-body span { color: var(--muted, #666); }
+  .os-tag { display: inline-block; font-size: .8em; padding: 2px 8px; border-radius: 12px; background: #e8f3f5; color: #005d71; margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<div id="px-header"></div>
+<main>
+  <h1 class="page-title">安裝到手機</h1>
+  <p class="page-subtitle">將「Project X 買股攻略」加到你手機主畫面，一撳就開，唔使次次入瀏覽器。</p>
+  <div class="install-wrap">
+    <section class="card">
+      <div class="eyebrow">IPHONE / IPAD（Safari）</div>
+      <h2>iOS 安裝方法</h2>
+      <ol class="install-steps">
+        <li><span class="step-num">1</span><div class="step-body"><strong>用 Safari 打開</strong><span>喺 Safari 開啟 fung2222.github.io/project-x/（唔好用其他瀏覽器）。</span></div></li>
+        <li><span class="step-num">2</span><div class="step-body"><strong>撳「分享」按鈕</strong><span>底部中間個方框加向上箭頭。</span></div></li>
+        <li><span class="step-num">3</span><div class="step-body"><strong>撳「加到主畫面」</strong><span>向下掃，揀「加到主畫面」（Add to Home Screen）。</span></div></li>
+        <li><span class="step-num">4</span><div class="step-body"><strong>撳右上角「新增」</strong><span>完成！主畫面會出現「買股攻略」個 App 圖示。</span></div></li>
+      </ol>
+    </section>
+    <section class="card">
+      <div class="eyebrow">ANDROID（Chrome）</div>
+      <h2>Android 安裝方法</h2>
+      <ol class="install-steps">
+        <li><span class="step-num">1</span><div class="step-body"><strong>用 Chrome 打開</strong><span>喺 Chrome 開啟 fung2222.github.io/project-x/。</span></div></li>
+        <li><span class="step-num">2</span><div class="step-body"><strong>撳右上角「⋮」選單</strong><span>三個直點。</span></div></li>
+        <li><span class="step-num">3</span><div class="step-body"><strong>撳「安裝應用程式」或「加到主畫面」</strong><span>跟住確認就裝到。</span></div></li>
+      </ol>
+    </section>
+  </div>
+</main>
+<div id="px-footer"></div>
+<script src="js/px.js?v=20261210"></script>
+<script>
+PX.nav();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>

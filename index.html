@@ -6,7 +6,8 @@
 <meta name="theme-color" content="#005d71">
 <link rel="icon" type="image/svg+xml" href="img/icon-32.svg">
 <link rel="apple-touch-icon" href="img/icon-180.png">
-<title>總覽 · Project X</title>
+<link rel="manifest" href="manifest.json">
+<title>總覽 · Project X 買股攻略</title>
 <link rel="stylesheet" href="css/style.css?v=20261109-2">
 </head>
 <body>
@@ -52,5 +53,30 @@ PX.nav();
       <section class="card"><div class="section-heading compact"><h2>最新報告</h2><a href="reports.html">全部 →</a></div>${reports.length ? reports.map(r => `<a class="report-mini" href="data/${PX.esc(r.file)}"><b>${PX.esc(r.date)} · ${PX.esc(r.kind_zh || r.kind)}</b><span>${PX.esc(r.summary || '')}</span></a>`).join('') : '<div class="empty">報告會喺排程執行後累積</div>'}</section>
     </aside></div>`;
   PX.enhanceTables(document.getElementById('content'));
+})();
+</script>
+<button id="install-btn" hidden style="position:fixed;right:16px;bottom:16px;z-index:999;background:#005d71;color:#fff;border:none;border-radius:24px;padding:12px 18px;font-size:15px;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.25);cursor:pointer;">📲 安裝 App</button>
+<script>
+(() => {
+  const btn = document.getElementById('install-btn');
+  const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  let deferredPrompt = null;
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    btn.hidden = false;
+  });
+  btn.addEventListener('click', async () => {
+    if (deferredPrompt) {
+      deferredPrompt.prompt();
+      await deferredPrompt.userChoice;
+      deferredPrompt = null;
+      btn.hidden = true;
+    } else {
+      location.href = 'install.html';
+    }
+  });
+  if (isIOS) btn.hidden = false;
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 })();
 </script></body></html>

@@ -1,0 +1,25 @@
+{
+  "name": "Project X 買股攻略",
+  "short_name": "買股攻略",
+  "description": "美股投資學習系統：VOO 定投 + 回調買入 + 師徒模式",
+  "lang": "zh-HK",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#005d71",
+  "theme_color": "#005d71",
+  "icons": [
+    {
+      "src": "img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "img/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

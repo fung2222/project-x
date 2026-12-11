@@ -1,9 +1,9 @@
 {
   "schema": "pullback_scan_v2",
   "status": "ok",
-  "started_at": "2026-12-10T22:00:02+08:00",
-  "generated_at": "2026-12-10T22:00:02+08:00",
-  "last_success_at": "2026-12-10T22:00:02+08:00",
+  "started_at": "2026-12-11T22:00:02+08:00",
+  "generated_at": "2026-12-11T22:00:02+08:00",
+  "last_success_at": "2026-12-11T22:00:02+08:00",
   "strategy": "large_cap_pullback_research",
   "research_only": true,
   "criteria": {
@@ -20,32 +20,23 @@
   },
   "hits": [
     {
-      "ticker": "AMZN",
-      "close": 257.54998779296875,
-      "return_3m_pct": 0.29986331386102627,
-      "from_52w_high_pct": -10.323824217907395,
-      "price_ma50_ratio": 1.0045109914797334,
-      "ma50": 256.39339935302735,
-      "bar_date": "2026-12-09"
-    },
-    {
-      "ticker": "PEP",
-      "close": 136.4600067138672,
-      "return_3m_pct": 1.1760256397347568,
-      "from_52w_high_pct": -17.120552399902344,
-      "price_ma50_ratio": 1.0107918813066539,
-      "ma50": 135.0030696105957,
-      "bar_date": "2026-12-09"
+      "ticker": "HON",
+      "close": 227.16000366210938,
+      "return_3m_pct": 13.156149724816157,
+      "from_52w_high_pct": -11.706285965423213,
+      "price_ma50_ratio": 1.0321119803226955,
+      "ma50": 220.0924008178711,
+      "bar_date": "2026-12-10"
     }
   ],
   "failures": [],
   "scanned": 45,
   "universe_size": 45,
-  "bar_date": "2026-12-09",
+  "bar_date": "2026-12-10",
   "bar_dates": [
-    "2026-12-09"
+    "2026-12-10"
   ],
-  "hit_count": 2,
+  "hit_count": 1,
   "failure_count": 0,
   "message": "完整掃描完成"
 }

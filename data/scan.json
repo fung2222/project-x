@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T06:00:29+08:00",
+ "generated_at": "2026-12-11T22:53:13+08:00",
  "bar_date": "2026-12-10",
- "equity_usd": 1187.39,
- "fx_usdhkd": 7.8,
- "max_position_usd": 296.85,
- "risk_per_trade_usd": 23.75,
+ "equity_usd": 1190.63,
+ "fx_usdhkd": 7.8313,
+ "max_position_usd": 297.66,
+ "risk_per_trade_usd": 23.81,
  "universe_size": 54,
  "scanned": 54,
  "passed": 1,
@@ -43,7 +43,7 @@
    "atr_pct": 5.48,
    "shares": 4,
    "cost_usd": 139.32,
-   "cost_hkd": 1087.0,
+   "cost_hkd": 1091.0,
    "risk_usd": 22.9,
    "fee_drag_pct": 2.88,
    "earnings_days": null,
@@ -56,10 +56,18 @@
    "earnings_known": true,
    "bar_date": "2026-12-10",
    "theme": "HEALTH_CONSUMER",
-   "live_price": 34.83,
-   "live_change_pct": -3.28,
+   "live_price": 35.64,
+   "live_change_pct": 2.33,
    "trend_word": "上升",
-   "reason_plain": "近1個月比納指強 14%、近3個月比納指強 34%，趨勢上升，企喺 50 日平均價之上｜新聞：Celsius Holdings Inc. (CELH) is Attracting Investor Attention: Here i…"
+   "reason_plain": "近1個月比納指強 14%、近3個月比納指強 34%，趨勢上升，企喺 50 日平均價之上",
+   "fundamental": {
+    "revenue_usd": 3169395968.0,
+    "revenue_growth": 0.168,
+    "net_income_usd": 230151008.0,
+    "gross_margin": 0.48323002,
+    "market_cap_usd": 8838875136.0,
+    "ps_ratio": 2.788820085985545
+   }
   }
  ],
  "near_misses": [
@@ -99,7 +107,7 @@
    "atr_pct": 4.88,
    "shares": 2,
    "cost_usd": 120.24,
-   "cost_hkd": 938.0,
+   "cost_hkd": 942.0,
    "risk_usd": 17.59,
    "fee_drag_pct": 3.33,
    "earnings_days": null,
@@ -134,7 +142,7 @@
    "rsi": 50.5,
    "ex_qqq_20d_pp": 5.8,
    "ex_qqq_60d_pp": -2.25,
-   "dollar_vol20_musd": 374.1,
+   "dollar_vol20_musd": 374.4,
    "entry_zone": [
     17.81,
     17.81
@@ -149,7 +157,7 @@
    "atr_pct": 8.61,
    "shares": 6,
    "cost_usd": 106.86,
-   "cost_hkd": 834.0,
+   "cost_hkd": 837.0,
    "risk_usd": 21.37,
    "fee_drag_pct": 3.77,
    "earnings_days": null,
@@ -184,7 +192,7 @@
    "rsi": 37.0,
    "ex_qqq_20d_pp": -13.88,
    "ex_qqq_60d_pp": -14.65,
-   "dollar_vol20_musd": 703.2,
+   "dollar_vol20_musd": 703.4,
    "entry_zone": [
     12.65,
     12.65
@@ -199,10 +207,10 @@
    "atr_pct": 5.49,
    "shares": 11,
    "cost_usd": 139.15,
-   "cost_hkd": 1085.0,
+   "cost_hkd": 1090.0,
    "risk_usd": 22.9,
    "fee_drag_pct": 2.91,
-   "earnings_days": 32,
+   "earnings_days": 31,
    "why": [
     "相對 QQQ：20日 -13.9pp / 60日 -14.6pp",
     "結構：價 < MA20，MA20 < MA50，MA50 向下",
@@ -301,7 +309,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 147.1,
    "ex_qqq_60d_pp": 65.03,
-   "dollar_vol20_musd": 116.0
+   "dollar_vol20_musd": 116.2
   },
   {
    "ticker": "PLTR",
@@ -320,7 +328,7 @@
    "earnings_date": "2027-02-01",
    "ex_qqq_20d_pp": 13.28,
    "ex_qqq_60d_pp": 13.98,
-   "dollar_vol20_musd": 3326.7
+   "dollar_vol20_musd": 3327.5
   },
   {
    "ticker": "RIOT",
@@ -337,7 +345,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 5.8,
    "ex_qqq_60d_pp": -2.25,
-   "dollar_vol20_musd": 374.1
+   "dollar_vol20_musd": 374.4
   },
   {
    "ticker": "RKLB",
@@ -355,7 +363,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -5.96,
    "ex_qqq_60d_pp": -0.8,
-   "dollar_vol20_musd": 770.4
+   "dollar_vol20_musd": 770.5
   },
   {
    "ticker": "IONQ",
@@ -373,7 +381,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -3.49,
    "ex_qqq_60d_pp": -8.28,
-   "dollar_vol20_musd": 882.7
+   "dollar_vol20_musd": 882.9
   },
   {
    "ticker": "RGTI",
@@ -409,7 +417,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 12.17,
    "ex_qqq_60d_pp": -45.63,
-   "dollar_vol20_musd": 320.7
+   "dollar_vol20_musd": 320.8
   },
   {
    "ticker": "HUT",
@@ -571,7 +579,7 @@
    "earnings_date": "2027-01-28",
    "ex_qqq_20d_pp": -13.88,
    "ex_qqq_60d_pp": -14.65,
-   "dollar_vol20_musd": 703.2
+   "dollar_vol20_musd": 703.4
   },
   {
    "ticker": "DKNG",
@@ -607,7 +615,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -10.6,
    "ex_qqq_60d_pp": -18.61,
-   "dollar_vol20_musd": 104.9
+   "dollar_vol20_musd": 105.0
   },
   {
    "ticker": "HOOD",
@@ -625,7 +633,7 @@
    "earnings_date": "2027-02-08",
    "ex_qqq_20d_pp": -9.81,
    "ex_qqq_60d_pp": -23.5,
-   "dollar_vol20_musd": 1437.8
+   "dollar_vol20_musd": 1438.3
   },
   {
    "ticker": "RDDT",
@@ -643,7 +651,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -3.12,
    "ex_qqq_60d_pp": -30.43,
-   "dollar_vol20_musd": 388.5
+   "dollar_vol20_musd": 388.6
   },
   {
    "ticker": "TEM",
@@ -769,7 +777,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -17.81,
    "ex_qqq_60d_pp": -28.62,
-   "dollar_vol20_musd": 1136.4
+   "dollar_vol20_musd": 1136.7
   },
   {
    "ticker": "SMCI",
@@ -787,7 +795,7 @@
    "earnings_date": "2027-02-01",
    "ex_qqq_20d_pp": -18.12,
    "ex_qqq_60d_pp": -29.06,
-   "dollar_vol20_musd": 1015.4
+   "dollar_vol20_musd": 1015.6
   },
   {
    "ticker": "PLUG",
@@ -824,7 +832,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -19.9,
    "ex_qqq_60d_pp": -32.68,
-   "dollar_vol20_musd": 172.1
+   "dollar_vol20_musd": 172.2
   },
   {
    "ticker": "ACHR",
@@ -842,7 +850,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -25.99,
    "ex_qqq_60d_pp": -28.66,
-   "dollar_vol20_musd": 86.0
+   "dollar_vol20_musd": 86.1
   },
   {
    "ticker": "CRWV",
@@ -860,7 +868,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -19.34,
    "ex_qqq_60d_pp": -37.06,
-   "dollar_vol20_musd": 2990.6
+   "dollar_vol20_musd": 2991.0
   },
   {
    "ticker": "OKLO",
@@ -933,7 +941,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -16.02,
    "ex_qqq_60d_pp": -45.09,
-   "dollar_vol20_musd": 55.4
+   "dollar_vol20_musd": 55.5
   },
   {
    "ticker": "JOBY",
@@ -960,7 +968,7 @@
    "fail": [
     "股價 < $2.0",
     "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 4.0%（> 3.0%）"
+    "注碼太細：來回手續費佔 3.9%（> 3.0%）"
    ],
    "close": 1.035,
    "rsi": 34.1,
@@ -1006,7 +1014,7 @@
    "earnings_date": "2027-01-05",
    "ex_qqq_20d_pp": -26.64,
    "ex_qqq_60d_pp": -42.04,
-   "dollar_vol20_musd": 404.7
+   "dollar_vol20_musd": 404.8
   },
   {
    "ticker": "MARA",
@@ -1032,7 +1040,7 @@
    "pass": false,
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.7%（> 3.0%）"
+    "注碼太細：來回手續費佔 3.6%（> 3.0%）"
    ],
    "close": 2.64,
    "rsi": 32.0,
@@ -1096,7 +1104,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -39.05,
    "ex_qqq_60d_pp": -38.78,
-   "dollar_vol20_musd": 2653.6
+   "dollar_vol20_musd": 2654.7
   },
   {
    "ticker": "IREN",
@@ -1114,7 +1122,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -25.7,
    "ex_qqq_60d_pp": -57.53,
-   "dollar_vol20_musd": 1226.6
+   "dollar_vol20_musd": 1227.2
   },
   {
    "ticker": "AI",

@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "created": "2025-07-05",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "account": {
     "capital_hkd": 10000,
     "capital_usd_approx": 1280,
@@ -11,41 +11,41 @@
     "started": "2026-07-07",
     "cash_usd": 1048.07,
     "cash_hkd": 8174.95,
-    "equity_usd": 1190.97,
+    "equity_usd": 1190.63,
     "total_invested_usd": 140.72,
-    "total_pnl_usd": -89.03,
-    "total_pnl_pct": -6.96,
+    "total_pnl_usd": -89.37,
+    "total_pnl_pct": -6.98,
     "total_fees_usd": 19.55,
     "last_decision": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "style": "px_gates_v3",
       "actions": [
-        "HOLD CELH @ 35.28（+0.28%，距SL 15.0%，唔攤平）",
-        "冇新倉：最高 SOUN 47% → G1 信心不足、G2 唔符合 setup A/B、G3 成交量不足、G4 趨勢太弱"
+        "HOLD CELH @ 35.64（+1.31%，距SL 15.8%，唔攤平）",
+        "冇新倉：最高 SOUN 51% → G1 信心不足、G2 唔符合 setup A/B、G3 成交量不足、G4 趨勢太弱"
       ],
       "skipped": [
-        "SOUN 47%：G1 信心不足、G2 唔符合 setup A/B、G3 成交量不足、G4 趨勢太弱",
-        "ASTS 43%：G1 信心不足、G2 唔符合 setup A/B、G3 成交量不足、G4 趨勢太弱",
-        "TSLA 37%：G1 信心不足、G2 唔符合 setup A/B、G6 注碼計唔到 ≥1 股 / ≥USD50",
-        "RIVN 35%：G1 信心不足、G2 唔符合 setup A/B、G4 趨勢太弱",
-        "JOBY 33%：G1 信心不足、G2 唔符合 setup A/B、G4 趨勢太弱"
+        "SOUN 51%：G1 信心不足、G2 唔符合 setup A/B、G3 成交量不足、G4 趨勢太弱",
+        "SOFI 51%：G1 信心不足、G2 唔符合 setup A/B、G4 趨勢太弱",
+        "ARM 49%：G1 信心不足、G2 唔符合 setup A/B、G4 趨勢太弱",
+        "ASTS 47%：G1 信心不足、G2 唔符合 setup A/B、G3 成交量不足、G4 趨勢太弱",
+        "SMCI 45%：G1 信心不足、G2 唔符合 setup A/B、G4 趨勢太弱"
       ],
-      "cash_pct": 88.13,
-      "deployed_pct": 11.87
+      "cash_pct": 88.03,
+      "deployed_pct": 11.97
     },
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "start_equity_usd": 1280.0,
     "rebase_date": "2026-09-13",
-    "equity_hkd": 9289.54,
+    "equity_hkd": 9286.91,
     "fx_usdhkd": 7.8,
     "realized_pnl_usd": -89.21,
-    "unrealized_pnl_usd": 2.18,
+    "unrealized_pnl_usd": 1.84,
     "open_entry_fees_usd": 2.0,
-    "total_return_usd": -89.03,
-    "total_return_pct": -6.96,
+    "total_return_usd": -89.37,
+    "total_return_pct": -6.98,
     "total_fees_scope": "trades since rebase 2026-09-13",
-    "cash_pct": 88.0,
-    "deployed_pct": 12.0,
+    "cash_pct": 88.03,
+    "deployed_pct": 11.97,
     "pnl_formula": "total_pnl = realized + unrealized - open_entry_fees = equity - start_equity"
   },
   "positions": [
@@ -55,7 +55,7 @@
       "entry_price": 35.18,
       "entry_date": "2026-12-08",
       "trade_id": "T013",
-      "current_price": 35.7243,
+      "current_price": 35.64,
       "cost_usd": 140.72,
       "stop_loss_price": 30.0,
       "take_profit_price": 49.9,
@@ -63,12 +63,12 @@
       "theme": "HEALTH_CONSUMER",
       "bucket": "other",
       "thesis": "SCAN_ENTRY: CELH 分數 89，趨勢延續，R:R 2.5，SL 30.00 / TP 49.90",
-      "last_updated": "2026-12-11T22:35:03+08:00",
-      "value_usd": 142.9,
-      "pnl_usd": 2.18,
-      "pnl_pct": 1.55,
-      "dist_to_sl_pct": 16.02,
-      "dist_to_tp_pct": 39.68,
+      "last_updated": "2026-12-11T22:53:02+08:00",
+      "value_usd": 142.56,
+      "pnl_usd": 1.84,
+      "pnl_pct": 1.31,
+      "dist_to_sl_pct": 15.82,
+      "dist_to_tp_pct": 40.01,
       "held_trading_days": 3,
       "risk_flag": "OK"
     }

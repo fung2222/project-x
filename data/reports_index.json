@@ -2642,6 +2642,17 @@
   },
   {
    "date": "2026-12-11",
+   "kind": "daily",
+   "kind_zh": "每日分析",
+   "file": "reports/daily_report_2026-12-11.html",
+   "md": "reports/daily_report_2026-12-11.md",
+   "summary": "每日分析 · 真倉 1 隻（-2.96%）· 紙上 -6.98% · Top: CELH",
+   "pnl": -6.98,
+   "source": "px",
+   "generated_at": "2026-12-11T22:53:16+08:00"
+  },
+  {
+   "date": "2026-12-11",
    "kind": "open",
    "kind_zh": "開市監控",
    "file": "reports/open_report_2026-12-11.html",
@@ -2652,5 +2663,5 @@
    "generated_at": "2026-12-11T22:35:04+08:00"
   }
  ],
- "updated": "2026-12-11T22:35:04+08:00"
+ "updated": "2026-12-11T22:53:16+08:00"
 }

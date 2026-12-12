@@ -2664,6 +2664,17 @@
   },
   {
    "date": "2026-12-11",
+   "kind": "morning",
+   "kind_zh": "隔夜複盤",
+   "file": "reports/morning_report_2026-12-11.html",
+   "md": "reports/morning_report_2026-12-11.md",
+   "summary": "隔夜複盤 · 真倉 1 隻（-2.85%）· 紙上 -7.06%",
+   "pnl": -7.06,
+   "source": "px",
+   "generated_at": "2026-12-12T08:30:03+08:00"
+  },
+  {
+   "date": "2026-12-11",
    "kind": "open",
    "kind_zh": "開市監控",
    "file": "reports/open_report_2026-12-11.html",
@@ -2674,5 +2685,5 @@
    "generated_at": "2026-12-11T22:35:04+08:00"
   }
  ],
- "updated": "2026-12-12T06:00:29+08:00"
+ "updated": "2026-12-12T08:30:03+08:00"
 }

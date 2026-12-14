@@ -1,0 +1,90 @@
+{
+  "type": "weekly_report",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-14",
+  "generated": "2026-12-14T09:44:02.485482+08:00",
+  "market": {
+    "vix": 23.25,
+    "regime": "謹慎市場",
+    "spy_price": 705.29,
+    "qqq_price": 640.57
+  },
+  "real": {
+    "summary": {
+      "n_open": 1,
+      "equity_usd": 2487.14,
+      "cash_usd": 1190.28,
+      "unrealized_usd": -72.86,
+      "realized_usd": 0.0,
+      "return_pct": -2.85,
+      "n_closed": 0,
+      "n_wins": 0,
+      "win_rate_pct": null,
+      "real_start_date": "2026-10-26"
+    },
+    "three_way": {
+      "since": "2026-10-26",
+      "real_pct": -2.85,
+      "real_usd": -72.86,
+      "paper_pct": -6.72,
+      "paper_base_date": "2026-10-23",
+      "qqq_pct": -9.06,
+      "spy_pct": -7.2,
+      "n_closed": 0,
+      "n_wins": 0,
+      "win_rate_pct": null
+    }
+  },
+  "account": {
+    "equity_usd": 1189.71,
+    "cash_usd": 1048.07,
+    "cash_pct": 88.09,
+    "realized_pnl_usd": -89.21,
+    "unrealized_pnl_usd": 0.92,
+    "total_pnl_usd": -90.29,
+    "total_return_pct": -7.05
+  },
+  "spy_return_since_rebase_pct": -7.72,
+  "trades": [
+    {
+      "id": "T013",
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T22:53:02+08:00",
+      "ticker": "CELH",
+      "action": "BUY",
+      "shares": 4,
+      "entry_price": 35.18,
+      "cost_usd": 140.72,
+      "fee_usd": 2.0,
+      "reason": "SCAN_ENTRY: CELH 分數 89，趨勢延續，R:R 2.5，SL 30.00 / TP 49.90",
+      "setup": "SCAN",
+      "confidence": 89.4,
+      "theme": "HEALTH_CONSUMER",
+      "stop_loss_price": 30.0,
+      "take_profit_price": 49.9,
+      "status": "open",
+      "pnl_usd": null,
+      "pnl_pct": null
+    }
+  ],
+  "week_summary": {
+    "days_analyzed": 5,
+    "buy_signals": 0,
+    "hold_signals": 45,
+    "sell_signals": 0
+  },
+  "signal_hit_rate_sample": {
+    "total_signals": 38,
+    "hits": 16,
+    "partials": 13,
+    "misses": 9,
+    "neutrals": 9,
+    "hit_rate_pct": 42.1,
+    "partial_rate_pct": 34.2,
+    "note": "從 2026-07-07 開始實時收集",
+    "miss_rate_pct": 23.7,
+    "label": "信號命中率樣本（唔係實際交易筆數）"
+  },
+  "telegram_ok": true,
+  "engine": "px v3-core"
+}

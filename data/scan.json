@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-15T06:00:25+08:00",
+ "generated_at": "2026-12-15T22:53:12+08:00",
  "bar_date": "2026-12-14",
- "equity_usd": 1186.19,
- "fx_usdhkd": 7.8,
- "max_position_usd": 296.55,
- "risk_per_trade_usd": 23.72,
+ "equity_usd": 1184.33,
+ "fx_usdhkd": 7.8341,
+ "max_position_usd": 296.08,
+ "risk_per_trade_usd": 23.69,
  "universe_size": 54,
  "scanned": 54,
  "passed": 0,
@@ -46,8 +46,8 @@
    "atr_pct": 5.29,
    "shares": 2,
    "cost_usd": 116.36,
-   "cost_hkd": 908.0,
-   "risk_usd": 18.46,
+   "cost_hkd": 912.0,
+   "risk_usd": 18.47,
    "fee_drag_pct": 3.45,
    "earnings_days": null,
    "why": [
@@ -96,7 +96,7 @@
    "atr_pct": 5.69,
    "shares": 4,
    "cost_usd": 138.12,
-   "cost_hkd": 1077.0,
+   "cost_hkd": 1082.0,
    "risk_usd": 23.58,
    "fee_drag_pct": 2.9,
    "earnings_days": null,
@@ -131,7 +131,7 @@
    "rsi": 36.0,
    "ex_qqq_20d_pp": -12.19,
    "ex_qqq_60d_pp": -14.17,
-   "dollar_vol20_musd": 714.4,
+   "dollar_vol20_musd": 714.6,
    "entry_zone": [
     12.45,
     12.45
@@ -146,10 +146,10 @@
    "atr_pct": 5.45,
    "shares": 11,
    "cost_usd": 136.95,
-   "cost_hkd": 1068.0,
+   "cost_hkd": 1073.0,
    "risk_usd": 22.4,
    "fee_drag_pct": 2.96,
-   "earnings_days": 30,
+   "earnings_days": 29,
    "why": [
     "相對 QQQ：20日 -12.2pp / 60日 -14.2pp",
     "結構：價 < MA20，MA20 < MA50，MA50 向下",
@@ -195,7 +195,7 @@
    "earnings_date": "2027-02-09",
    "ex_qqq_20d_pp": 18.73,
    "ex_qqq_60d_pp": 40.23,
-   "dollar_vol20_musd": 1862.4
+   "dollar_vol20_musd": 1863.8
   },
   {
    "ticker": "CELH",
@@ -230,7 +230,7 @@
    "earnings_date": "2027-02-09",
    "ex_qqq_20d_pp": 1.09,
    "ex_qqq_60d_pp": 32.35,
-   "dollar_vol20_musd": 462.3
+   "dollar_vol20_musd": 462.4
   },
   {
    "ticker": "LAES",
@@ -249,7 +249,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 224.67,
    "ex_qqq_60d_pp": 89.66,
-   "dollar_vol20_musd": 133.2
+   "dollar_vol20_musd": 133.4
   },
   {
    "ticker": "PLTR",
@@ -268,7 +268,7 @@
    "earnings_date": "2027-02-01",
    "ex_qqq_20d_pp": 11.78,
    "ex_qqq_60d_pp": 11.44,
-   "dollar_vol20_musd": 3406.9
+   "dollar_vol20_musd": 3409.6
   },
   {
    "ticker": "RKLB",
@@ -286,7 +286,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -0.42,
    "ex_qqq_60d_pp": 0.58,
-   "dollar_vol20_musd": 762.5
+   "dollar_vol20_musd": 762.7
   },
   {
    "ticker": "AFRM",
@@ -304,7 +304,7 @@
    "earnings_date": "2027-02-04",
    "ex_qqq_20d_pp": 6.27,
    "ex_qqq_60d_pp": 3.13,
-   "dollar_vol20_musd": 306.9
+   "dollar_vol20_musd": 307.2
   },
   {
    "ticker": "SNAP",
@@ -323,7 +323,7 @@
    "earnings_date": "2027-02-02",
    "ex_qqq_20d_pp": 9.16,
    "ex_qqq_60d_pp": 9.53,
-   "dollar_vol20_musd": 208.2
+   "dollar_vol20_musd": 208.3
   },
   {
    "ticker": "NIO",
@@ -341,7 +341,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 2.25,
    "ex_qqq_60d_pp": -12.16,
-   "dollar_vol20_musd": 162.2
+   "dollar_vol20_musd": 162.3
   },
   {
    "ticker": "RIVN",
@@ -359,7 +359,7 @@
    "earnings_date": "2027-02-10",
    "ex_qqq_20d_pp": 4.94,
    "ex_qqq_60d_pp": -8.05,
-   "dollar_vol20_musd": 369.8
+   "dollar_vol20_musd": 370.6
   },
   {
    "ticker": "IONQ",
@@ -377,7 +377,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 5.41,
    "ex_qqq_60d_pp": -15.0,
-   "dollar_vol20_musd": 886.5
+   "dollar_vol20_musd": 886.7
   },
   {
    "ticker": "RGTI",
@@ -395,7 +395,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": 10.82,
    "ex_qqq_60d_pp": -24.25,
-   "dollar_vol20_musd": 225.9
+   "dollar_vol20_musd": 226.0
   },
   {
    "ticker": "RIOT",
@@ -431,7 +431,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": 2.66,
    "ex_qqq_60d_pp": -25.19,
-   "dollar_vol20_musd": 376.2
+   "dollar_vol20_musd": 376.7
   },
   {
    "ticker": "LYFT",
@@ -539,7 +539,7 @@
    "earnings_date": "2027-01-28",
    "ex_qqq_20d_pp": -12.19,
    "ex_qqq_60d_pp": -14.17,
-   "dollar_vol20_musd": 714.4
+   "dollar_vol20_musd": 714.6
   },
   {
    "ticker": "HUT",
@@ -602,7 +602,7 @@
    "fail": [
     "股價 < $2.0",
     "價低於 MA50（唔接跌緊嘅刀）",
-    "注碼太細：來回手續費佔 3.9%（> 3.0%）"
+    "注碼太細：來回手續費佔 4.0%（> 3.0%）"
    ],
    "close": 1.04,
    "rsi": 38.8,
@@ -630,7 +630,7 @@
    "earnings_date": "2027-02-08",
    "ex_qqq_20d_pp": -6.94,
    "ex_qqq_60d_pp": -31.7,
-   "dollar_vol20_musd": 1413.8
+   "dollar_vol20_musd": 1414.3
   },
   {
    "ticker": "PATH",
@@ -684,7 +684,7 @@
    "earnings_date": "2027-02-01",
    "ex_qqq_20d_pp": -14.03,
    "ex_qqq_60d_pp": -33.34,
-   "dollar_vol20_musd": 862.3
+   "dollar_vol20_musd": 862.5
   },
   {
    "ticker": "JOBY",
@@ -738,7 +738,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -10.07,
    "ex_qqq_60d_pp": -40.91,
-   "dollar_vol20_musd": 54.7
+   "dollar_vol20_musd": 54.8
   },
   {
    "ticker": "BBAI",
@@ -829,7 +829,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -18.49,
    "ex_qqq_60d_pp": -38.96,
-   "dollar_vol20_musd": 2689.9
+   "dollar_vol20_musd": 2691.0
   },
   {
    "ticker": "COIN",
@@ -847,7 +847,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -18.75,
    "ex_qqq_60d_pp": -38.83,
-   "dollar_vol20_musd": 1107.6
+   "dollar_vol20_musd": 1108.0
   },
   {
    "ticker": "ONDS",
@@ -865,7 +865,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -20.83,
    "ex_qqq_60d_pp": -37.24,
-   "dollar_vol20_musd": 154.0
+   "dollar_vol20_musd": 154.1
   },
   {
    "ticker": "WULF",
@@ -894,15 +894,15 @@
     "價低於 MA50（唔接跌緊嘅刀）",
     "注碼太細：來回手續費佔 4.0%（> 3.0%）"
    ],
-   "close": 0.9215,
+   "close": 0.922,
    "rsi": 30.3,
-   "rr": 24.82,
+   "rr": 24.8,
    "setup": "趨勢延續",
    "theme": "INTERNET",
    "earnings_date": null,
-   "ex_qqq_20d_pp": -15.49,
-   "ex_qqq_60d_pp": -51.58,
-   "dollar_vol20_musd": 55.0
+   "ex_qqq_20d_pp": -15.45,
+   "ex_qqq_60d_pp": -51.56,
+   "dollar_vol20_musd": 55.1
   },
   {
    "ticker": "QS",
@@ -938,7 +938,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -21.06,
    "ex_qqq_60d_pp": -47.54,
-   "dollar_vol20_musd": 448.0
+   "dollar_vol20_musd": 448.1
   },
   {
    "ticker": "HIMS",
@@ -974,7 +974,7 @@
    "earnings_date": "2027-01-05",
    "ex_qqq_20d_pp": -28.18,
    "ex_qqq_60d_pp": -50.8,
-   "dollar_vol20_musd": 394.6
+   "dollar_vol20_musd": 394.7
   },
   {
    "ticker": "MARA",
@@ -1064,7 +1064,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -40.02,
    "ex_qqq_60d_pp": -49.21,
-   "dollar_vol20_musd": 2594.6
+   "dollar_vol20_musd": 2597.2
   },
   {
    "ticker": "IREN",
@@ -1082,7 +1082,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -29.42,
    "ex_qqq_60d_pp": -62.85,
-   "dollar_vol20_musd": 1196.4
+   "dollar_vol20_musd": 1197.1
   },
   {
    "ticker": "AI",

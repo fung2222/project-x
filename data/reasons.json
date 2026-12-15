@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:53:13+08:00",
+ "generated_at": "2026-12-16T06:00:24+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -45,16 +45,16 @@
   },
   "VOO": {
    "ticker": "VOO",
-   "text": "窄幅上落，冇特別新聞",
-   "kind": "flat",
-   "chg_pct": 0.34,
-   "mkt_chg_pct": 0.78,
+   "text": "跟大市跌（納指 -0.8%）｜新聞：Vanguard's Value ETF Is Beating VOO for the First Time in 4 Years. History Says…",
+   "kind": "market",
+   "chg_pct": -1.25,
+   "mkt_chg_pct": -0.83,
    "sector_etf": null,
    "sector_chg_pct": null,
-   "headline": null,
-   "url": null,
-   "news_source": null,
-   "at": "2026-12-15T22:53:12+08:00"
+   "headline": "Vanguard's Value ETF Is Beating VOO for the First Time in 4 Years. History Says This Is What Happens Next.",
+   "url": "https://finnhub.io/api/news?id=b8bdf1895c0557d3f6c6ee3443d1ce8fdfcd1fd83aff31a6405510c3b1372a31",
+   "news_source": "finnhub:Yahoo",
+   "at": "2026-12-16T06:00:04+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",

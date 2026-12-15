@@ -1,9 +1,9 @@
 {
   "schema": "pullback_scan_v2",
   "status": "ok",
-  "started_at": "2026-12-14T22:00:02+08:00",
-  "generated_at": "2026-12-14T22:00:02+08:00",
-  "last_success_at": "2026-12-14T22:00:02+08:00",
+  "started_at": "2026-12-15T22:00:02+08:00",
+  "generated_at": "2026-12-15T22:00:02+08:00",
+  "last_success_at": "2026-12-15T22:00:02+08:00",
   "strategy": "large_cap_pullback_research",
   "research_only": true,
   "criteria": {
@@ -20,23 +20,59 @@
   },
   "hits": [
     {
+      "ticker": "WMT",
+      "close": 122.5999984741211,
+      "return_3m_pct": 14.27391873248851,
+      "from_52w_high_pct": -8.8942388600463,
+      "price_ma50_ratio": 1.0009567594233404,
+      "ma50": 122.48281188964843,
+      "bar_date": "2026-12-14"
+    },
+    {
+      "ticker": "PEP",
+      "close": 138.80999755859375,
+      "return_3m_pct": 4.435288662562065,
+      "from_52w_high_pct": -15.693269482106997,
+      "price_ma50_ratio": 1.0232340157990005,
+      "ma50": 135.65811477661134,
+      "bar_date": "2026-12-14"
+    },
+    {
+      "ticker": "HD",
+      "close": 339.6300048828125,
+      "return_3m_pct": 13.02457069131373,
+      "from_52w_high_pct": -12.157666698863235,
+      "price_ma50_ratio": 1.0286970778976885,
+      "ma50": 330.1555065917969,
+      "bar_date": "2026-12-14"
+    },
+    {
       "ticker": "HON",
-      "close": 227.75999450683594,
-      "return_3m_pct": 12.306200711962045,
-      "from_52w_high_pct": -11.473057436451018,
-      "price_ma50_ratio": 1.0334641586627173,
-      "ma50": 220.38499603271484,
-      "bar_date": "2026-12-11"
+      "close": 224.1699981689453,
+      "return_3m_pct": 8.289735977518852,
+      "from_52w_high_pct": -12.868446278090529,
+      "price_ma50_ratio": 1.0161739011603883,
+      "ma50": 220.60200317382814,
+      "bar_date": "2026-12-14"
+    },
+    {
+      "ticker": "LMT",
+      "close": 610.3099975585938,
+      "return_3m_pct": 14.272563882999334,
+      "from_52w_high_pct": -10.148755746636573,
+      "price_ma50_ratio": 1.0496581545451216,
+      "ma50": 581.4369134521485,
+      "bar_date": "2026-12-14"
     }
   ],
   "failures": [],
   "scanned": 45,
   "universe_size": 45,
-  "bar_date": "2026-12-11",
+  "bar_date": "2026-12-14",
   "bar_dates": [
-    "2026-12-11"
+    "2026-12-14"
   ],
-  "hit_count": 1,
+  "hit_count": 5,
   "failure_count": 0,
   "message": "完整掃描完成"
 }

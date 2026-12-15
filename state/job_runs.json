@@ -2876,18 +2876,18 @@
       "entry": null
     },
     "hourly": {
-      "runs": 2,
+      "runs": 3,
       "last_prices": {
-        "CELH": 34.475
+        "CELH": 34.7
       },
       "last_real_prices": {
-        "VOO": 638.4
+        "VOO": 638.235
       },
       "last_regime": "CAUTION",
       "alerts": {
         "REAL:VOO:QUOTE": 1
       },
-      "last_run": "2026-12-16T00:06:03+08:00",
+      "last_run": "2026-12-16T01:06:03+08:00",
       "status": "ok"
     }
   }

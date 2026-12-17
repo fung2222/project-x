@@ -1,9 +1,9 @@
 {
   "schema": "pullback_scan_v2",
   "status": "ok",
-  "started_at": "2026-12-16T22:00:02+08:00",
-  "generated_at": "2026-12-16T22:00:02+08:00",
-  "last_success_at": "2026-12-16T22:00:02+08:00",
+  "started_at": "2026-12-17T22:00:02+08:00",
+  "generated_at": "2026-12-17T22:00:02+08:00",
+  "last_success_at": "2026-12-17T22:00:02+08:00",
   "strategy": "large_cap_pullback_research",
   "research_only": true,
   "criteria": {
@@ -20,59 +20,32 @@
   },
   "hits": [
     {
-      "ticker": "PEP",
-      "close": 137.36000061035156,
-      "return_3m_pct": 3.870126471508595,
-      "from_52w_high_pct": -16.57393805640104,
-      "price_ma50_ratio": 1.0106021004200523,
-      "ma50": 135.91897399902345,
-      "bar_date": "2026-12-15"
-    },
-    {
-      "ticker": "LLY",
-      "close": 1347.47998046875,
-      "return_3m_pct": 17.06598920709763,
-      "from_52w_high_pct": -8.660906255295709,
-      "price_ma50_ratio": 1.0049801880384368,
-      "ma50": 1340.8025317382812,
-      "bar_date": "2026-12-15"
-    },
-    {
       "ticker": "GE",
-      "close": 329.1499938964844,
-      "return_3m_pct": 5.161741851676105,
-      "from_52w_high_pct": -15.222065809812847,
-      "price_ma50_ratio": 1.0298314563867923,
-      "ma50": 319.6154010009766,
-      "bar_date": "2026-12-15"
+      "close": 320.20001220703125,
+      "return_3m_pct": 2.0418555540200334,
+      "from_52w_high_pct": -17.527279155526777,
+      "price_ma50_ratio": 1.0011518913509048,
+      "ma50": 319.83160095214845,
+      "bar_date": "2026-12-16"
     },
     {
       "ticker": "RTX",
-      "close": 199.64999389648438,
-      "return_3m_pct": 3.547736853780381,
-      "from_52w_high_pct": -11.485232473728068,
-      "price_ma50_ratio": 1.0207805140640414,
-      "ma50": 195.58562408447267,
-      "bar_date": "2026-12-15"
-    },
-    {
-      "ticker": "LMT",
-      "close": 588.219970703125,
-      "return_3m_pct": 9.964556514861256,
-      "from_52w_high_pct": -13.400900405078819,
-      "price_ma50_ratio": 1.0087313905367048,
-      "ma50": 583.1284484863281,
-      "bar_date": "2026-12-15"
+      "close": 196.61000061035156,
+      "return_3m_pct": 1.7292667837464748,
+      "from_52w_high_pct": -12.833012625141393,
+      "price_ma50_ratio": 1.003799245376744,
+      "ma50": 195.8658581542969,
+      "bar_date": "2026-12-16"
     }
   ],
   "failures": [],
   "scanned": 45,
   "universe_size": 45,
-  "bar_date": "2026-12-15",
+  "bar_date": "2026-12-16",
   "bar_dates": [
-    "2026-12-15"
+    "2026-12-16"
   ],
-  "hit_count": 5,
+  "hit_count": 2,
   "failure_count": 0,
   "message": "完整掃描完成"
 }

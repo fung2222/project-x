@@ -7948,26 +7948,26 @@
   "last_at": "2026-12-16T22:00:10+08:00",
   "detail": "hits delivered"
  },
- "weekly|2026-11-02T09:44+08:00": {
-  "job": "weekly",
-  "slot_hkt": "2026-11-02T09:44+08:00",
-  "slot_local": "2026-11-02 09:44 HKT",
+ "pullback|2026-12-17T22:00+08:00": {
+  "job": "pullback",
+  "slot_hkt": "2026-12-17T22:00+08:00",
+  "slot_local": "2026-12-17 09:00 ET",
   "attempts": 1,
   "history": [
    {
-    "at": "2026-11-02T09:44:02+08:00",
+    "at": "2026-12-17T22:00:02+08:00",
     "status": "running",
     "via": "tick"
    },
    {
-    "at": "2026-11-02T09:44:04+08:00",
+    "at": "2026-12-17T22:00:09+08:00",
     "status": "ok",
     "via": "tick"
    }
   ],
   "status": "ok",
-  "last_at": "2026-11-02T09:44:04+08:00",
-  "detail": ""
+  "last_at": "2026-12-17T22:00:09+08:00",
+  "detail": "hits delivered"
  },
  "weekly|2026-11-09T09:44+08:00": {
   "job": "weekly",

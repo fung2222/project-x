@@ -2829,6 +2829,17 @@
   },
   {
    "date": "2026-12-17",
+   "kind": "daily",
+   "kind_zh": "每日分析",
+   "file": "reports/daily_report_2026-12-17.html",
+   "md": "reports/daily_report_2026-12-17.md",
+   "summary": "每日分析 · 真倉 1 隻（-2.53%）· 紙上 -7.52% · Top: ",
+   "pnl": -7.52,
+   "source": "px",
+   "generated_at": "2026-12-17T22:53:14+08:00"
+  },
+  {
+   "date": "2026-12-17",
    "kind": "open",
    "kind_zh": "開市監控",
    "file": "reports/open_report_2026-12-17.html",
@@ -2839,5 +2850,5 @@
    "generated_at": "2026-12-17T22:35:05+08:00"
   }
  ],
- "updated": "2026-12-17T22:35:05+08:00"
+ "updated": "2026-12-17T22:53:14+08:00"
 }

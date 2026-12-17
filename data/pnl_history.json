@@ -2175,5 +2175,36 @@
    "n_closed": 0,
    "real_start_date": "2026-10-26"
   }
+ },
+ {
+  "date": "2026-12-17",
+  "equity_usd": 1186.39,
+  "cash_usd": 1048.07,
+  "total_pnl_usd": -93.61,
+  "total_return_pct": -7.31,
+  "realized_pnl_usd": -89.21,
+  "unrealized_pnl_usd": -2.4,
+  "fx_usdhkd": 7.8,
+  "equity_hkd": 9253.84,
+  "spy_close": 719.14,
+  "qqq_close": 667.39,
+  "positions": [
+   {
+    "ticker": "CELH",
+    "shares": 4,
+    "price": 34.58,
+    "pnl_pct": -1.71
+   }
+  ],
+  "real": {
+   "equity_usd": 2512.18,
+   "cash_usd": 1190.28,
+   "unrealized_usd": -47.82,
+   "realized_usd": 0.0,
+   "return_pct": -1.87,
+   "n_open": 1,
+   "n_closed": 0,
+   "real_start_date": "2026-10-26"
+  }
  }
 ]

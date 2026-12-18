@@ -1,25 +1,27 @@
 {
-  "hkt": "2026-12-18T05:06:02.531329+08:00",
-  "session_date": "2026-12-17",
-  "vix": 20.38,
-  "regime": "CAUTION",
+  "hkt": "2026-12-18T23:06:02.363975+08:00",
+  "session_date": "2026-12-18",
+  "vix": 19.62,
+  "regime": "NORMAL",
   "positions": [
     {
       "ticker": "CELH",
       "shares": 4,
-      "px": 34.58,
-      "pnl_pct": -1.71,
+      "px": 35.46,
+      "pnl_pct": 0.8,
       "sl": 30.0,
       "tp": 49.9,
-      "dist_sl_pct": 13.24,
+      "dist_sl_pct": 15.4,
       "action": "HOLD",
       "near_stop": false
     }
   ],
   "executed": [],
-  "equity_usd": 1186.39,
+  "equity_usd": 1189.91,
   "cash_usd": 1048.07,
-  "alerts": [],
+  "alerts": [
+    "🌡 大市情緒轉變：謹慎市場 → 正常市場（恐慌指數 20，正常）"
+  ],
   "real_alerts": [],
   "paper_notes": [],
   "real_positions": [
@@ -27,21 +29,21 @@
       "ticker": "VOO",
       "shares": 2,
       "entry": 682.87,
-      "px": 661.04,
-      "pnl_usd": -47.64,
-      "pnl_pct": -3.48,
+      "px": 661.93,
+      "pnl_usd": -45.86,
+      "pnl_pct": -3.35,
       "sl": 526.0,
       "tp": 1402.0,
-      "dist_sl_pct": 20.43,
-      "dist_tp_pct": 112.09,
+      "dist_sl_pct": 20.54,
+      "dist_tp_pct": 111.8,
       "days_held": 53,
       "status": "OK"
     }
   ],
-  "need_push": false,
+  "need_push": true,
   "first_today": false,
-  "push_reason": "none",
-  "pushed": false,
+  "push_reason": "alerts",
+  "pushed": true,
   "push_err": null,
   "dry_run": false,
   "engine": "px v3-core"

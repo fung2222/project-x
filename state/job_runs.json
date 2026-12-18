@@ -3025,6 +3025,32 @@
         "report": "ok"
       },
       "entry": null
+    },
+    "hourly": {
+      "sent": {
+        "slot@10:06": {
+          "at": "2026-12-18T23:06:07+08:00",
+          "ids": [
+            1438
+          ]
+        }
+      },
+      "runs": 1,
+      "last_prices": {
+        "CELH": 35.46
+      },
+      "last_real_prices": {
+        "VOO": 661.93
+      },
+      "last_regime": "NORMAL",
+      "alerts": {},
+      "last_run": "2026-12-18T23:06:07+08:00",
+      "status": "ok"
+    },
+    "real": {
+      "alerts": {},
+      "updated": "2026-12-18T23:06:07+08:00",
+      "last_by": "hourly"
     }
   }
 }

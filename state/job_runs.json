@@ -2953,16 +2953,16 @@
           ]
         }
       },
-      "runs": 5,
+      "runs": 6,
       "last_prices": {
-        "CELH": 36.01
+        "CELH": 35.94
       },
       "last_real_prices": {
-        "VOO": 670.015
+        "VOO": 670.545
       },
       "last_regime": "NORMAL",
       "alerts": {},
-      "last_run": "2026-12-19T03:06:03+08:00",
+      "last_run": "2026-12-19T04:06:03+08:00",
       "status": "ok"
     },
     "real": {

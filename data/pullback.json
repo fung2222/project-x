@@ -1,9 +1,9 @@
 {
   "schema": "pullback_scan_v2",
   "status": "ok",
-  "started_at": "2026-12-17T22:00:02+08:00",
-  "generated_at": "2026-12-17T22:00:02+08:00",
-  "last_success_at": "2026-12-17T22:00:02+08:00",
+  "started_at": "2026-12-18T22:00:02+08:00",
+  "generated_at": "2026-12-18T22:00:02+08:00",
+  "last_success_at": "2026-12-18T22:00:02+08:00",
   "strategy": "large_cap_pullback_research",
   "research_only": true,
   "criteria": {
@@ -20,32 +20,59 @@
   },
   "hits": [
     {
+      "ticker": "AMZN",
+      "close": 259.42999267578125,
+      "return_3m_pct": 0.37917601952557334,
+      "from_52w_high_pct": -9.669226445307977,
+      "price_ma50_ratio": 1.01187191026812,
+      "ma50": 256.3861987304688,
+      "bar_date": "2026-12-17"
+    },
+    {
+      "ticker": "PEP",
+      "close": 136.47000122070312,
+      "return_3m_pct": 6.4382055607271615,
+      "from_52w_high_pct": -17.114474324273555,
+      "price_ma50_ratio": 1.0002602207122087,
+      "ma50": 136.43449813842773,
+      "bar_date": "2026-12-17"
+    },
+    {
       "ticker": "GE",
-      "close": 320.20001220703125,
-      "return_3m_pct": 2.0418555540200334,
-      "from_52w_high_pct": -17.527279155526777,
-      "price_ma50_ratio": 1.0011518913509048,
-      "ma50": 319.83160095214845,
-      "bar_date": "2026-12-16"
+      "close": 331.8500061035156,
+      "return_3m_pct": 4.183129421758136,
+      "from_52w_high_pct": -14.526633753167006,
+      "price_ma50_ratio": 1.0357488787000202,
+      "ma50": 320.396201171875,
+      "bar_date": "2026-12-17"
+    },
+    {
+      "ticker": "HON",
+      "close": 221.11000061035156,
+      "return_3m_pct": 7.421952896338047,
+      "from_52w_high_pct": -14.05783214762344,
+      "price_ma50_ratio": 1.0003800662278926,
+      "ma50": 221.02599609375,
+      "bar_date": "2026-12-17"
     },
     {
       "ticker": "RTX",
-      "close": 196.61000061035156,
-      "return_3m_pct": 1.7292667837464748,
-      "from_52w_high_pct": -12.833012625141393,
-      "price_ma50_ratio": 1.003799245376744,
-      "ma50": 195.8658581542969,
-      "bar_date": "2026-12-16"
+      "close": 196.58999633789062,
+      "return_3m_pct": 1.5409590736339185,
+      "from_52w_high_pct": -12.841881513598906,
+      "price_ma50_ratio": 1.0019567835640277,
+      "ma50": 196.20606353759766,
+      "bar_date": "2026-12-17"
     }
   ],
   "failures": [],
   "scanned": 45,
   "universe_size": 45,
-  "bar_date": "2026-12-16",
+  "bar_date": "2026-12-17",
   "bar_dates": [
-    "2026-12-16"
+    "2026-12-17"
   ],
-  "hit_count": 2,
+  "hit_count": 5,
   "failure_count": 0,
   "message": "完整掃描完成"
 }

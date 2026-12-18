@@ -2873,6 +2873,17 @@
   },
   {
    "date": "2026-12-18",
+   "kind": "daily",
+   "kind_zh": "每日分析",
+   "file": "reports/daily_report_2026-12-18.html",
+   "md": "reports/daily_report_2026-12-18.md",
+   "summary": "每日分析 · 真倉 1 隻（-1.66%）· 紙上 -7.04% · Top: AFRM",
+   "pnl": -7.04,
+   "source": "px",
+   "generated_at": "2026-12-18T22:53:16+08:00"
+  },
+  {
+   "date": "2026-12-18",
    "kind": "open",
    "kind_zh": "開市監控",
    "file": "reports/open_report_2026-12-18.html",
@@ -2883,5 +2894,5 @@
    "generated_at": "2026-12-18T22:35:05+08:00"
   }
  ],
- "updated": "2026-12-18T22:35:05+08:00"
+ "updated": "2026-12-18T22:53:16+08:00"
 }

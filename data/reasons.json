@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:35:04+08:00",
+ "generated_at": "2026-12-18T22:53:14+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -47,14 +47,14 @@
    "ticker": "VOO",
    "text": "窄幅上落｜新聞：SPY Vs. VOO: The $645 Fee Gap And Taxes",
    "kind": "flat",
-   "chg_pct": -0.07,
-   "mkt_chg_pct": -0.29,
+   "chg_pct": 0.4,
+   "mkt_chg_pct": 0.23,
    "sector_etf": null,
    "sector_chg_pct": null,
    "headline": "SPY Vs. VOO: The $645 Fee Gap And Taxes",
    "url": "https://finnhub.io/api/news?id=329c1234d27700b11b8fd45cd1b32a5062a030101de83e0c7f6048cab417b900",
    "news_source": "finnhub:Yahoo",
-   "at": "2026-12-18T22:35:04+08:00"
+   "at": "2026-12-18T22:53:13+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",
@@ -76,9 +76,9 @@
   },
   "AFRM": {
    "ticker": "AFRM",
-   "text": "近1個月比納指強 15%、近3個月比納指強 11%，趨勢橫行，企喺 50 日平均價之上，業績 02-04｜新聞：［審批］Is FDIC Bank Approval Altering The Investment Case For Affirm Stock (…",
+   "text": "近1個月比納指強 15%、近3個月比納指強 11%，趨勢橫行，企喺 50 日平均價之上，業績 02-04｜新聞：Affirm Is Up 11% in a Week. Is Its New Bank Really That Good?",
    "kind": "pick",
-   "at": "2026-12-18T06:00:28+08:00"
+   "at": "2026-12-18T22:53:14+08:00"
   }
  }
 }

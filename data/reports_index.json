@@ -2914,7 +2914,18 @@
    "pnl": null,
    "source": "px",
    "generated_at": "2026-12-18T22:35:05+08:00"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "weekly",
+   "kind_zh": "週報",
+   "file": "reports/weekly_report_2026-12-21.html",
+   "md": "reports/weekly_report_2026-12-21.md",
+   "summary": "每週回顧 2026-12-14 至 2026-12-21",
+   "pnl": null,
+   "source": "px",
+   "generated_at": "2026-12-21T09:44:04+08:00"
   }
  ],
- "updated": "2026-12-19T08:30:04+08:00"
+ "updated": "2026-12-21T09:44:04+08:00"
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:53:22+08:00",
+ "generated_at": "2026-12-22T06:00:21+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -45,16 +45,16 @@
   },
   "VOO": {
    "ticker": "VOO",
-   "text": "窄幅上落，冇特別新聞",
+   "text": "窄幅上落｜新聞：VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422…",
    "kind": "flat",
-   "chg_pct": 0.15,
-   "mkt_chg_pct": -0.29,
+   "chg_pct": 0.27,
+   "mkt_chg_pct": 0.01,
    "sector_etf": null,
    "sector_chg_pct": null,
-   "headline": null,
-   "url": null,
-   "news_source": null,
-   "at": "2026-12-21T22:53:19+08:00"
+   "headline": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
+   "url": "https://finnhub.io/api/news?id=4c9249c3737164f46752646a4744eb7dca7b4a1d9e281d312f239e63116e74cf",
+   "news_source": "finnhub:Yahoo",
+   "at": "2026-12-22T06:00:05+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",
@@ -76,15 +76,15 @@
   },
   "AFRM": {
    "ticker": "AFRM",
-   "text": "近1個月比納指強 15%、近3個月比納指強 4%，趨勢橫行，企喺 50 日平均價之上，業績 02-04",
+   "text": "近1個月比納指強 14%、近3個月比納指強 4%，趨勢橫行，企喺 50 日平均價之上，業績 02-04",
    "kind": "pick",
-   "at": "2026-12-21T22:53:22+08:00"
+   "at": "2026-12-22T06:00:21+08:00"
   },
   "RIVN": {
    "ticker": "RIVN",
-   "text": "近1個月比納指強 6%、近3個月比納指弱 9%，趨勢橫行，企喺 50 日平均價之上，業績 02-10｜新聞：Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
+   "text": "近1個月比納指強 23%、近3個月比納指弱 1%，趨勢橫行，啱啱帶量升穿 20 日高位，業績 02-10｜新聞：Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
    "kind": "pick",
-   "at": "2026-12-21T22:53:22+08:00"
+   "at": "2026-12-22T06:00:21+08:00"
   }
  }
 }

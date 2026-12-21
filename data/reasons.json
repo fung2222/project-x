@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:35:04+08:00",
+ "generated_at": "2026-12-21T22:53:22+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -47,14 +47,14 @@
    "ticker": "VOO",
    "text": "窄幅上落，冇特別新聞",
    "kind": "flat",
-   "chg_pct": 0.42,
-   "mkt_chg_pct": 0.31,
+   "chg_pct": 0.15,
+   "mkt_chg_pct": -0.29,
    "sector_etf": null,
    "sector_chg_pct": null,
    "headline": null,
    "url": null,
    "news_source": null,
-   "at": "2026-12-21T22:35:04+08:00"
+   "at": "2026-12-21T22:53:19+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",
@@ -70,21 +70,21 @@
   },
   "CELH": {
    "ticker": "CELH",
-   "text": "近1個月比納指強 11%、近3個月比納指強 34%，趨勢上升，企喺 50 日平均價之上｜新聞：［目標價］BTIG Initiates Coverage On Celsius Holdings with Buy Rating, Announce…",
+   "text": "近1個月比納指強 11%、近3個月比納指強 34%，趨勢上升，企喺 50 日平均價之上｜新聞：Smart Money Is Long Celsius",
    "kind": "pick",
-   "at": "2026-12-19T06:00:26+08:00"
+   "at": "2026-12-21T22:53:22+08:00"
   },
   "AFRM": {
    "ticker": "AFRM",
-   "text": "近1個月比納指強 15%、近3個月比納指強 4%，趨勢橫行，企喺 50 日平均價之上，業績 02-04｜新聞：Affirm Is Up 11% in a Week. Is Its New Bank Really That Good?",
+   "text": "近1個月比納指強 15%、近3個月比納指強 4%，趨勢橫行，企喺 50 日平均價之上，業績 02-04",
    "kind": "pick",
-   "at": "2026-12-19T06:00:26+08:00"
+   "at": "2026-12-21T22:53:22+08:00"
   },
   "RIVN": {
    "ticker": "RIVN",
-   "text": "近1個月比納指強 6%、近3個月比納指弱 9%，趨勢橫行，企喺 50 日平均價之上，業績 02-10｜新聞：Stellantis Plans to Idle North American Production Plants. Should Tes…",
+   "text": "近1個月比納指強 6%、近3個月比納指弱 9%，趨勢橫行，企喺 50 日平均價之上，業績 02-10｜新聞：Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
    "kind": "pick",
-   "at": "2026-12-19T06:00:26+08:00"
+   "at": "2026-12-21T22:53:22+08:00"
   }
  }
 }

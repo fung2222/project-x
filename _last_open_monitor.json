@@ -1,13 +1,13 @@
 {
-  "hkt": "2026-12-18T22:35:03.300996+08:00",
-  "session_date": "2026-12-18",
-  "vix": 20.21,
-  "regime": "CAUTION",
-  "title": "謹慎市場",
-  "emoji": "🟡",
-  "teach": "VIX 已入謹慎區：開市波動會放大，優先守住止損線，新倉等確認訊號先動手。",
+  "hkt": "2026-12-21T22:35:03.667240+08:00",
+  "session_date": "2026-12-21",
+  "vix": 17.29,
+  "regime": "NORMAL",
+  "title": "正常市場",
+  "emoji": "🟢",
+  "teach": "開市唔使急：先睇 VIX 同大盤方向，持倉只跟預設止損／止盈，唔好喺頭半小時用感覺加倉攤平。",
   "price_watch": [
-    "CELH 睇住 $30.00 止損、$49.90 止盈（而家 $34.92）"
+    "CELH 睇住 $30.00 止損、$49.90 止盈（而家 $35.72）"
   ],
   "alerts": [],
   "real_alerts": [],
@@ -16,24 +16,24 @@
       "ticker": "CELH",
       "shares": 4,
       "entry": 35.18,
-      "px": 34.925,
-      "prev_close": 34.58,
-      "chg_vs_prev": 1.0,
+      "px": 35.7159,
+      "prev_close": 35.8,
+      "chg_vs_prev": -0.23,
       "sl": 30.0,
       "tp": 49.9,
       "quote_ok": true,
       "source": "yfinance",
       "action": "HOLD",
-      "pnl_pct": -0.72,
-      "dist_sl_pct": 14.1,
+      "pnl_pct": 1.52,
+      "dist_sl_pct": 16.0,
       "risk_flag": "OK"
     }
   ],
   "executed": [],
-  "equity_usd": 1187.77,
+  "equity_usd": 1190.93,
   "cash_usd": 1048.07,
   "telegram_ok": true,
-  "telegram_result": "[1436]",
+  "telegram_result": "[1451]",
   "dry_run": false,
   "engine": "px v3-core"
 }

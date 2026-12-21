@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:00:26+08:00",
+ "generated_at": "2026-12-21T22:35:04+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -45,16 +45,16 @@
   },
   "VOO": {
    "ticker": "VOO",
-   "text": "跟大市升（納指 +1.6%）｜新聞：SPY Vs. VOO: The $645 Fee Gap And Taxes",
-   "kind": "market",
-   "chg_pct": 1.48,
-   "mkt_chg_pct": 1.57,
+   "text": "窄幅上落，冇特別新聞",
+   "kind": "flat",
+   "chg_pct": 0.42,
+   "mkt_chg_pct": 0.31,
    "sector_etf": null,
    "sector_chg_pct": null,
-   "headline": "SPY Vs. VOO: The $645 Fee Gap And Taxes",
-   "url": "https://finnhub.io/api/news?id=329c1234d27700b11b8fd45cd1b32a5062a030101de83e0c7f6048cab417b900",
-   "news_source": "finnhub:Yahoo",
-   "at": "2026-12-19T06:00:04+08:00"
+   "headline": null,
+   "url": null,
+   "news_source": null,
+   "at": "2026-12-21T22:35:04+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",

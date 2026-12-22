@@ -2969,7 +2969,18 @@
    "pnl": null,
    "source": "px",
    "generated_at": "2026-12-21T09:44:04+08:00"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "open",
+   "kind_zh": "開市監控",
+   "file": "reports/open_report_2026-12-22.html",
+   "md": "reports/open_report_2026-12-22.md",
+   "summary": "開市監控 · 正常市場（VIX 17.54）",
+   "pnl": null,
+   "source": "px",
+   "generated_at": "2026-12-22T22:35:04+08:00"
   }
  ],
- "updated": "2026-12-22T08:30:03+08:00"
+ "updated": "2026-12-22T22:35:04+08:00"
 }

@@ -2972,6 +2972,17 @@
   },
   {
    "date": "2026-12-22",
+   "kind": "close",
+   "kind_zh": "收市報告",
+   "file": "reports/close_report_2026-12-22.html",
+   "md": "reports/close_report_2026-12-22.md",
+   "summary": "收市 · 真倉 1 隻（-1.17%）· 紙上 -7.74% · VIX 17.35",
+   "pnl": -7.74,
+   "source": "px",
+   "generated_at": "2026-12-23T06:00:28+08:00"
+  },
+  {
+   "date": "2026-12-22",
    "kind": "daily",
    "kind_zh": "每日分析",
    "file": "reports/daily_report_2026-12-22.html",
@@ -2993,5 +3004,5 @@
    "generated_at": "2026-12-22T22:35:04+08:00"
   }
  ],
- "updated": "2026-12-22T22:53:16+08:00"
+ "updated": "2026-12-23T06:00:28+08:00"
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:35:03+08:00",
+ "generated_at": "2026-12-22T22:53:15+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -45,16 +45,16 @@
   },
   "VOO": {
    "ticker": "VOO",
-   "text": "跟大市跌（納指 -1.4%）｜新聞：Is VOO Still the Best S&P 500 ETF to Own in 2027? Here's My Honest Assessment.",
+   "text": "跟大市跌（納指 -1.6%）｜新聞：Is VOO Still the Best S&P 500 ETF to Own in 2027? Here's My Honest Assessment.",
    "kind": "market",
-   "chg_pct": -0.54,
-   "mkt_chg_pct": -1.4,
+   "chg_pct": -0.53,
+   "mkt_chg_pct": -1.55,
    "sector_etf": null,
    "sector_chg_pct": null,
    "headline": "Is VOO Still the Best S&P 500 ETF to Own in 2027? Here's My Honest Assessment.",
    "url": "https://finnhub.io/api/news?id=bfb10ac592392b17ce5903f14c7edf3978ecc6913b666d7c8c49648e6dc7c008",
    "news_source": "finnhub:Yahoo",
-   "at": "2026-12-22T22:35:03+08:00"
+   "at": "2026-12-22T22:53:14+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",
@@ -78,13 +78,13 @@
    "ticker": "AFRM",
    "text": "近1個月比納指強 14%、近3個月比納指強 4%，趨勢橫行，企喺 50 日平均價之上，業績 02-04",
    "kind": "pick",
-   "at": "2026-12-22T06:00:21+08:00"
+   "at": "2026-12-22T22:53:15+08:00"
   },
   "RIVN": {
    "ticker": "RIVN",
-   "text": "近1個月比納指強 23%、近3個月比納指弱 1%，趨勢橫行，啱啱帶量升穿 20 日高位，業績 02-10｜新聞：Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
+   "text": "近1個月比納指強 23%、近3個月比納指弱 1%，趨勢橫行，啱啱帶量升穿 20 日高位，業績 02-10｜新聞：Stock Market Today, Dec. 21: Rivian Jumps Amid Autonomy and Santa Cla…",
    "kind": "pick",
-   "at": "2026-12-22T06:00:21+08:00"
+   "at": "2026-12-22T22:53:15+08:00"
   }
  }
 }

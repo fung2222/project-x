@@ -2889,19 +2889,19 @@
       "entry": "T014"
     },
     "hourly": {
-      "runs": 5,
+      "runs": 6,
       "last_prices": {
-        "CELH": 34.86,
-        "RIVN": 13.2838
+        "CELH": 34.465,
+        "RIVN": 13.225
       },
       "last_real_prices": {
-        "VOO": 669.355
+        "VOO": 668.6699
       },
       "last_regime": "NORMAL",
       "alerts": {
         "REAL:VOO:QUOTE": 1
       },
-      "last_run": "2026-12-23T03:06:03+08:00",
+      "last_run": "2026-12-23T04:06:03+08:00",
       "status": "ok"
     }
   }

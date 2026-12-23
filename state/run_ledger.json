@@ -7785,7 +7785,7 @@
   "job": "pullback",
   "slot_hkt": "2026-12-23T22:00+08:00",
   "slot_local": "2026-12-23 09:00 ET",
-  "attempts": 1,
+  "attempts": 2,
   "history": [
    {
     "at": "2026-12-23T22:00:02+08:00",
@@ -7796,10 +7796,20 @@
     "at": "2026-12-23T22:00:08+08:00",
     "status": "failed",
     "via": "tick"
+   },
+   {
+    "at": "2026-12-23T22:20:02+08:00",
+    "status": "running",
+    "via": "watchdog"
+   },
+   {
+    "at": "2026-12-23T22:20:07+08:00",
+    "status": "failed",
+    "via": "watchdog"
    }
   ],
   "status": "failed",
-  "last_at": "2026-12-23T22:00:08+08:00",
+  "last_at": "2026-12-23T22:20:07+08:00",
   "detail": "45 ticker data failures"
  },
  "weekly|2026-11-09T09:44+08:00": {

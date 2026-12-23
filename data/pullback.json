@@ -1,8 +1,8 @@
 {
   "schema": "pullback_scan_v2",
   "status": "failed",
-  "started_at": "2026-12-23T22:00:02+08:00",
-  "generated_at": "2026-12-23T22:00:02+08:00",
+  "started_at": "2026-12-23T22:20:02+08:00",
+  "generated_at": "2026-12-23T22:20:02+08:00",
   "last_success_at": "2026-12-22T22:00:03+08:00",
   "strategy": "large_cap_pullback_research",
   "research_only": true,

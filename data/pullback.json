@@ -1,8 +1,8 @@
 {
   "schema": "pullback_scan_v2",
-  "status": "ok",
-  "started_at": "2026-12-22T22:00:03+08:00",
-  "generated_at": "2026-12-22T22:00:03+08:00",
+  "status": "failed",
+  "started_at": "2026-12-23T22:00:02+08:00",
+  "generated_at": "2026-12-23T22:00:02+08:00",
   "last_success_at": "2026-12-22T22:00:03+08:00",
   "strategy": "large_cap_pullback_research",
   "research_only": true,
@@ -18,43 +18,194 @@
     ],
     "ma50_slope_lookback": 10
   },
-  "hits": [
+  "hits": [],
+  "failures": [
+    {
+      "ticker": "AAPL",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "MSFT",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "NVDA",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "GOOGL",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "AMZN",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "META",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "AVGO",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "AMD",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "CRM",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "ORCL",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "NOW",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "ADBE",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "INTU",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "QCOM",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "NFLX",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "TSLA",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "COST",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "WMT",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "MCD",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "PEP",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "KO",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "NKE",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "SBUX",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "HD",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "PG",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "LLY",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "UNH",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "JNJ",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "ABBV",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "MRK",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "PFE",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "AMGN",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "V",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "MA",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "JPM",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "GS",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "BAC",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "MS",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "GE",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "CAT",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
     {
       "ticker": "HON",
-      "close": 229.60000610351562,
-      "return_3m_pct": 8.350911686077378,
-      "from_52w_high_pct": -10.75787213234074,
-      "price_ma50_ratio": 1.0346660453370862,
-      "ma50": 221.90735565185548,
-      "bar_date": "2026-12-21"
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
     },
     {
       "ticker": "RTX",
-      "close": 205.41000366210938,
-      "return_3m_pct": 7.28347335220938,
-      "from_52w_high_pct": -8.931533796343183,
-      "price_ma50_ratio": 1.042847005426642,
-      "ma50": 196.97041137695314,
-      "bar_date": "2026-12-21"
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "BA",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
+    },
+    {
+      "ticker": "DE",
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
     },
     {
       "ticker": "LMT",
-      "close": 609.8099975585938,
-      "return_3m_pct": 16.91438643019314,
-      "from_52w_high_pct": -10.222375148425645,
-      "price_ma50_ratio": 1.0331044971677963,
-      "ma50": 590.2694250488281,
-      "bar_date": "2026-12-21"
+      "error": "ValueError: stale bar 2026-12-21; expected 2026-12-22"
     }
   ],
-  "failures": [],
-  "scanned": 45,
+  "scanned": 0,
   "universe_size": 45,
-  "bar_date": "2026-12-21",
-  "bar_dates": [
-    "2026-12-21"
-  ],
-  "hit_count": 3,
-  "failure_count": 0,
-  "message": "完整掃描完成"
+  "bar_date": "2026-12-22",
+  "bar_dates": [],
+  "hit_count": 0,
+  "failure_count": 45,
+  "message": "數據不完整；今次結果不視為完整名單，watchdog 會重試"
 }

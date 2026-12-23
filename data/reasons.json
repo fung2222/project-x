@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:53:14+08:00",
+ "generated_at": "2026-12-24T06:00:22+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -47,14 +47,14 @@
    "ticker": "VOO",
    "text": "窄幅上落｜新聞：Vanguard's overlooked ETF races ahead of VOO but hides a risk",
    "kind": "flat",
-   "chg_pct": -0.1,
-   "mkt_chg_pct": -0.87,
+   "chg_pct": 0.43,
+   "mkt_chg_pct": -0.11,
    "sector_etf": null,
    "sector_chg_pct": null,
    "headline": "Vanguard's overlooked ETF races ahead of VOO but hides a risk",
    "url": "https://finnhub.io/api/news?id=2cbee3c3f2fa4fd0a8220d310688775269679d37b37bde6fd1d5e0bb09b97d70",
    "news_source": "finnhub:Yahoo",
-   "at": "2026-12-23T22:53:12+08:00"
+   "at": "2026-12-24T06:00:05+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",
@@ -76,9 +76,9 @@
   },
   "AFRM": {
    "ticker": "AFRM",
-   "text": "近1個月比納指強 14%、近3個月比納指強 4%，趨勢橫行，企喺 50 日平均價之上，業績 02-03｜新聞：Why Affirm Holdings (AFRM) Dipped More Than Broader Market Today",
+   "text": "近1個月比納指強 14%、近3個月比納指強 11%，趨勢橫行，企喺 50 日平均價之上，業績 02-03｜新聞：Why Affirm Holdings (AFRM) Dipped More Than Broader Market Today",
    "kind": "pick",
-   "at": "2026-12-23T22:53:14+08:00"
+   "at": "2026-12-24T06:00:22+08:00"
   },
   "RIVN": {
    "ticker": "RIVN",

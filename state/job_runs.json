@@ -2971,19 +2971,19 @@
       "entry": null
     },
     "hourly": {
-      "runs": 3,
+      "runs": 4,
       "last_prices": {
-        "CELH": 35.31,
-        "RIVN": 13.13
+        "CELH": 35.29,
+        "RIVN": 13.235
       },
       "last_real_prices": {
-        "VOO": 671.385
+        "VOO": 672.6
       },
       "last_regime": "NORMAL",
       "alerts": {
         "REAL:VOO:QUOTE": 1
       },
-      "last_run": "2026-12-24T01:06:03+08:00",
+      "last_run": "2026-12-24T02:06:03+08:00",
       "status": "ok"
     }
   }

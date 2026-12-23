@@ -7,21 +7,21 @@
   "start_capital_hkd": 20000,
   "start_capital_usd": 2560.0,
   "real_start_date": "2026-10-26",
-  "last_synced": "2026-12-02T00:57+08:00",
+  "last_synced": "2026-12-23T23:29+08:00",
   "positions": [
     {
       "id": "R001",
       "ticker": "VOO",
-      "shares": 2,
-      "entry_price": 682.87,
+      "shares": 3,
+      "entry_price": 679.1067,
       "entry_date": "2026-10-26",
       "stop_loss_price": 526.0,
       "take_profit_price": 1402.0,
-      "entry_fee_usd": 3.98,
-      "cost_usd": 1365.74,
+      "entry_fee_usd": 5.97,
+      "cost_usd": 2037.32,
       "note": "",
       "playbook": "core",
-      "recorded_at": "2026-12-02T00:57:38+08:00",
+      "recorded_at": "2026-12-23T23:29:18+08:00",
       "last_price": 671.32,
       "last_price_at": "2026-12-23T23:06+08:00",
       "adds": [
@@ -29,6 +29,12 @@
           "date": "2026-11-27",
           "shares": 1,
           "price": 664.54,
+          "fee_usd": 1.99
+        },
+        {
+          "date": "2026-12-23",
+          "shares": 1,
+          "price": 671.58,
           "fee_usd": 1.99
         }
       ]

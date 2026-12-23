@@ -1,39 +1,59 @@
 {
-  "hkt": "2026-12-22T22:35:03.482965+08:00",
-  "session_date": "2026-12-22",
-  "vix": 17.54,
+  "hkt": "2026-12-23T22:35:03.824932+08:00",
+  "session_date": "2026-12-23",
+  "vix": 17.33,
   "regime": "NORMAL",
   "title": "正常市場",
   "emoji": "🟢",
-  "teach": "開市唔使急：先睇 VIX 同大盤方向，持倉只跟預設止損／止盈，唔好喺頭半小時用感覺加倉攤平。",
+  "teach": "開市急跌先分清缺口定趨勢：未穿止損就忍住唔抄底，等頭半小時波動收斂再決定。",
   "price_watch": [
-    "CELH 睇住 $30.00 止損、$49.90 止盈（而家 $33.73）"
+    "CELH 睇住 $30.00 止損、$49.90 止盈（而家 $35.10）",
+    "RIVN 睇住 $11.70 止損、$20.20 止盈（而家 $13.24）"
   ],
-  "alerts": [],
+  "alerts": [
+    "OPEN_MOVE CELH 急升 +3.1% vs 昨收",
+    "OPEN_MOVE RIVN 急跌 -4.5% vs 昨收"
+  ],
   "real_alerts": [],
   "positions": [
     {
       "ticker": "CELH",
       "shares": 4,
       "entry": 35.18,
-      "px": 33.73,
+      "px": 35.105,
       "prev_close": 34.06,
-      "chg_vs_prev": -0.97,
+      "chg_vs_prev": 3.07,
       "sl": 30.0,
       "tp": 49.9,
       "quote_ok": true,
       "source": "yfinance",
       "action": "HOLD",
-      "pnl_pct": -4.12,
-      "dist_sl_pct": 11.06,
+      "pnl_pct": -0.21,
+      "dist_sl_pct": 14.54,
+      "risk_flag": "OK"
+    },
+    {
+      "ticker": "RIVN",
+      "shares": 12,
+      "entry": 13.6214,
+      "px": 13.2397,
+      "prev_close": 13.86,
+      "chg_vs_prev": -4.48,
+      "sl": 11.7,
+      "tp": 20.2,
+      "quote_ok": true,
+      "source": "yfinance",
+      "action": "HOLD",
+      "pnl_pct": -2.8,
+      "dist_sl_pct": 11.63,
       "risk_flag": "OK"
     }
   ],
   "executed": [],
-  "equity_usd": 1182.99,
-  "cash_usd": 1048.07,
+  "equity_usd": 1181.88,
+  "cash_usd": 882.58,
   "telegram_ok": true,
-  "telegram_result": "[1503]",
+  "telegram_result": "[1520]",
   "dry_run": false,
   "engine": "px v3-core"
 }

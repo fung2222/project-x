@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:00:22+08:00",
+ "generated_at": "2026-12-24T22:35:04+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -45,16 +45,16 @@
   },
   "VOO": {
    "ticker": "VOO",
-   "text": "窄幅上落｜新聞：Vanguard's overlooked ETF races ahead of VOO but hides a risk",
+   "text": "窄幅上落，冇特別新聞",
    "kind": "flat",
-   "chg_pct": 0.43,
-   "mkt_chg_pct": -0.11,
+   "chg_pct": 0.4,
+   "mkt_chg_pct": 0.51,
    "sector_etf": null,
    "sector_chg_pct": null,
-   "headline": "Vanguard's overlooked ETF races ahead of VOO but hides a risk",
-   "url": "https://finnhub.io/api/news?id=2cbee3c3f2fa4fd0a8220d310688775269679d37b37bde6fd1d5e0bb09b97d70",
-   "news_source": "finnhub:Yahoo",
-   "at": "2026-12-24T06:00:05+08:00"
+   "headline": null,
+   "url": null,
+   "news_source": null,
+   "at": "2026-12-24T22:35:04+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",

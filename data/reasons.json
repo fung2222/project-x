@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:35:04+08:00",
+ "generated_at": "2026-12-24T22:53:13+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -47,14 +47,14 @@
    "ticker": "VOO",
    "text": "窄幅上落，冇特別新聞",
    "kind": "flat",
-   "chg_pct": 0.4,
-   "mkt_chg_pct": 0.51,
+   "chg_pct": 0.56,
+   "mkt_chg_pct": 0.74,
    "sector_etf": null,
    "sector_chg_pct": null,
    "headline": null,
    "url": null,
    "news_source": null,
-   "at": "2026-12-24T22:35:04+08:00"
+   "at": "2026-12-24T22:53:12+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",
@@ -76,15 +76,15 @@
   },
   "AFRM": {
    "ticker": "AFRM",
-   "text": "近1個月比納指強 14%、近3個月比納指強 11%，趨勢橫行，企喺 50 日平均價之上，業績 02-03｜新聞：Why Affirm Holdings (AFRM) Dipped More Than Broader Market Today",
+   "text": "近1個月比納指強 10%、近3個月比納指強 8%，趨勢橫行，企喺 50 日平均價之上，業績 02-03｜新聞：Affirm Just Gained 23% in a Month. Its CEO Says “We Are Not Seeing We…",
    "kind": "pick",
-   "at": "2026-12-24T06:00:22+08:00"
+   "at": "2026-12-24T22:53:13+08:00"
   },
   "RIVN": {
    "ticker": "RIVN",
-   "text": "近1個月比納指強 23%、近3個月比納指弱 1%，趨勢橫行，啱啱帶量升穿 20 日高位，業績 02-10｜新聞：What Next For Rivian Stock After The Drop?",
+   "text": "近1個月比納指強 9%、近3個月比納指弱 4%，趨勢橫行，企喺 50 日平均價之上，業績 02-10｜新聞：［業績指引］Rivian Needs About 25,200 Deliveries This Quarter to Hit Guidance. Sh…",
    "kind": "pick",
-   "at": "2026-12-23T22:53:14+08:00"
+   "at": "2026-12-24T22:53:13+08:00"
   }
  }
 }

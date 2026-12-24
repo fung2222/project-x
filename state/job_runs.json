@@ -1,107 +1,4 @@
 {
-  "2026-11-09": {
-    "weekly": {
-      "sent": {
-        "main": {
-          "at": "2026-11-09T09:44:04+08:00",
-          "ids": [
-            674
-          ]
-        }
-      },
-      "runs": 1,
-      "status": "ok",
-      "finished": "2026-11-09T09:44:04+08:00"
-    },
-    "real": {
-      "alerts": {
-        "REAL:VOO:QUOTE": 1
-      },
-      "updated": "2026-11-10T05:06:04+08:00",
-      "last_by": "hourly"
-    },
-    "open": {
-      "sent": {
-        "main": {
-          "at": "2026-11-09T22:35:04+08:00",
-          "ids": [
-            821
-          ]
-        }
-      },
-      "runs": 1,
-      "status": "ok",
-      "finished": "2026-11-09T22:35:04+08:00",
-      "executed": []
-    },
-    "daily": {
-      "sent": {
-        "report": {
-          "at": "2026-11-09T22:53:22+08:00",
-          "ids": [
-            822
-          ]
-        }
-      },
-      "runs": 1,
-      "status": "ok",
-      "finished": "2026-11-09T22:53:22+08:00",
-      "telegram": {
-        "report": "ok"
-      },
-      "entry": null
-    },
-    "hourly": {
-      "runs": 7,
-      "last_prices": {
-        "RXRX": 3.805,
-        "AI": 12.005
-      },
-      "last_real_prices": {
-        "VOO": 691.86
-      },
-      "last_regime": "NORMAL",
-      "alerts": {
-        "REAL:VOO:QUOTE": 1
-      },
-      "last_run": "2026-11-10T05:06:04+08:00",
-      "status": "ok",
-      "sent": {
-        "slot@16:06": {
-          "at": "2026-11-10T05:06:04+08:00",
-          "ids": [
-            832
-          ]
-        }
-      }
-    },
-    "close": {
-      "sent": {
-        "report": {
-          "at": "2026-11-10T06:00:21+08:00",
-          "ids": [
-            833
-          ]
-        },
-        "chart": {
-          "at": "2026-11-10T06:00:23+08:00",
-          "ids": [
-            834
-          ]
-        }
-      }
-    },
-    "morning": {
-      "sent": {
-        "main": {
-          "at": "2026-11-10T08:30:04+08:00",
-          "ids": [
-            885
-          ]
-        }
-      }
-    }
-  },
   "2026-11-10": {
     "real": {
       "alerts": {
@@ -3063,19 +2960,19 @@
       "entry": null
     },
     "hourly": {
-      "runs": 1,
+      "runs": 2,
       "last_prices": {
-        "CELH": 35.225,
-        "RIVN": 13.175
+        "CELH": 34.555,
+        "RIVN": 13.12
       },
       "last_real_prices": {
-        "VOO": 679.78
+        "VOO": 679.97
       },
       "last_regime": "NORMAL",
       "alerts": {
         "REAL:VOO:QUOTE": 1
       },
-      "last_run": "2026-12-24T23:06:03+08:00",
+      "last_run": "2026-12-25T00:06:03+08:00",
       "status": "ok"
     }
   }

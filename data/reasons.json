@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:53:18+08:00",
+ "generated_at": "2026-12-29T06:00:24+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -45,16 +45,16 @@
   },
   "VOO": {
    "ticker": "VOO",
-   "text": "冇特別新聞，似係跟大市跌（納指 -1.0%）",
-   "kind": "market",
-   "chg_pct": -0.64,
-   "mkt_chg_pct": -1.01,
+   "text": "窄幅上落｜新聞：Thinking of Buying VOO in 2027? Here Are 5 Questions to Ask First.",
+   "kind": "flat",
+   "chg_pct": -0.21,
+   "mkt_chg_pct": -0.32,
    "sector_etf": null,
    "sector_chg_pct": null,
-   "headline": null,
-   "url": null,
-   "news_source": null,
-   "at": "2026-12-28T22:53:17+08:00"
+   "headline": "Thinking of Buying VOO in 2027? Here Are 5 Questions to Ask First.",
+   "url": "https://finnhub.io/api/news?id=77b0a6310bdd12cef330555996bb3d958a12848ac8df67f5ae475e5041267293",
+   "news_source": "finnhub:Yahoo",
+   "at": "2026-12-29T06:00:05+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",
@@ -76,15 +76,15 @@
   },
   "AFRM": {
    "ticker": "AFRM",
-   "text": "近1個月比納指強 6%、近3個月比納指強 7%，趨勢橫行，企喺 50 日平均價之上，業績 02-03",
+   "text": "近1個月比納指強 6%、近3個月比納指強 6%，趨勢橫行，企喺 50 日平均價之上，業績 02-03",
    "kind": "pick",
-   "at": "2026-12-28T22:53:18+08:00"
+   "at": "2026-12-29T06:00:24+08:00"
   },
   "RIVN": {
    "ticker": "RIVN",
-   "text": "近1個月比納指強 5%、近3個月比納指弱 4%，趨勢橫行，企喺 50 日平均價之上，業績 02-10",
+   "text": "近1個月比納指強 0%、近3個月比納指弱 5%，趨勢橫行，企喺 50 日平均價之上，業績 02-10",
    "kind": "pick",
-   "at": "2026-12-28T22:53:18+08:00"
+   "at": "2026-12-29T06:00:24+08:00"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:35:09+08:00",
+ "generated_at": "2026-12-28T22:53:18+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -45,16 +45,16 @@
   },
   "VOO": {
    "ticker": "VOO",
-   "text": "窄幅上落，冇特別新聞",
-   "kind": "flat",
-   "chg_pct": -0.52,
-   "mkt_chg_pct": -0.8,
+   "text": "冇特別新聞，似係跟大市跌（納指 -1.0%）",
+   "kind": "market",
+   "chg_pct": -0.64,
+   "mkt_chg_pct": -1.01,
    "sector_etf": null,
    "sector_chg_pct": null,
    "headline": null,
    "url": null,
    "news_source": null,
-   "at": "2026-12-28T22:35:09+08:00"
+   "at": "2026-12-28T22:53:17+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",
@@ -78,13 +78,13 @@
    "ticker": "AFRM",
    "text": "近1個月比納指強 6%、近3個月比納指強 7%，趨勢橫行，企喺 50 日平均價之上，業績 02-03",
    "kind": "pick",
-   "at": "2026-12-25T06:00:22+08:00"
+   "at": "2026-12-28T22:53:18+08:00"
   },
   "RIVN": {
    "ticker": "RIVN",
-   "text": "近1個月比納指強 5%、近3個月比納指弱 4%，趨勢橫行，企喺 50 日平均價之上，業績 02-10｜新聞：［業績指引］Rivian Needs About 25,200 Deliveries This Quarter to Hit Guidance. Sh…",
+   "text": "近1個月比納指強 5%、近3個月比納指弱 4%，趨勢橫行，企喺 50 日平均價之上，業績 02-10",
    "kind": "pick",
-   "at": "2026-12-25T06:00:22+08:00"
+   "at": "2026-12-28T22:53:18+08:00"
   }
  }
 }

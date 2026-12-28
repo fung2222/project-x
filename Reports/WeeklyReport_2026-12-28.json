@@ -1,0 +1,90 @@
+{
+  "type": "weekly_report",
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-28",
+  "generated": "2026-12-28T09:44:02.912403+08:00",
+  "market": {
+    "vix": 14.82,
+    "regime": "正常市場",
+    "spy_price": 740.23,
+    "qqq_price": 680.84
+  },
+  "real": {
+    "summary": {
+      "n_open": 1,
+      "equity_usd": 2558.75,
+      "cash_usd": 516.71,
+      "unrealized_usd": -1.25,
+      "realized_usd": 0.0,
+      "return_pct": -0.05,
+      "n_closed": 0,
+      "n_wins": 0,
+      "win_rate_pct": null,
+      "real_start_date": "2026-10-26"
+    },
+    "three_way": {
+      "since": "2026-10-26",
+      "real_pct": -0.05,
+      "real_usd": -1.25,
+      "paper_pct": -7.64,
+      "paper_base_date": "2026-10-23",
+      "qqq_pct": -3.34,
+      "spy_pct": -2.6,
+      "n_closed": 0,
+      "n_wins": 0,
+      "win_rate_pct": null
+    }
+  },
+  "account": {
+    "equity_usd": 1177.9,
+    "cash_usd": 882.58,
+    "cash_pct": 74.93,
+    "realized_pnl_usd": -89.21,
+    "unrealized_pnl_usd": -8.86,
+    "total_pnl_usd": -102.1,
+    "total_return_pct": -7.98
+  },
+  "spy_return_since_rebase_pct": -3.15,
+  "trades": [
+    {
+      "id": "T014",
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T22:53:03+08:00",
+      "ticker": "RIVN",
+      "action": "BUY",
+      "shares": 12,
+      "entry_price": 13.6214,
+      "cost_usd": 163.46,
+      "fee_usd": 2.03,
+      "reason": "SCAN_ENTRY: RIVN 分數 76，放量突破20日高，R:R 2.9，SL 11.70 / TP 20.20",
+      "setup": "SCAN",
+      "confidence": 76.5,
+      "theme": "EV",
+      "stop_loss_price": 11.7,
+      "take_profit_price": 20.2,
+      "status": "open",
+      "pnl_usd": null,
+      "pnl_pct": null
+    }
+  ],
+  "week_summary": {
+    "days_analyzed": 4,
+    "buy_signals": 0,
+    "hold_signals": 33,
+    "sell_signals": 3
+  },
+  "signal_hit_rate_sample": {
+    "total_signals": 38,
+    "hits": 16,
+    "partials": 13,
+    "misses": 9,
+    "neutrals": 9,
+    "hit_rate_pct": 42.1,
+    "partial_rate_pct": 34.2,
+    "note": "從 2026-07-07 開始實時收集",
+    "miss_rate_pct": 23.7,
+    "label": "信號命中率樣本（唔係實際交易筆數）"
+  },
+  "telegram_ok": true,
+  "engine": "px v3-core"
+}

@@ -2775,6 +2775,20 @@
         "report": "ok"
       },
       "entry": null
+    },
+    "hourly": {
+      "runs": 1,
+      "last_prices": {
+        "CELH": 33.445,
+        "RIVN": 12.51
+      },
+      "last_real_prices": {
+        "VOO": 676.6485
+      },
+      "last_regime": "NORMAL",
+      "alerts": {},
+      "last_run": "2026-12-28T23:06:03+08:00",
+      "status": "ok"
     }
   }
 }

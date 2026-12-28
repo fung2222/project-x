@@ -2672,17 +2672,17 @@
       "entry": null
     },
     "hourly": {
-      "runs": 6,
+      "runs": 7,
       "last_prices": {
-        "CELH": 33.06,
-        "RIVN": 12.68
+        "CELH": 33.05,
+        "RIVN": 12.71
       },
       "last_real_prices": {
-        "VOO": 679.0541
+        "VOO": 679.23
       },
       "last_regime": "NORMAL",
       "alerts": {},
-      "last_run": "2026-12-29T04:06:03+08:00",
+      "last_run": "2026-12-29T05:06:03+08:00",
       "status": "ok"
     }
   }

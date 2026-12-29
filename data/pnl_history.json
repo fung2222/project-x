@@ -2416,5 +2416,42 @@
    "n_closed": 0,
    "real_start_date": "2026-10-26"
   }
+ },
+ {
+  "date": "2026-12-29",
+  "equity_usd": 1169.18,
+  "cash_usd": 882.58,
+  "total_pnl_usd": -110.82,
+  "total_return_pct": -8.66,
+  "realized_pnl_usd": -89.21,
+  "unrealized_pnl_usd": -17.58,
+  "fx_usdhkd": 7.8,
+  "equity_hkd": 9119.6,
+  "spy_close": 736.27,
+  "qqq_close": 674.72,
+  "positions": [
+   {
+    "ticker": "CELH",
+    "shares": 4,
+    "price": 33.25,
+    "pnl_pct": -5.49
+   },
+   {
+    "ticker": "RIVN",
+    "shares": 12,
+    "price": 12.8,
+    "pnl_pct": -6.03
+   }
+  ],
+  "real": {
+   "equity_usd": 2547.32,
+   "cash_usd": 516.71,
+   "unrealized_usd": -12.68,
+   "realized_usd": 0.0,
+   "return_pct": -0.5,
+   "n_open": 1,
+   "n_closed": 0,
+   "real_start_date": "2026-10-26"
+  }
  }
 ]

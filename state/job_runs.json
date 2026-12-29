@@ -2722,6 +2722,27 @@
           ]
         }
       }
+    },
+    "real": {
+      "alerts": {
+        "REAL:VOO:QUOTE": 1
+      },
+      "updated": "2026-12-29T22:30:16+08:00",
+      "last_by": "realwatch"
+    },
+    "open": {
+      "sent": {
+        "main": {
+          "at": "2026-12-29T22:35:05+08:00",
+          "ids": [
+            1584
+          ]
+        }
+      },
+      "runs": 1,
+      "status": "ok",
+      "finished": "2026-12-29T22:35:05+08:00",
+      "executed": []
     }
   }
 }

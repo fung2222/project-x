@@ -21,7 +21,6 @@
 | `docs/REQUIREMENTS.md` | Roy 同意咗嘅要求（冇 Roy 批准唔准改） |
 | `docs/AUDIT.md` | 兩個系統嘅全面審計、修正、回測結果 |
 | `docs/UPDATE_2026-11-09.md` | 可靠性、全站視覺整理及驗證紀錄 |
-| `docs/SITE_UX_AUDIT_2026-11-09.md` | 原始全站專業評估 |
 | `docs/COMPARISON.md`、`docs/V3_CORE_CHANGES.md`、`docs/archive/` | 歷史紀錄 |
 
 舊 Grok Bot 根目錄文件、重複投資計劃、本機 Excel 生成器及已被 `run.py`／`px/` 取代嘅獨立啟動工具已喺 v3.2 移除；歷史仍可喺 Git 紀錄追查。

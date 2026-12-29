@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-29T06:00:20+08:00",
+ "generated_at": "2026-12-29T22:53:13+08:00",
  "bar_date": "2026-12-28",
- "equity_usd": 1167.3,
- "fx_usdhkd": 7.8,
- "max_position_usd": 291.82,
- "risk_per_trade_usd": 23.35,
+ "equity_usd": 1169.36,
+ "fx_usdhkd": 7.8371,
+ "max_position_usd": 292.34,
+ "risk_per_trade_usd": 23.39,
  "universe_size": 54,
  "scanned": 54,
  "passed": 2,
@@ -43,10 +43,10 @@
    "atr_pct": 4.3,
    "shares": 2,
    "cost_usd": 136.72,
-   "cost_hkd": 1066.0,
+   "cost_hkd": 1071.0,
    "risk_usd": 17.64,
    "fee_drag_pct": 2.93,
-   "earnings_days": 25,
+   "earnings_days": 24,
    "why": [
     "相對 QQQ：20日 +6.2pp / 60日 +5.6pp",
     "結構：價 > MA20，MA20 < MA50，MA50 向下",
@@ -56,10 +56,18 @@
    "earnings_known": true,
    "bar_date": "2026-12-28",
    "theme": "FINTECH",
-   "live_price": 68.36,
-   "live_change_pct": -0.67,
+   "live_price": 68.5,
+   "live_change_pct": 0.2,
    "trend_word": "橫行",
-   "reason_plain": "近1個月比納指強 6%、近3個月比納指強 6%，趨勢橫行，企喺 50 日平均價之上，業績 02-03"
+   "reason_plain": "近1個月比納指強 6%、近3個月比納指強 6%，趨勢橫行，企喺 50 日平均價之上，業績 02-03",
+   "fundamental": {
+    "revenue_usd": 4589961216.0,
+    "revenue_growth": 0.352,
+    "net_income_usd": 2013265024.0,
+    "gross_margin": 0.48951998,
+    "market_cap_usd": 22958024704.0,
+    "ps_ratio": 5.001790565020757
+   }
   },
   {
    "ticker": "RIVN",
@@ -80,7 +88,7 @@
    "rsi": 53.1,
    "ex_qqq_20d_pp": 0.1,
    "ex_qqq_60d_pp": -5.35,
-   "dollar_vol20_musd": 397.4,
+   "dollar_vol20_musd": 397.5,
    "entry_zone": [
     12.38,
     12.71
@@ -95,10 +103,10 @@
    "atr_pct": 5.26,
    "shares": 11,
    "cost_usd": 139.81,
-   "cost_hkd": 1091.0,
+   "cost_hkd": 1096.0,
    "risk_usd": 22.08,
    "fee_drag_pct": 2.9,
-   "earnings_days": 30,
+   "earnings_days": 29,
    "why": [
     "相對 QQQ：20日 +0.1pp / 60日 -5.4pp",
     "結構：價 > MA20，MA20 < MA50，MA50 向下",
@@ -108,10 +116,18 @@
    "earnings_known": true,
    "bar_date": "2026-12-28",
    "theme": "EV",
-   "live_price": 12.71,
-   "live_change_pct": -3.35,
+   "live_price": 12.86,
+   "live_change_pct": 1.14,
    "trend_word": "橫行",
-   "reason_plain": "近1個月比納指強 0%、近3個月比納指弱 5%，趨勢橫行，企喺 50 日平均價之上，業績 02-10"
+   "reason_plain": "近1個月比納指強 0%、近3個月比納指弱 5%，趨勢橫行，企喺 50 日平均價之上，業績 02-10｜新聞：Lucid Is About to Learn a Lesson Rivian Already Knows",
+   "fundamental": {
+    "revenue_usd": 6480000000.0,
+    "revenue_growth": 0.383,
+    "net_income_usd": -2972999936.0,
+    "gross_margin": 0.09167,
+    "market_cap_usd": 18432053248.0,
+    "ps_ratio": 2.844452661728395
+   }
   }
  ],
  "near_misses": [
@@ -151,10 +167,10 @@
    "atr_pct": 5.46,
    "shares": 2,
    "cost_usd": 107.58,
-   "cost_hkd": 839.0,
+   "cost_hkd": 843.0,
    "risk_usd": 17.61,
    "fee_drag_pct": 3.73,
-   "earnings_days": 29,
+   "earnings_days": 28,
    "why": [
     "相對 QQQ：20日 +2.7pp / 60日 +31.9pp",
     "結構：價 > MA20，MA20 > MA50，MA50 向上",
@@ -201,10 +217,10 @@
    "atr_pct": 5.14,
    "shares": 26,
    "cost_usd": 147.16,
-   "cost_hkd": 1148.0,
+   "cost_hkd": 1153.0,
    "risk_usd": 22.71,
    "fee_drag_pct": 2.82,
-   "earnings_days": 24,
+   "earnings_days": 23,
    "why": [
     "相對 QQQ：20日 +4.8pp / 60日 +8.7pp",
     "結構：價 > MA20，MA20 > MA50，MA50 向下",
@@ -236,7 +252,7 @@
    "rsi": 67.2,
    "ex_qqq_20d_pp": 15.87,
    "ex_qqq_60d_pp": 17.37,
-   "dollar_vol20_musd": 3570.3,
+   "dollar_vol20_musd": 3583.2,
    "entry_zone": [
     202.95,
     206.82
@@ -251,10 +267,10 @@
    "atr_pct": 3.74,
    "shares": 1,
    "cost_usd": 206.82,
-   "cost_hkd": 1613.0,
+   "cost_hkd": 1621.0,
    "risk_usd": 23.21,
    "fee_drag_pct": 1.93,
-   "earnings_days": 23,
+   "earnings_days": 22,
    "why": [
     "相對 QQQ：20日 +15.9pp / 60日 +17.4pp",
     "結構：價 > MA20，MA20 > MA50，MA50 向下",
@@ -286,7 +302,7 @@
    "rsi": 61.6,
    "ex_qqq_20d_pp": 13.29,
    "ex_qqq_60d_pp": -0.14,
-   "dollar_vol20_musd": 492.6,
+   "dollar_vol20_musd": 493.0,
    "entry_zone": [
     40.48,
     42.09
@@ -301,10 +317,10 @@
    "atr_pct": 7.67,
    "shares": 2,
    "cost_usd": 84.18,
-   "cost_hkd": 657.0,
+   "cost_hkd": 660.0,
    "risk_usd": 16.84,
    "fee_drag_pct": 4.76,
-   "earnings_days": 39,
+   "earnings_days": 38,
    "why": [
     "相對 QQQ：20日 +13.3pp / 60日 -0.1pp",
     "結構：價 > MA20，MA20 > MA50，MA50 向下",
@@ -351,10 +367,10 @@
    "atr_pct": 7.51,
    "shares": 16,
    "cost_usd": 114.24,
-   "cost_hkd": 891.0,
+   "cost_hkd": 895.0,
    "risk_usd": 22.85,
    "fee_drag_pct": 3.58,
-   "earnings_days": 39,
+   "earnings_days": 38,
    "why": [
     "相對 QQQ：20日 +20.8pp / 60日 -24.8pp",
     "結構：價 > MA20，MA20 < MA50，MA50 向下",
@@ -417,7 +433,7 @@
    "earnings_date": "2027-02-09",
    "ex_qqq_20d_pp": 19.23,
    "ex_qqq_60d_pp": 25.96,
-   "dollar_vol20_musd": 2839.0
+   "dollar_vol20_musd": 2839.4
   },
   {
    "ticker": "PLTR",
@@ -434,7 +450,7 @@
    "earnings_date": "2027-02-01",
    "ex_qqq_20d_pp": 15.87,
    "ex_qqq_60d_pp": 17.37,
-   "dollar_vol20_musd": 3570.3
+   "dollar_vol20_musd": 3583.2
   },
   {
    "ticker": "RIOT",
@@ -452,7 +468,7 @@
    "earnings_date": "2027-03-01",
    "ex_qqq_20d_pp": -1.42,
    "ex_qqq_60d_pp": 1.09,
-   "dollar_vol20_musd": 276.8
+   "dollar_vol20_musd": 277.4
   },
   {
    "ticker": "MP",
@@ -469,7 +485,7 @@
    "earnings_date": "2027-02-24",
    "ex_qqq_20d_pp": 13.29,
    "ex_qqq_60d_pp": -0.14,
-   "dollar_vol20_musd": 492.6
+   "dollar_vol20_musd": 493.0
   },
   {
    "ticker": "UUUU",
@@ -555,7 +571,7 @@
    "earnings_date": "2027-02-26",
    "ex_qqq_20d_pp": 26.64,
    "ex_qqq_60d_pp": -26.21,
-   "dollar_vol20_musd": 2500.2
+   "dollar_vol20_musd": 2500.6
   },
   {
    "ticker": "RDDT",
@@ -566,13 +582,13 @@
    ],
    "close": 112.08,
    "rsi": 61.2,
-   "rr": 6.04,
+   "rr": 6.03,
    "setup": "趨勢延續",
    "theme": "INTERNET",
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": 15.2,
    "ex_qqq_60d_pp": -16.51,
-   "dollar_vol20_musd": 437.6
+   "dollar_vol20_musd": 437.7
   },
   {
    "ticker": "LYFT",
@@ -622,7 +638,7 @@
    "earnings_date": "2027-02-10",
    "ex_qqq_20d_pp": 0.1,
    "ex_qqq_60d_pp": -5.35,
-   "dollar_vol20_musd": 397.4
+   "dollar_vol20_musd": 397.5
   },
   {
    "ticker": "ONDS",
@@ -710,7 +726,7 @@
    "earnings_date": "2027-02-08",
    "ex_qqq_20d_pp": 4.45,
    "ex_qqq_60d_pp": -25.04,
-   "dollar_vol20_musd": 1329.5
+   "dollar_vol20_musd": 1329.8
   },
   {
    "ticker": "CAVA",
@@ -728,7 +744,7 @@
    "earnings_date": "2027-02-22",
    "ex_qqq_20d_pp": -6.62,
    "ex_qqq_60d_pp": 8.56,
-   "dollar_vol20_musd": 117.3
+   "dollar_vol20_musd": 117.6
   },
   {
    "ticker": "IONQ",
@@ -746,7 +762,7 @@
    "earnings_date": "2027-02-23",
    "ex_qqq_20d_pp": 14.17,
    "ex_qqq_60d_pp": -24.24,
-   "dollar_vol20_musd": 997.6
+   "dollar_vol20_musd": 998.6
   },
   {
    "ticker": "RGTI",
@@ -782,7 +798,7 @@
    "earnings_date": "2027-02-24",
    "ex_qqq_20d_pp": 2.28,
    "ex_qqq_60d_pp": -14.53,
-   "dollar_vol20_musd": 942.2
+   "dollar_vol20_musd": 942.3
   },
   {
    "ticker": "SOFI",
@@ -799,7 +815,7 @@
    "earnings_date": "2027-01-28",
    "ex_qqq_20d_pp": -5.9,
    "ex_qqq_60d_pp": -8.44,
-   "dollar_vol20_musd": 693.7
+   "dollar_vol20_musd": 698.2
   },
   {
    "ticker": "HUT",
@@ -852,7 +868,7 @@
    "earnings_date": "2027-03-01",
    "ex_qqq_20d_pp": -1.08,
    "ex_qqq_60d_pp": -19.78,
-   "dollar_vol20_musd": 163.5
+   "dollar_vol20_musd": 164.3
   },
   {
    "ticker": "WULF",
@@ -870,7 +886,7 @@
    "earnings_date": "2027-02-24",
    "ex_qqq_20d_pp": -3.79,
    "ex_qqq_60d_pp": -18.89,
-   "dollar_vol20_musd": 499.8
+   "dollar_vol20_musd": 499.9
   },
   {
    "ticker": "OKLO",
@@ -888,7 +904,7 @@
    "earnings_date": null,
    "ex_qqq_20d_pp": -6.22,
    "ex_qqq_60d_pp": -34.9,
-   "dollar_vol20_musd": 177.5
+   "dollar_vol20_musd": 177.7
   },
   {
    "ticker": "CLSK",
@@ -906,7 +922,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -0.56,
    "ex_qqq_60d_pp": -48.81,
-   "dollar_vol20_musd": 100.6
+   "dollar_vol20_musd": 100.7
   },
   {
    "ticker": "QBTS",
@@ -942,7 +958,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -1.61,
    "ex_qqq_60d_pp": -57.09,
-   "dollar_vol20_musd": 1036.6
+   "dollar_vol20_musd": 1037.0
   },
   {
    "ticker": "RCAT",
@@ -998,7 +1014,7 @@
    "earnings_date": "2027-02-23",
    "ex_qqq_20d_pp": 1.28,
    "ex_qqq_60d_pp": -21.19,
-   "dollar_vol20_musd": 59.6
+   "dollar_vol20_musd": 59.7
   },
   {
    "ticker": "NIO",
@@ -1089,7 +1105,7 @@
    "earnings_date": "2027-03-01",
    "ex_qqq_20d_pp": -5.56,
    "ex_qqq_60d_pp": -45.0,
-   "dollar_vol20_musd": 467.6
+   "dollar_vol20_musd": 468.0
   },
   {
    "ticker": "ACHR",
@@ -1107,7 +1123,7 @@
    "earnings_date": "2027-03-01",
    "ex_qqq_20d_pp": -16.05,
    "ex_qqq_60d_pp": -35.0,
-   "dollar_vol20_musd": 70.4
+   "dollar_vol20_musd": 70.5
   },
   {
    "ticker": "BBAI",
@@ -1144,7 +1160,7 @@
    "earnings_date": "2027-02-02",
    "ex_qqq_20d_pp": -12.62,
    "ex_qqq_60d_pp": -39.65,
-   "dollar_vol20_musd": 1004.2
+   "dollar_vol20_musd": 1004.3
   },
   {
    "ticker": "PATH",
@@ -1170,7 +1186,7 @@
    "fail": [
     "價低於 MA50（唔接跌緊嘅刀）",
     "注碼太細：來回手續費佔 3.8%（> 3.0%）",
-    "5 日內有業績（跳空風險，唔喺業績前開新倉）"
+    "4 日內有業績（跳空風險，唔喺業績前開新倉）"
    ],
    "close": 11.91,
    "rsi": 44.6,
@@ -1253,7 +1269,7 @@
    "earnings_date": "2027-02-22",
    "ex_qqq_20d_pp": -18.72,
    "ex_qqq_60d_pp": -47.67,
-   "dollar_vol20_musd": 141.2
+   "dollar_vol20_musd": 141.3
   },
   {
    "ticker": "SMR",
@@ -1289,7 +1305,7 @@
    "earnings_date": "2027-02-03",
    "ex_qqq_20d_pp": -26.33,
    "ex_qqq_60d_pp": -51.84,
-   "dollar_vol20_musd": 2549.0
+   "dollar_vol20_musd": 2550.0
   },
   {
    "ticker": "AI",

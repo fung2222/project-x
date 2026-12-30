@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:35:03+08:00",
+ "generated_at": "2026-12-30T22:53:14+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -47,14 +47,14 @@
    "ticker": "VOO",
    "text": "窄幅上落｜新聞：Moving Your $300,000 IRA In Fund VOO To A Roth? One Couple Should Stop At $88,0…",
    "kind": "flat",
-   "chg_pct": -0.04,
-   "mkt_chg_pct": 0.1,
+   "chg_pct": -0.03,
+   "mkt_chg_pct": 0.24,
    "sector_etf": null,
    "sector_chg_pct": null,
    "headline": "Moving Your $300,000 IRA In Fund VOO To A Roth? One Couple Should Stop At $88,000 This Year",
    "url": "https://finnhub.io/api/news?id=1e5b17ec5af36c09bac01939bfbf674bb118c30a61498228a5b9b212d5b8d265",
    "news_source": "finnhub:Yahoo",
-   "at": "2026-12-30T22:35:03+08:00"
+   "at": "2026-12-30T22:53:12+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",
@@ -76,15 +76,15 @@
   },
   "AFRM": {
    "ticker": "AFRM",
-   "text": "近1個月比納指強 4%、近3個月比納指強 4%，趨勢橫行，企喺 50 日平均價之上，業績 02-03",
+   "text": "近1個月比納指強 4%、近3個月比納指強 4%，趨勢橫行，企喺 50 日平均價之上，業績 02-03｜新聞：Why Affirm Holdings (AFRM) Dipped More Than Broader Market Today",
    "kind": "pick",
-   "at": "2026-12-30T06:00:31+08:00"
+   "at": "2026-12-30T22:53:14+08:00"
   },
   "RIVN": {
    "ticker": "RIVN",
    "text": "近1個月比納指強 2%、近3個月比納指弱 0%，趨勢橫行，企喺 50 日平均價之上，業績 02-10｜新聞：［合作／合約］Rivian: The $5.8 Billion Volkswagen Deal Isn't A Software Annuity",
    "kind": "pick",
-   "at": "2026-12-30T06:00:31+08:00"
+   "at": "2026-12-30T22:53:14+08:00"
   }
  }
 }

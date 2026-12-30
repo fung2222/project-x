@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:00:31+08:00",
+ "generated_at": "2026-12-30T22:35:03+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -45,16 +45,16 @@
   },
   "VOO": {
    "ticker": "VOO",
-   "text": "窄幅上落｜新聞：Why I’d Rather Buy VIG and VYM Than VOO and Chill For 2027",
+   "text": "窄幅上落｜新聞：Moving Your $300,000 IRA In Fund VOO To A Roth? One Couple Should Stop At $88,0…",
    "kind": "flat",
-   "chg_pct": -0.35,
-   "mkt_chg_pct": -0.58,
+   "chg_pct": -0.04,
+   "mkt_chg_pct": 0.1,
    "sector_etf": null,
    "sector_chg_pct": null,
-   "headline": "Why I’d Rather Buy VIG and VYM Than VOO and Chill For 2027",
-   "url": "https://finnhub.io/api/news?id=b53574fdb92b608595a7a78e4ff9b56cac9b1e126dcbbc13561d685d1222f4a6",
+   "headline": "Moving Your $300,000 IRA In Fund VOO To A Roth? One Couple Should Stop At $88,000 This Year",
+   "url": "https://finnhub.io/api/news?id=1e5b17ec5af36c09bac01939bfbf674bb118c30a61498228a5b9b212d5b8d265",
    "news_source": "finnhub:Yahoo",
-   "at": "2026-12-30T06:00:06+08:00"
+   "at": "2026-12-30T22:35:03+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",

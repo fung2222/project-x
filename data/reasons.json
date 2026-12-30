@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:53:14+08:00",
+ "generated_at": "2026-12-31T06:00:26+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -45,16 +45,16 @@
   },
   "VOO": {
    "ticker": "VOO",
-   "text": "窄幅上落｜新聞：Moving Your $300,000 IRA In Fund VOO To A Roth? One Couple Should Stop At $88,0…",
+   "text": "窄幅上落｜新聞：Moving A $500,000 401(k) To VOO? A Check Made Out To You Holds Back $100,000",
    "kind": "flat",
-   "chg_pct": -0.03,
-   "mkt_chg_pct": 0.24,
+   "chg_pct": -0.89,
+   "mkt_chg_pct": -0.75,
    "sector_etf": null,
    "sector_chg_pct": null,
-   "headline": "Moving Your $300,000 IRA In Fund VOO To A Roth? One Couple Should Stop At $88,000 This Year",
-   "url": "https://finnhub.io/api/news?id=1e5b17ec5af36c09bac01939bfbf674bb118c30a61498228a5b9b212d5b8d265",
+   "headline": "Moving A $500,000 401(k) To VOO? A Check Made Out To You Holds Back $100,000",
+   "url": "https://finnhub.io/api/news?id=65cfc3a2a2567f5a0923db9f123c572bfc8b4336a717eb46c4b9bc1d51b997f9",
    "news_source": "finnhub:Yahoo",
-   "at": "2026-12-30T22:53:12+08:00"
+   "at": "2026-12-31T06:00:05+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",
@@ -82,9 +82,9 @@
   },
   "RIVN": {
    "ticker": "RIVN",
-   "text": "近1個月比納指強 2%、近3個月比納指弱 0%，趨勢橫行，企喺 50 日平均價之上，業績 02-10｜新聞：［合作／合約］Rivian: The $5.8 Billion Volkswagen Deal Isn't A Software Annuity",
+   "text": "近1個月比納指強 2%、近3個月比納指弱 1%，趨勢橫行，企喺 50 日平均價之上，業績 02-10｜新聞：［合作／合約］Rivian: The $5.8 Billion Volkswagen Deal Isn't A Software Annuity",
    "kind": "pick",
-   "at": "2026-12-30T22:53:14+08:00"
+   "at": "2026-12-31T06:00:26+08:00"
   }
  }
 }

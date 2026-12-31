@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:00:26+08:00",
+ "generated_at": "2026-12-31T22:35:04+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -45,16 +45,16 @@
   },
   "VOO": {
    "ticker": "VOO",
-   "text": "窄幅上落｜新聞：Moving A $500,000 401(k) To VOO? A Check Made Out To You Holds Back $100,000",
+   "text": "窄幅上落｜新聞：At 57 With $800,000 In An Old 401(k)? Leave $150,000 There Before Moving The Re…",
    "kind": "flat",
-   "chg_pct": -0.89,
-   "mkt_chg_pct": -0.75,
+   "chg_pct": -0.39,
+   "mkt_chg_pct": -0.46,
    "sector_etf": null,
    "sector_chg_pct": null,
-   "headline": "Moving A $500,000 401(k) To VOO? A Check Made Out To You Holds Back $100,000",
-   "url": "https://finnhub.io/api/news?id=65cfc3a2a2567f5a0923db9f123c572bfc8b4336a717eb46c4b9bc1d51b997f9",
+   "headline": "At 57 With $800,000 In An Old 401(k)? Leave $150,000 There Before Moving The Rest To VOO",
+   "url": "https://finnhub.io/api/news?id=5b9a2e1e4666ef524b2e6a7b8b35907d5676303448de355a4d83360ce66b8260",
    "news_source": "finnhub:Yahoo",
-   "at": "2026-12-31T06:00:05+08:00"
+   "at": "2026-12-31T22:35:04+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",

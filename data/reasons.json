@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:35:04+08:00",
+ "generated_at": "2026-12-31T22:53:14+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -47,14 +47,14 @@
    "ticker": "VOO",
    "text": "窄幅上落｜新聞：At 57 With $800,000 In An Old 401(k)? Leave $150,000 There Before Moving The Re…",
    "kind": "flat",
-   "chg_pct": -0.39,
-   "mkt_chg_pct": -0.46,
+   "chg_pct": -0.58,
+   "mkt_chg_pct": -0.67,
    "sector_etf": null,
    "sector_chg_pct": null,
    "headline": "At 57 With $800,000 In An Old 401(k)? Leave $150,000 There Before Moving The Rest To VOO",
    "url": "https://finnhub.io/api/news?id=5b9a2e1e4666ef524b2e6a7b8b35907d5676303448de355a4d83360ce66b8260",
    "news_source": "finnhub:Yahoo",
-   "at": "2026-12-31T22:35:04+08:00"
+   "at": "2026-12-31T22:53:14+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",
@@ -82,9 +82,9 @@
   },
   "RIVN": {
    "ticker": "RIVN",
-   "text": "近1個月比納指強 2%、近3個月比納指弱 1%，趨勢橫行，企喺 50 日平均價之上，業績 02-10｜新聞：［合作／合約］Rivian: The $5.8 Billion Volkswagen Deal Isn't A Software Annuity",
+   "text": "近1個月比納指強 2%、近3個月比納指弱 1%，趨勢橫行，企喺 50 日平均價之上，業績 02-10｜新聞：Rivian Stock's Real Cash Risk Is Running Costs",
    "kind": "pick",
-   "at": "2026-12-31T06:00:26+08:00"
+   "at": "2026-12-31T22:53:14+08:00"
   }
  }
 }

@@ -3247,6 +3247,17 @@
   },
   {
    "date": "2026-12-31",
+   "kind": "daily",
+   "kind_zh": "每日分析",
+   "file": "reports/daily_report_2026-12-31.html",
+   "md": "reports/daily_report_2026-12-31.md",
+   "summary": "每日分析 · 真倉 1 隻（-1.65%）· 紙上 -9.26% · Top: RIVN",
+   "pnl": -9.26,
+   "source": "px",
+   "generated_at": "2026-12-31T22:53:15+08:00"
+  },
+  {
+   "date": "2026-12-31",
    "kind": "open",
    "kind_zh": "開市監控",
    "file": "reports/open_report_2026-12-31.html",
@@ -3257,5 +3268,5 @@
    "generated_at": "2026-12-31T22:35:05+08:00"
   }
  ],
- "updated": "2026-12-31T22:35:05+08:00"
+ "updated": "2026-12-31T22:53:15+08:00"
 }

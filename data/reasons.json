@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:53:14+08:00",
+ "generated_at": "2027-01-01T06:00:23+08:00",
  "reasons": {
   "IONQ": {
    "ticker": "IONQ",
@@ -45,16 +45,16 @@
   },
   "VOO": {
    "ticker": "VOO",
-   "text": "窄幅上落｜新聞：At 57 With $800,000 In An Old 401(k)? Leave $150,000 There Before Moving The Re…",
-   "kind": "flat",
-   "chg_pct": -0.58,
-   "mkt_chg_pct": -0.67,
+   "text": "跟大市跌（納指 -1.1%）｜新聞：At 57 With $800,000 In An Old 401(k)? Leave $150,000 There Before Moving The Re…",
+   "kind": "market",
+   "chg_pct": -0.87,
+   "mkt_chg_pct": -1.06,
    "sector_etf": null,
    "sector_chg_pct": null,
    "headline": "At 57 With $800,000 In An Old 401(k)? Leave $150,000 There Before Moving The Rest To VOO",
    "url": "https://finnhub.io/api/news?id=5b9a2e1e4666ef524b2e6a7b8b35907d5676303448de355a4d83360ce66b8260",
    "news_source": "finnhub:Yahoo",
-   "at": "2026-12-31T22:53:14+08:00"
+   "at": "2027-01-01T06:00:05+08:00"
   },
   "DKNG": {
    "ticker": "DKNG",
@@ -82,9 +82,9 @@
   },
   "RIVN": {
    "ticker": "RIVN",
-   "text": "近1個月比納指強 2%、近3個月比納指弱 1%，趨勢橫行，企喺 50 日平均價之上，業績 02-10｜新聞：Rivian Stock's Real Cash Risk Is Running Costs",
+   "text": "近1個月比納指強 4%、近3個月比納指強 0%，趨勢橫行，企喺 50 日平均價之上，業績 02-10｜新聞：Rivian Stock's Real Cash Risk Is Running Costs",
    "kind": "pick",
-   "at": "2026-12-31T22:53:14+08:00"
+   "at": "2027-01-01T06:00:23+08:00"
   }
  }
 }
